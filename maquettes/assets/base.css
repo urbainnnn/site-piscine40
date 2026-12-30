@@ -28,9 +28,10 @@ h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1
 .brand img{width:54px;height:54px}
 .brand .spaced{font-size:15px;letter-spacing:.38em}
 .wave{display:block;width:100%;height:auto}
-.leaf{position:absolute;pointer-events:none}
+.leaf{position:absolute;pointer-events:none;height:auto !important;object-fit:contain}
 section{padding:96px 0}
 .note{font-size:12px;color:var(--grey);font-style:italic}
 html,body{overflow-x:hidden}
 .btn{white-space:nowrap}
 @media(max-width:600px){.brand .spaced{display:none}}
+@media(max-width:860px){.leaf:not(.keep){display:none}}
