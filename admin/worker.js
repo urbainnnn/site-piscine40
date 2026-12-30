@@ -129,6 +129,10 @@ async function admin(req, env, url, p) {
     await env.DATA.put("questionnaire:" + slug, JSON.stringify(q));
     return back("/admin?v=questionnaires");
   }
+  if (req.method === "POST" && (m = p.match(/^\/admin\/q\/([a-z0-9-]+)\/reponse\/([\w-]+)\/supprimer$/))) {
+    await env.DATA.delete(`reponse:${m[1]}:${m[2]}`);
+    return back("/admin/q/" + m[1]);
+  }
   if (req.method === "POST" && (m = p.match(/^\/admin\/questionnaire\/([a-z0-9-]+)\/supprimer$/))) {
     await env.DATA.delete("questionnaire:" + m[1]);
     await env.DATA.put("seeded", "1");
@@ -200,13 +204,14 @@ async function questionnairePage(env, slug) {
   if (!q) return page("Introuvable", `<div class="card"><p>Questionnaire introuvable. <a href="/admin?v=questionnaires">Retour</a></p></div>`, true);
   const keys = (await listAll(env, `reponse:${slug}:`)).sort((a, b) => b.name.localeCompare(a.name));
   const reps = await Promise.all(keys.map(k => env.DATA.get(k.name, "json")));
-  const list = reps.filter(Boolean).map((r, i) => `<details class="rep" ${i === 0 ? "open" : ""}><summary><b>${esc(r.nom || "Sans prénom")}</b><small>${esc(fmt(r.date))}</small></summary><pre>${esc(r.texte)}</pre><button class="btn ghost cp" type="button">Copier</button></details>`).join("")
+  const list = reps.map((r, i) => r && `<details class="rep" ${i === 0 ? "open" : ""}><summary><b>${esc(r.nom || "Sans prénom")}</b><small>${esc(fmt(r.date))}</small></summary><pre>${esc(r.texte)}</pre><div class="actions sm"><button class="btn ghost cp" type="button">Copier</button>
+    <form method="post" action="/admin/q/${slug}/reponse/${keys[i].name.split(":")[2]}/supprimer" onsubmit="return confirm('Supprimer cette réponse ? C\'est définitif.')"><button class="btn ghost del">Supprimer</button></form></div></details>`).filter(Boolean).join("")
     || `<p class="empty">Pas encore de réponse. Elles s'afficheront ici dès que le client aura cliqué sur « Envoyer mes réponses ».</p>`;
   const body = `<a class="backl" href="/admin?v=questionnaires">← Tous les questionnaires</a>
   <div class="card"><div class="dh"><div><h2>${esc(q.client)}</h2><p class="sub">Envoyé le ${esc(fmtDay(q.envoye_le))}${q.note ? " · " + esc(q.note) : ""}</p></div>${q.url ? `<a class="btn" href="${esc(q.url)}" target="_blank" rel="noopener">Ouvrir le questionnaire</a>` : ""}</div>
   <h3>Réponses (${reps.filter(Boolean).length})</h3>${list}
   <form method="post" action="/admin/questionnaire/${slug}/supprimer" onsubmit="return confirm('Retirer ce questionnaire de la liste ? Les réponses restent enregistrées.')" class="actions"><button class="btn ghost">Retirer de la liste</button></form></div>
-  <script>document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='Copié';}catch(e){b.textContent='Copie impossible';}}));</script>`;
+  <script>document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.closest('.rep').querySelector('pre').textContent);b.textContent='Copié';}catch(e){b.textContent='Copie impossible';}}));</script>`;
   return page(q.client, body, true);
 }
 
@@ -295,7 +300,7 @@ input:focus{outline:none;border-color:var(--terra)}
 .dh{display:flex;justify-content:space-between;gap:16px;align-items:start;flex-wrap:wrap}
 dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;margin-top:10px}dt{color:var(--brown);font-size:14px;font-weight:500}dd.msg{white-space:pre-wrap}
 .mini{margin-left:8px;font-size:13px;font-weight:700;color:var(--terra-d)}
-.actions{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.actions{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}.actions.sm{margin-top:0}.btn.del{color:var(--terra-d)}
 .backl{display:inline-block;margin-bottom:14px;text-decoration:none;color:var(--brown);font-weight:500}
 .rep{background:var(--cream);border-radius:16px;padding:14px 18px;margin-bottom:10px}.rep summary{cursor:pointer;display:flex;gap:12px;align-items:baseline}.rep summary small{color:var(--brown)}
 .rep pre{white-space:pre-wrap;font:inherit;font-size:15px;background:#fff;border-radius:12px;padding:16px;margin:12px 0}
