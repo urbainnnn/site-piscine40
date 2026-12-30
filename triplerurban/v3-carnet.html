@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Studio Tripler Urban — V3 Carnet</title>
+<link rel="icon" href="assets/marque.svg">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+:root{--paper:#f7f2ea;--line:#e3d8c8}
+body{background:var(--paper)}
+.serif{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:-.01em}
+h1,h2{font-family:"Instrument Serif",serif;font-weight:400;line-height:1;letter-spacing:-.015em}
+h3{font-weight:700;letter-spacing:-.01em}
+.kicker{color:#5f7a5a}
+.btn{background:var(--ink)}
+.btn:hover{background:#000}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;border-bottom:1px solid var(--line)}
+header nav{display:flex;gap:28px;font-size:15px;font-weight:500;align-items:center}
+header nav a{text-decoration:none}
+header nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+.hero{padding:80px 0 60px}
+.hero .grid{display:grid;grid-template-columns:1.4fr .6fr;gap:60px;align-items:end}
+.hero h1{font-size:118px}
+.hero h1 i{color:var(--terra)}
+.hero h1 .s{color:#5f7a5a}
+.hero aside{padding-bottom:16px}
+.hero aside p{color:var(--brown);font-size:18px;margin-bottom:24px}
+.hero .wide{margin-top:60px;position:relative}
+.hero .wide .browser{border-radius:18px}
+.hero .wide .browser img{aspect-ratio:16/7;object-fit:cover;object-position:top;width:100%}
+.hero .wide .label{position:absolute;left:24px;bottom:-22px;background:var(--white);border-radius:12px;padding:12px 18px;font-size:14px;box-shadow:0 12px 24px -12px rgba(43,35,32,.35)}
+.hero .wide .label b{display:block}
+.sec{padding:110px 0;border-top:1px solid var(--line)}
+.sec .grid{display:grid;grid-template-columns:260px 1fr;gap:60px}
+.sec .side .n{font-family:"Instrument Serif";font-size:84px;line-height:.9;color:var(--terra)}
+.sec .side .kicker{margin-top:8px}
+.sec h2{font-size:64px;margin-bottom:40px;max-width:760px}
+.sec h2 i{color:var(--terra)}
+.rows{border-top:1px solid var(--line)}
+.rowi{display:grid;grid-template-columns:1fr 1.3fr auto;gap:30px;align-items:center;padding:30px 4px;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
+.rowi:hover{background:var(--white);padding-left:20px;padding-right:20px;border-radius:14px}
+.rowi h3{font-family:"Instrument Serif";font-weight:400;font-size:42px;line-height:1}
+.rowi p{color:var(--brown)}
+.rowi .tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}
+.rowi .tags span{font-size:13px;font-weight:500;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--paper)}
+.compare{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--white)}
+.compare>div{padding:20px 26px;border-bottom:1px solid var(--line)}
+.compare>div:nth-child(odd){border-right:1px solid var(--line)}
+.compare .h{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--sand)}
+.compare .h.ok{background:var(--sage-l);color:#4f6b4a}
+.compare .m{color:var(--brown)}
+.compare .a{font-weight:500}
+.compare .a::before{content:"✓ ";color:#5f7a5a;font-weight:700}
+.compare>div:nth-last-child(-n+2){border-bottom:0}
+.lead{font-size:19px;color:var(--brown);max-width:640px;margin:-14px 0 36px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
+.steps div{padding:26px 26px 0 0}
+.steps div+div{padding-left:26px;border-left:1px solid var(--line)}
+.steps small{font-weight:700;color:var(--terra);font-size:14px}
+.steps h3{font-size:24px;margin:6px 0 8px}
+.steps p{color:var(--brown)}
+.casegrid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:start}
+.casegrid .big .browser img{width:100%}
+.casegrid .meta dl{display:grid;gap:18px}
+.casegrid dt{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brown);font-weight:700}
+.casegrid dd{font-family:"Instrument Serif";font-size:27px;line-height:1.15}
+.casegrid .meta .btn{margin-top:28px}
+.phones{display:flex;gap:12px;margin-top:22px}
+.phones .phone{width:31%;border-width:5px;border-radius:20px}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:"Instrument Serif";font-size:30px;line-height:1.15}
+.faq summary::after{content:"+";font-family:"DM Sans";font-size:26px;color:var(--terra)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--brown);margin-top:12px;max-width:640px}
+.contact{background:var(--ink);color:var(--paper);border-top:0}
+.contact .side .n{color:var(--apricot)}
+.contact .kicker{color:var(--sage)}
+.contact h2 i{color:var(--apricot)}
+form{display:grid;gap:4px;max-width:720px}
+form label{display:grid;grid-template-columns:180px 1fr;align-items:center;border-bottom:1px solid #4a3e39;padding:8px 0}
+form label span{font-size:14px;color:#a8988b}
+form input,form textarea{background:transparent;border:0;border-radius:0;color:var(--paper);font-size:20px;padding:12px 0}
+form input:focus,form textarea:focus{outline:none}
+form label:focus-within{border-color:var(--apricot)}
+form .btn{margin-top:26px;justify-self:start;background:var(--apricot);color:var(--ink)}
+form .btn:hover{background:#f0b892}
+#sent{color:var(--apricot);min-height:1.5em;margin-top:6px}
+footer{background:var(--ink);color:#a8988b;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;border-top:1px solid #4a3e39;padding:28px 28px}
+@media(max-width:960px){
+  header nav a:not(.btn){display:none}
+  .hero{padding:44px 0 40px}.hero .grid{grid-template-columns:1fr;gap:20px}.hero h1{font-size:62px}
+  .hero .wide .browser img{aspect-ratio:4/3}
+  .sec{padding:70px 0}.sec .grid{grid-template-columns:1fr;gap:16px}.sec .side .n{font-size:56px}
+  .sec h2{font-size:42px;margin-bottom:28px}
+  .rowi{grid-template-columns:1fr;gap:10px}.rowi .tags{justify-content:flex-start;max-width:none}.rowi h3{font-size:34px}
+  .compare{grid-template-columns:1fr 1fr;font-size:14.5px}.compare>div{padding:14px}
+  .steps{grid-template-columns:1fr}.steps div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.steps div{padding-bottom:20px}
+  .casegrid{grid-template-columns:1fr}
+  .faq summary{font-size:24px}
+  form label{grid-template-columns:1fr}
+  footer .wrap{flex-direction:column;gap:6px;padding:24px 20px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a>
+  <nav><a href="#services">Services</a><a href="#automatisations">Automatisations</a><a href="#realisation">Réalisation</a><a href="#questions">Questions</a><a class="btn" href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="grid">
+    <h1>Des sites <i>soignés</i>,<br>des journées <span class="s">allégées</span>.</h1>
+    <aside><p>Studio Tripler Urban accompagne les artisans et indépendants : site vitrine, refonte, et automatisation des tâches administratives.</p><a class="btn" href="#contact">Démarrer un projet</a></aside>
+  </div>
+  <div class="wide">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>piscine40.triplerurban.fr</span></div><img src="assets/img/p40-v2-grand-bleu.jpg" alt="Maquette du site Piscine 40"></div>
+    <div class="label"><b>Piscine 40</b>Refonte en cours · Landes</div>
+  </div>
+</div></section>
+
+<section class="sec" id="services"><div class="wrap grid">
+  <div class="side"><div class="n">01</div><span class="kicker">Services</span></div>
+  <div>
+    <h2>Trois savoir-faire, <i>un seul</i> interlocuteur.</h2>
+    <div class="rows">
+      <div class="rowi"><h3>Site vitrine</h3><p>Un site clair, rapide et à votre image, pensé pour que les clients vous appellent.</p><div class="tags"><span>Maquettes</span><span>Mobile</span><span>Google</span></div></div>
+      <div class="rowi"><h3>Refonte</h3><p>On reprend votre site actuel : textes, photos, structure. Vous gardez votre adresse.</p><div class="tags"><span>Audit</span><span>Domaine</span><span>Photos</span></div></div>
+      <div class="rowi"><h3>Automatisations</h3><p>Les tâches qui reviennent chaque semaine se font toutes seules, avec vos outils actuels.</p><div class="tags"><span>Devis</span><span>Factures</span><span>Rappels</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="automatisations"><div class="wrap grid">
+  <div class="side"><div class="n">02</div><span class="kicker">Automatisations</span></div>
+  <div>
+    <h2>Ce que vous faites à la main, <i>à faire faire</i>.</h2>
+    <p class="lead">Quelques exemples de tâches qu'un artisan fait chaque semaine, et ce qu'elles deviennent une fois automatisées.</p>
+    <div class="compare">
+      <div class="h">Aujourd'hui</div><div class="h ok">Demain</div>
+      <div class="m">Recopier les demandes reçues par e-mail</div><div class="a">Rangées toutes seules dans un tableau</div>
+      <div class="m">Penser à relancer les devis</div><div class="a">Relance envoyée au bout de 7 jours</div>
+      <div class="m">Refaire chaque facture à la main</div><div class="a">Facture créée depuis le devis accepté</div>
+      <div class="m">Appeler la veille d'un rendez-vous</div><div class="a">Rappel envoyé par SMS ou e-mail</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap grid">
+  <div class="side"><div class="n">03</div><span class="kicker">Méthode</span></div>
+  <div>
+    <h2>Une méthode en <i>trois temps</i>.</h2>
+    <div class="steps">
+      <div><small>Temps 1</small><h3>On échange</h3><p>Un questionnaire en ligne, à remplir à votre rythme.</p></div>
+      <div><small>Temps 2</small><h3>Vous choisissez</h3><p>Plusieurs maquettes avec vos photos, on affine ensemble.</p></div>
+      <div><small>Temps 3</small><h3>On met en ligne</h3><p>Sur votre nom de domaine, avec un suivi après.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="realisation"><div class="wrap grid">
+  <div class="side"><div class="n">04</div><span class="kicker">Réalisation</span></div>
+  <div>
+    <h2>Piscine 40, <i>pisciniste</i> dans les Landes.</h2>
+    <div class="casegrid">
+      <div class="big">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/p40-v4-magazine.jpg" alt="Maquette V4 Magazine de Piscine 40"></div>
+        <div class="phones"><div class="phone"><img src="assets/img/p40-v1-vagues-mobile.jpg" alt=""></div><div class="phone"><img src="assets/img/p40-v2-grand-bleu-mobile.jpg" alt=""></div><div class="phone"><img src="assets/img/p40-v3-projet-mobile.jpg" alt=""></div></div>
+      </div>
+      <div class="meta"><dl>
+        <div><dt>Besoin</dt><dd>Un site qui met en avant sa spécialité : les piscines lagon.</dd></div>
+        <div><dt>Proposé</dt><dd>4 maquettes avec ses vraies photos et les couleurs de son logo.</dd></div>
+        <div><dt>Statut</dt><dd>Choix de la direction en cours.</dd></div>
+      </dl><a class="btn" href="https://piscine40.triplerurban.fr" target="_blank" rel="noopener">Voir les maquettes</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec faq" id="questions"><div class="wrap grid">
+  <div class="side"><div class="n">05</div><span class="kicker">Questions</span></div>
+  <div>
+    <h2>Ce qu'on demande <i>souvent</i>.</h2>
+    <details open><summary>Faut-il s'y connaître en informatique ?</summary><p>Non. Le questionnaire est fait pour être rempli en quelques minutes, sans jargon. Le studio s'occupe de tout le technique.</p></details>
+    <details><summary>Combien de temps pour avoir un site ?</summary><p>À préciser selon le projet.</p></details>
+    <details><summary>Est-ce que je garde mon nom de domaine ?</summary><p>À préciser selon le projet.</p></details>
+    <details><summary>Les automatisations marchent avec mes logiciels ?</summary><p>À préciser selon le projet.</p></details>
+  </div>
+</div></section>
+
+<section class="sec contact" id="contact"><div class="wrap grid">
+  <div class="side"><div class="n">06</div><span class="kicker">Contact</span></div>
+  <div>
+    <h2>Écrivons <i>la suite</i> ensemble.</h2>
+    <form id="f">
+      <label><span>Nom</span><input id="c-nom" autocomplete="name"></label>
+      <label><span>Activité</span><input id="c-metier"></label>
+      <label><span>Téléphone ou e-mail</span><input id="c-tel"></label>
+      <label><span>Votre projet</span><textarea id="c-msg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Envoyer le message</button>
+      <span id="sent" role="status"></span>
+    </form>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© Studio Tripler Urban</span><span>contact@triplerurban.fr · 06 00 00 00 00</span></div></footer>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='Maquette : le formulaire sera actif sur le vrai site.';});</script>
+</body>
+</html>
