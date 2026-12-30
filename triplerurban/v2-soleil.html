@@ -111,9 +111,57 @@ section{padding:110px 0}
 .cta .btn{background:var(--white);color:var(--ink);position:relative;font-size:18px;padding:17px 30px}
 .cta .btn:hover{background:var(--cream)}
 .cta .info{margin-top:22px;opacity:.9;position:relative;font-weight:500}
-footer{padding:40px 0;font-size:14px;color:var(--brown)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center}
+.auto{background:var(--ink);color:var(--cream);border-radius:48px;margin:0 16px}
+.auto .title p{color:#d9cbbb}
+.auto .kicker{color:var(--apricot)}
+.autogrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.autogrid article{background:#3a302c;border-radius:28px;padding:28px;display:flex;flex-direction:column}
+.aico{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;font-size:24px;background:var(--terra);color:#fff;margin-bottom:20px}
+.autogrid article:nth-child(2) .aico{background:var(--apricot);color:var(--ink)}
+.autogrid article:nth-child(3) .aico{background:var(--sage)}
+.autogrid article:nth-child(4) .aico{background:var(--peach);color:var(--ink)}
+.autogrid h3{font-size:26px;margin-bottom:8px}
+.autogrid p{color:#d9cbbb;font-size:15.5px;margin-bottom:20px}
+.ex{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
+.ex span{background:#4a3e39;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.ex .from::after{content:" →";color:var(--apricot)}
+.ex .to{background:var(--sage-l);color:#3f5a3b}
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.promises div{border-top:3px solid var(--terra);padding-top:18px}
+.promises div:nth-child(2){border-color:var(--apricot)}.promises div:nth-child(3){border-color:var(--sage)}.promises div:nth-child(4){border-color:var(--ink)}
+.promises b{font-family:"Bricolage Grotesque";font-size:23px;letter-spacing:-.02em;display:block;margin-bottom:6px}
+.promises p{color:var(--brown);font-size:15.5px}
+.faq{background:var(--white)}
+.qs{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.qs details{background:var(--cream);border-radius:22px;padding:20px 26px}
+.qs summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:"Bricolage Grotesque";font-weight:700;font-size:21px;letter-spacing:-.02em}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--peach);color:var(--terra-d);font-family:"DM Sans"}
+.qs details[open] summary::after{content:"–";background:var(--terra);color:#fff}
+.qs details p{color:var(--brown);margin-top:10px}
+.cta{padding-top:110px}
+.cta .box{display:grid;grid-template-columns:1fr 1fr;gap:50px;text-align:left;align-items:center}
+.cta .cl{position:relative}
+.cta .cl p{margin:18px 0 26px}
+.cta .info{display:grid;gap:4px;margin-top:0}
+.cta form{position:relative;display:grid;gap:10px;background:var(--white);border-radius:28px;padding:26px;color:var(--ink)}
+.need{display:flex;flex-wrap:wrap;gap:8px}
+.need input{position:absolute;opacity:0;pointer-events:none;width:auto}
+.need span{display:inline-block;padding:9px 14px;border-radius:999px;border:1.5px solid #e4d6c3;font-weight:500;font-size:14.5px;cursor:pointer}
+.need input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.need input:focus-visible+span{outline:3px solid var(--apricot)}
+.cta form .btn{background:var(--terra);color:#fff;justify-content:center}
+.cta form .btn:hover{background:var(--terra-d)}
+#sent{color:var(--terra-d);font-size:14px;min-height:1.3em}
+footer{border-top:1px solid #eadfce;padding:50px 0 30px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;align-items:start}
+.fcol{display:grid;gap:8px;font-size:15px}
+.fcol p{color:var(--brown);max-width:300px;margin-top:6px}
+.fcol>b{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.fcol a{text-decoration:none}.fcol a:hover{color:var(--terra)}
+.fbottom{display:block!important;margin-top:30px;padding-top:20px;border-top:1px solid #eadfce;font-size:13.5px;color:var(--brown)}
 @media(max-width:960px){
+  .auto{margin:0 8px;border-radius:32px}.autogrid,.promises{grid-template-columns:1fr 1fr}.cta .box{grid-template-columns:1fr;gap:30px;text-align:left}footer .wrap{grid-template-columns:1fr 1fr}footer .fcol:first-child{grid-column:1/-1}
   .mhero strong{font-size:20px}.mnav span{display:none}
   header nav a:not(.btn){display:none}
   header nav{background:none;box-shadow:none;padding:0}
@@ -128,15 +176,15 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
   .side{padding:30px}.side h3{font-size:30px}
   .cta .box{padding:56px 26px;border-radius:32px}.cta h2{font-size:46px}
   section{padding:80px 0}
-  footer .wrap{flex-direction:column;gap:12px}
 }
+@media(max-width:600px){.autogrid,.promises{grid-template-columns:1fr}.qs summary{font-size:18px}.cta form{padding:20px}}
 </style>
 </head>
 <body>
 <div class="top">
 <header><div class="wrap">
   <a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a>
-  <nav><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#avant-apres">Avant / après</a><a class="btn" href="#contact">Devis gratuit</a></nav>
+  <nav><a href="#services">Services</a><a href="#automatisations">Automatisations</a><a href="#methode">Méthode</a><a href="#questions">Questions</a><a class="btn" href="#contact">Devis gratuit</a></nav>
 </div></header>
 <div class="hero"><div class="wrap">
   <span class="pill"><b>Dispo</b>Nouveaux projets en ce moment</span>
@@ -167,6 +215,16 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
   </div>
 </div></section>
 
+<section class="auto" id="automatisations"><div class="wrap">
+  <div class="title"><span class="kicker">Automatisations administratives</span><h2>La paperasse, en pilote automatique</h2><p>Les tâches qui reviennent chaque semaine peuvent se faire toutes seules, avec les outils que vous utilisez déjà.</p></div>
+  <div class="autogrid">
+    <article><div class="aico">✉</div><h3>Demandes rangées</h3><p>Chaque demande reçue par le site arrive dans un tableau clair : nom, ville, type de travaux.</p><div class="ex"><span class="from">Formulaire</span><span class="to">Tableau</span></div></article>
+    <article><div class="aico">↻</div><h3>Devis relancés</h3><p>Un devis sans réponse ? Une relance polie part toute seule au bout de quelques jours.</p><div class="ex"><span class="from">Devis envoyé</span><span class="to">Relance J+7</span></div></article>
+    <article><div class="aico">€</div><h3>Factures prêtes</h3><p>Le devis accepté devient une facture, sans tout ressaisir à la main.</p><div class="ex"><span class="from">Devis accepté</span><span class="to">Facture</span></div></article>
+    <article><div class="aico">⏰</div><h3>Rappels envoyés</h3><p>Vos clients reçoivent un rappel la veille du rendez-vous, par SMS ou e-mail.</p><div class="ex"><span class="from">Rendez-vous</span><span class="to">Rappel J-1</span></div></article>
+  </div>
+</div></section>
+
 <section class="method" id="methode"><div class="wrap">
   <div class="title"><span class="kicker">Méthode</span><h2>Simple comme 1, 2, 3</h2><p>Vous restez concentré sur votre métier, le studio s'occupe du reste.</p></div>
   <div class="track">
@@ -188,12 +246,51 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
   </div>
 </div></section>
 
+<section class="promise"><div class="wrap">
+  <div class="title"><span class="kicker">Les engagements du studio</span><h2>Simple, clair, sans surprise</h2></div>
+  <div class="promises">
+    <div><b>Un seul interlocuteur</b><p>Du premier message à la mise en ligne, c'est la même personne qui vous répond.</p></div>
+    <div><b>Zéro jargon</b><p>On parle de votre métier, pas de technique. Tout est expliqué simplement.</p></div>
+    <div><b>Vous voyez avant</b><p>Des maquettes avec vos photos avant de lancer quoi que ce soit.</p></div>
+    <div><b>Votre site vous appartient</b><p>Le nom de domaine et le contenu sont à votre nom.</p></div>
+  </div>
+</div></section>
+
+<section class="faq" id="questions"><div class="wrap">
+  <div class="title"><span class="kicker">Questions</span><h2>Vous vous demandez sûrement…</h2></div>
+  <div class="qs">
+    <details open><summary>Faut-il s'y connaître en informatique ?</summary><p>Non. Un questionnaire court suffit pour démarrer, le studio s'occupe de toute la partie technique.</p></details>
+    <details><summary>J'ai déjà un site, on repart de zéro ?</summary><p>Pas forcément : on garde ce qui fonctionne (adresse, textes utiles, photos) et on refait le reste.</p></details>
+    <details><summary>Combien ça coûte ?</summary><p>Chaque projet est différent : le devis est gratuit et détaillé, sans engagement.</p></details>
+    <details><summary>Les automatisations marchent avec mes logiciels ?</summary><p>Dans la plupart des cas, oui. On regarde ensemble ce que vous utilisez déjà avant de proposer quoi que ce soit.</p></details>
+  </div>
+</div></section>
+
 <section class="cta" id="contact"><div class="wrap"><div class="box">
-  <h2>On s'y met ?</h2>
-  <p>Racontez votre projet en quelques lignes. Réponse sous 48&nbsp;h, devis gratuit.</p>
-  <a class="btn" href="mailto:contact@triplerurban.fr">contact@triplerurban.fr</a>
-  <div class="info">ou au 06 00 00 00 00</div>
+  <div class="cl">
+    <h2>On s'y met ?</h2>
+    <p>Racontez votre projet en quelques lignes. Réponse sous 48&nbsp;h, devis gratuit.</p>
+    <div class="info"><span>contact@triplerurban.fr</span><span>06 00 00 00 00</span></div>
+  </div>
+  <form id="f">
+    <input id="c-nom" placeholder="Votre nom" autocomplete="name">
+    <input id="c-metier" placeholder="Votre activité">
+    <input id="c-contact" placeholder="Téléphone ou e-mail">
+    <div class="need" role="group" aria-label="Besoin">
+      <label><input type="checkbox" id="c-n1"><span>Site vitrine</span></label>
+      <label><input type="checkbox" id="c-n2"><span>Refonte</span></label>
+      <label><input type="checkbox" id="c-n3"><span>Automatisations</span></label>
+    </div>
+    <textarea id="c-msg" rows="3" placeholder="Votre projet en quelques mots"></textarea>
+    <button class="btn" type="submit">Envoyer ma demande</button>
+    <span id="sent" role="status"></span>
+  </form>
 </div></div></section>
-<footer><div class="wrap"><a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a><span>© Studio Tripler Urban · Mentions légales</span></div></footer>
+<footer><div class="wrap">
+  <div class="fcol"><a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a><p>Sites vitrines, refontes et automatisations pour artisans et indépendants.</p></div>
+  <div class="fcol"><b>Studio</b><a href="#services">Services</a><a href="#automatisations">Automatisations</a><a href="#methode">Méthode</a><a href="#questions">Questions</a></div>
+  <div class="fcol"><b>Contact</b><span>contact@triplerurban.fr</span><span>06 00 00 00 00</span><a href="#">Mentions légales</a></div>
+</div><div class="wrap fbottom">© Studio Tripler Urban · SIRET à venir</div></footer>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').textContent='Maquette : le formulaire sera actif sur le vrai site.';});</script>
 </body>
 </html>
