@@ -1,0 +1,6 @@
+{
+  "name": "triplerurban-admin",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "kv_namespaces": [{ "binding": "DATA", "id": "local-test" }]
+}

@@ -138,11 +138,13 @@ sendBtn.addEventListener('click',async()=>{
   if(!WEB3FORMS_KEY||WEB3FORMS_KEY==='A_REMPLACER'){copy(t,'L\'envoi automatique n\'est pas encore activé : les réponses ont été copiées, il ne reste qu\'à les coller dans un message.');return;}
   sendBtn.disabled=true;msg.textContent='Envoi en cours…';
   const nom=document.getElementById('q-nom').value.trim();
+  // Envoi vers l'espace admin du studio, et par e-mail (Web3Forms) en parallèle.
+  const toAdmin=fetch('https://admin.triplerurban.fr/api/questionnaire/piscine40',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom,texte:t,source:location.hostname})}).then(r=>{if(!r.ok)throw 0;});
+  const toMail=fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'Questionnaire Piscine 40'+(nom?' — '+nom:''),from_name:nom||'Questionnaire Piscine 40',message:t})}).then(async r=>{const j=await r.json().catch(()=>({}));if(!r.ok||j.success===false)throw 0;});
   try{
-    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'Questionnaire Piscine 40'+(nom?' — '+nom:''),from_name:nom||'Questionnaire Piscine 40',message:t})});
-    const j=await r.json().catch(()=>({}));
-    if(!r.ok||j.success===false)throw new Error(j.message||r.status);
+    const res=await Promise.allSettled([toAdmin,toMail]);
+    if(!res.some(x=>x.status==='fulfilled'))throw new Error('envoi');
     msg.textContent='Merci ! Vos réponses ont bien été envoyées.';sendBtn.textContent='Réponses envoyées ✓';
   }catch(e){
     sendBtn.disabled=false;
