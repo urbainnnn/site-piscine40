@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piscine 40 — Maquette V4 « Magazine »</title>
+<meta name="claude:search" content="Maquette de site pour un pisciniste en style magazine : photo plein écran, très grand mot PISCINE espacé comme sur le logo, galerie de réalisations qui défile horizontalement, chapitres pleine largeur alternant photo et bleu marine, grand numéro de téléphone.">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+.cover{position:relative;height:880px;overflow:hidden;color:#fff}
+.cover>img.bg{position:absolute;inset:0}
+.cover:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(33,52,101,.55),rgba(33,52,101,.1) 35%,rgba(33,52,101,.15) 55%,rgba(33,52,101,.92))}
+.cover nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;height:110px}
+.cover nav img{width:78px;height:78px}
+.cover nav .links{display:flex;gap:34px;align-items:center;font-family:"Josefin Sans";text-transform:uppercase;letter-spacing:.22em;font-size:13px}
+.cover .bottom{position:absolute;left:0;right:0;bottom:46px;z-index:2}
+.cover .word{font-family:"Josefin Sans";font-weight:300;font-size:150px;letter-spacing:.42em;line-height:1;white-space:nowrap;margin-right:-.42em}
+.cover .row{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:26px;border-top:1px solid rgba(255,255,255,.35);padding-top:22px}
+.cover .row p{max-width:520px;font-size:18px;color:#e3ecf7}
+.cover .row b{font-family:"Barlow Condensed";font-size:26px;font-weight:600;color:var(--sky)}
+.edito{display:grid;grid-template-columns:1.4fr 1fr;gap:80px;align-items:start}
+.edito blockquote{font-family:"Barlow Condensed";font-weight:600;font-size:76px;line-height:1;color:var(--navy)}
+.edito blockquote span{color:var(--mid)}
+.edito .cols p{color:var(--grey);font-size:17px;margin-bottom:16px}
+.edito .sign{display:flex;gap:16px;align-items:center;margin-top:26px}
+.edito .sign img{width:64px;height:64px}
+.edito .sign b{color:var(--navy)}
+.gal-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
+.gal-h h2{font-size:64px;color:var(--navy)}
+.arrows{display:flex;gap:10px}
+.arrows span{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;color:var(--navy);font-size:20px}
+.arrows span.on{background:var(--navy);color:#fff}
+.scroller{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;padding-left:max(28px,calc(50% - 572px));scroll-padding-left:max(28px,calc(50% - 572px));scrollbar-width:none}
+.scroller figure{flex:0 0 360px;scroll-snap-align:start;min-width:0}
+.scroller figure:nth-child(3n+1){flex-basis:480px}
+.scroller .im{height:500px;border-radius:24px;overflow:hidden}
+.scroller figcaption{display:flex;justify-content:space-between;margin-top:12px;color:var(--grey);font-size:15px}
+.scroller figcaption b{color:var(--navy)}
+.chap{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.chap .im{position:relative;overflow:hidden}
+.chap .im img{position:absolute;inset:0}
+.chap .tx{padding:80px 70px;display:flex;flex-direction:column;justify-content:center;background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.chap.alt .tx{background:var(--deep)}
+.chap.light .tx{background:var(--ice);color:var(--ink)}
+.chap .kick{font-family:"Josefin Sans";font-weight:300;text-transform:uppercase;letter-spacing:.4em;font-size:15px;color:var(--sky)}
+.chap.light .kick{color:var(--mid)}
+.chap h2{font-size:68px;margin:14px 0 18px}
+.chap.light h2{color:var(--navy)}
+.chap p{color:#d3def0;font-size:17px;max-width:460px}
+.chap.light p{color:var(--grey)}
+.chap ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.chap li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-size:14px}
+.chap.light li{border-color:var(--mist);color:var(--navy)}
+.chap .leaf{width:150px;right:30px;bottom:30px;opacity:.18}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #dbe4f0;border-bottom:1px solid #dbe4f0}
+.facts div{padding:40px 24px;border-right:1px solid #dbe4f0}
+.facts div:last-child{border:0}
+.facts b{display:block;font-family:"Barlow Condensed";font-size:56px;font-weight:600;color:var(--navy);line-height:1}
+.facts span{color:var(--grey)}
+.call{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden}
+.call .wrap{position:relative;z-index:1}
+.call .kick{font-family:"Josefin Sans";font-weight:300;text-transform:uppercase;letter-spacing:.42em;color:var(--sky)}
+.call .num{display:block;font-family:"Barlow Condensed";font-weight:600;font-size:150px;line-height:1;margin:20px 0 10px;color:#fff}
+.call p{color:#cdd9ea;margin-bottom:30px}
+.call .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.call .meta{margin-top:70px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mist);font-size:14px;border-top:1px solid rgba(255,255,255,.15);padding-top:24px}
+@media(max-width:860px){
+.cover{height:720px}.cover nav .links a:not(.btn){display:none}.cover .word{font-size:46px;letter-spacing:.3em}.cover .row{flex-direction:column;align-items:start}
+.edito,.chap{grid-template-columns:1fr}.edito{gap:30px}.edito blockquote{font-size:46px}
+.gal-h h2{font-size:42px}.scroller figure,.scroller figure:nth-child(3n+1){flex-basis:78vw}.scroller .im{height:360px}
+.chap .im{min-height:300px}.chap .tx{padding:40px 26px}.chap h2{font-size:44px}.chap.rev .im{order:-1}
+.facts{grid-template-columns:1fr 1fr}.facts div{border:0}.facts b{font-size:40px}.call .num{font-size:64px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Maquette V4 « Magazine » · photos issues du site actuel</div>
+
+<header class="cover">
+  <img class="bg" src="assets/photos/banniere-mosaique.jpg" alt="Piscine vue du dessus">
+  <div class="wrap">
+    <nav><img src="assets/logo.svg" alt="Piscine 40"><div class="links"><a>Réalisations</a><a>Savoir-faire</a><a>Contact</a><a class="btn light" href="#contact">06 65 67 14 12</a></div></nav>
+  </div>
+  <div class="bottom"><div class="wrap">
+    <div class="word">PISCINE</div>
+    <div class="row"><p>Création, rénovation et entretien de piscines dans les Landes, autour de Mont-de-Marsan.</p><b>Piscines lagon & traditionnelles</b></div>
+  </div></div>
+</header>
+
+<section>
+  <div class="wrap edito">
+    <blockquote>Des piscines pensées pour <span>votre jardin</span>, pas sorties d'un catalogue.</blockquote>
+    <div class="cols">
+      <p>Chaque bassin commence par une visite de votre terrain. On regarde l'espace, l'ensoleillement, vos envies, puis on dessine une piscine qui s'y intègre.</p>
+      <p>Lagon aux formes naturelles ou bassin traditionnel, nous suivons le chantier du terrassement à la mise en eau.</p>
+      <div class="sign"><img src="assets/logo.svg" alt=""><div><b>Piscine 40</b><br><span style="color:var(--grey)">Pisciniste au Frêche (40)</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap gal-h"><div><span class="label">Réalisations</span><h2>Nos derniers bassins</h2></div><div class="arrows"><span>←</span><span class="on">→</span></div></div>
+  <div class="scroller">
+    <figure><div class="im"><img src="assets/photos/piscine-cascade-bois.jpg" alt=""></div><figcaption><b>Cascade et terrasse bois</b><span>Landes</span></figcaption></figure>
+    <figure><div class="im"><img src="assets/photos/piscine-finitions.jpg" alt=""></div><figcaption><b>Finitions</b><span>Landes</span></figcaption></figure>
+    <figure><div class="im"><img src="assets/photos/piscine-volet.jpg" alt=""></div><figcaption><b>Volet de sécurité</b><span>Landes</span></figcaption></figure>
+    <figure><div class="im"><img src="assets/photos/piscine-terrasse-bois.jpg" alt=""></div><figcaption><b>Terrasse bois</b><span>Landes</span></figcaption></figure>
+    <figure><div class="im"><img src="assets/photos/piscine-cascade-claire.jpg" alt=""></div><figcaption><b>Eau claire et cascade</b><span>Landes</span></figcaption></figure>
+    <figure><div class="im"><img src="assets/photos/piscine-dalles.jpg" alt=""></div><figcaption><b>Plage en dalles</b><span>Landes</span></figcaption></figure>
+  </div>
+</section>
+
+<div class="chap">
+  <div class="im"><img src="assets/photos/banniere-lagon.jpg" alt="" style="object-position:center 85%"></div>
+  <div class="tx"><span class="kick">Signature</span><h2>Le lagon</h2><p>Formes organiques, plage immergée : une baignade comme à la mer, au fond du jardin. Et souvent pas plus chère qu'une piscine traditionnelle.</p><img class="leaf" src="assets/feuille-blanche.svg" alt=""></div>
+</div>
+<div class="chap light rev">
+  <div class="tx"><span class="kick">Classique</span><h2>La traditionnelle</h2><p>Un bassin maçonné sur mesure, avec des matériaux choisis pour durer et des finitions soignées.</p><ul><li>Liner</li><li>Margelles</li><li>Plages et terrasses</li></ul></div>
+  <div class="im"><img src="assets/photos/piscine-plage-beton.jpg" alt=""></div>
+</div>
+<div class="chap alt">
+  <div class="im"><img src="assets/photos/maconnerie-2.jpg" alt=""></div>
+  <div class="tx"><span class="kick">Et autour</span><h2>Rénovation, entretien, maçonnerie</h2><p>Changement de liner, remise à neuf, entretien annuel, mais aussi terrasses, murs de soutènement et assainissement.</p><ul><li>Rénovation</li><li>Entretien</li><li>Maçonnerie</li><li>Assainissement</li></ul></div>
+</div>
+
+<section>
+  <div class="wrap facts">
+    <div><b>10 ans +</b><span>d'expérience</span></div>
+    <div><b>Sur mesure</b><span>chaque projet est unique</span></div>
+    <div><b>Décennale</b><span>sur chaque chantier</span></div>
+    <div><b>Landes</b><span>Mont-de-Marsan, Dax, Saint-Sever, Aire-sur-l'Adour</span></div>
+  </div>
+</section>
+
+<section class="call" id="contact">
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute;top:0;left:0;background:var(--white)"><path d="M0 50 C 300 10 600 90 900 50 C 1150 20 1300 40 1440 30 V120 H0Z" fill="#213465"/></svg>
+  <div class="wrap" style="padding-top:60px">
+    <span class="kick">Un projet ? Appelez-nous</span>
+    <span class="num">06 65 67 14 12</span>
+    <p>Du lundi au vendredi, de 8h à 19h · 350 Route de Pinton, 40190 Le Frêche</p>
+    <div class="ctas"><a class="btn light">Demander un devis gratuit</a><a class="btn line">Écrire un message</a></div>
+    <div class="meta"><span>Piscine 40 · Pisciniste dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div>
+  </div>
+</section>
+</body>
+</html>
