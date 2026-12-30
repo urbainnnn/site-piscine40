@@ -29,6 +29,30 @@ header nav a.btn{padding:9px 18px;color:#fff}
 .stage .browser{position:absolute;width:62%;left:19%;top:0;z-index:2}
 .stage .b2{width:44%;left:0;top:90px;transform:rotate(-6deg);z-index:1;opacity:.95}
 .stage .b3{width:44%;left:auto;right:0;top:90px;transform:rotate(6deg);z-index:1;opacity:.95}
+.mock{background:#fff;font-family:"DM Sans",sans-serif;--c:#1f3a5f;--a:#e8a87c;--l:#e8eef5}
+.mock.m2{--c:#2f4a32;--a:#c9b37e;--l:#e6eddf}.mock.m3{--c:#5a3a28;--a:#e2b46d;--l:#f4e9dc}.mock.m4{--c:#3b3170;--a:#f0a6b8;--l:#ecebf6}
+.mnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;font-size:12px}
+.mnav b{color:var(--c);font-weight:700;white-space:nowrap}
+.mnav span{display:flex;gap:8px}.mnav span i{width:34px;height:6px;border-radius:3px;background:#e7e2dc}
+.mnav em{font-style:normal;background:var(--c);color:#fff;border-radius:999px;padding:3px 10px;font-size:11px}
+.mhero{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:center;padding:18px 16px 20px;background:var(--l)}
+.mhero small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--c);opacity:.7}
+.mhero strong{display:block;font-family:"Bricolage Grotesque";font-weight:800;color:var(--c);font-size:26px;line-height:1;letter-spacing:-.03em;margin:6px 0 10px}
+.mhero p{height:7px;border-radius:4px;background:rgba(0,0,0,.12);margin-bottom:6px}.mhero p.s{width:70%}
+.mhero em{display:inline-block;margin-top:8px;font-style:normal;font-size:11px;font-weight:700;background:var(--a);color:var(--c);border-radius:999px;padding:5px 12px}
+.mimg{aspect-ratio:4/3;border-radius:12px;background:linear-gradient(160deg,var(--a),var(--c))}
+.mock.m1 .mimg{background:linear-gradient(160deg,#8fc3e6,#1f3a5f)}
+.mock.m2 .mimg{background:radial-gradient(circle at 30% 30%,#a9c48a,#2f4a32)}
+.mock.m3 .mimg{background:radial-gradient(circle at 60% 40%,#f1cf8f,#8a5634)}
+.mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px 16px 18px}
+.mcards i{height:54px;border-radius:10px;background:var(--l)}
+.mphone{aspect-ratio:9/16;border-radius:14px;border:4px solid var(--ink);background:#fff;overflow:hidden;display:flex;flex-direction:column;gap:5px;padding:0 0 8px;box-shadow:0 10px 20px -12px rgba(43,35,32,.5)}
+.mphone span{height:42%;background:linear-gradient(160deg,var(--a),var(--c))}
+.mphone b{height:9px;margin:4px 7px 0;border-radius:4px;background:var(--c)}
+.mphone i{height:5px;margin:0 7px;border-radius:3px;background:#e7e2dc}
+.mphone em{margin:auto 7px 0;height:14px;border-radius:999px;background:var(--a)}
+.side .shots .mphone{--c:#1f3a5f;--a:#e8a87c}
+.side .shots .m2{--c:#2f4a32;--a:#c9b37e}.side .shots .m3{--c:#5a3a28;--a:#e2b46d}.side .shots .m4{--c:#3b3170;--a:#f0a6b8}
 .band{background:var(--ink);color:var(--cream);overflow:hidden;padding:22px 0;position:relative;z-index:3}
 .band div{display:flex;gap:40px;white-space:nowrap;font-family:"Bricolage Grotesque";font-weight:700;font-size:34px;animation:roll 28s linear infinite;width:max-content}
 .band span::after{content:"✦";color:var(--apricot);margin-left:40px}
@@ -90,11 +114,12 @@ section{padding:110px 0}
 footer{padding:40px 0;font-size:14px;color:var(--brown)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center}
 @media(max-width:960px){
+  .mhero strong{font-size:20px}.mnav span{display:none}
   header nav a:not(.btn){display:none}
   header nav{background:none;box-shadow:none;padding:0}
   .hero{padding-top:36px}.hero h1{font-size:54px}.hero h1 .x{border-radius:16px;padding:0 12px 4px}
   .hero p{font-size:18px}
-  .stage{height:230px}.stage .browser{width:80%;left:10%}.stage .b2,.stage .b3{display:none}
+  .stage{height:290px}.stage .browser{width:80%;left:10%}.stage .b2,.stage .b3{display:none}
   .band div{font-size:24px}
   .title h2{font-size:42px}
   .tiles,.track,.case{grid-template-columns:1fr}
@@ -111,17 +136,17 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
 <div class="top">
 <header><div class="wrap">
   <a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a>
-  <nav><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#avant-apres">Réalisation</a><a class="btn" href="#contact">Devis gratuit</a></nav>
+  <nav><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#avant-apres">Avant / après</a><a class="btn" href="#contact">Devis gratuit</a></nav>
 </div></header>
 <div class="hero"><div class="wrap">
   <span class="pill"><b>Dispo</b>Nouveaux projets en ce moment</span>
   <h1>Votre métier mérite un <span>vrai</span> <span class="x">site.</span></h1>
   <p>Sites vitrines, refontes et automatisations pour les artisans et indépendants qui ont mieux à faire que de la paperasse.</p>
-  <div class="ctas"><a class="btn" href="#contact">Lancer mon projet</a><a class="btn ghost" href="#avant-apres">Voir l'avant / après</a></div>
+  <div class="ctas"><a class="btn" href="#contact">Lancer mon projet</a><a class="btn ghost" href="#avant-apres">Voir ce qu'on peut faire</a></div>
   <div class="stage">
-    <div class="browser b2"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/p40-v1-vagues.jpg" alt=""></div>
-    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>piscine40.triplerurban.fr</span></div><img src="assets/img/p40-v4-magazine.jpg" alt="Maquette du site Piscine 40"></div>
-    <div class="browser b3"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/p40-v3-projet.jpg" alt=""></div>
+    <div class="browser b2"><div class="bar"><i></i><i></i><i></i><span>paysagiste-exemple.fr</span></div><div class="mock m2" aria-hidden="true"><div class="mnav"><b>Jardins</b><span><i></i><i></i><i></i></span><em>Devis</em></div><div class="mhero"><div><small>Exemple</small><strong>Des jardins qui durent.</strong><p></p><p class="s"></p><em>Nous appeler</em></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>votre-entreprise.fr</span></div><div class="mock m1" aria-hidden="true"><div class="mnav"><b>Votre entreprise</b><span><i></i><i></i><i></i></span><em>Devis</em></div><div class="mhero"><div><small>Exemple</small><strong>Votre métier, en grand.</strong><p></p><p class="s"></p><em>Nous appeler</em></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
+    <div class="browser b3"><div class="bar"><i></i><i></i><i></i><span>boulangerie-exemple.fr</span></div><div class="mock m3" aria-hidden="true"><div class="mnav"><b>Le Fournil</b><span><i></i><i></i><i></i></span><em>Devis</em></div><div class="mhero"><div><small>Exemple</small><strong>Le pain du quartier.</strong><p></p><p class="s"></p><em>Nous appeler</em></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
   </div>
 </div></div>
 </div>
@@ -131,7 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
   <div class="title"><span class="kicker">Services</span><h2>Ce que le studio fait pour vous</h2></div>
   <div class="tiles">
     <article class="tile a"><span class="num">01</span>
-      <div class="browser mini"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/p40-v2-grand-bleu.jpg" alt=""></div>
+      <div class="browser mini"><div class="bar"><i></i><i></i><i></i><span>votre-entreprise.fr</span></div><div class="mock m1" aria-hidden="true"><div class="mnav"><b>Votre entreprise</b><span><i></i><i></i><i></i></span><em>Devis</em></div><div class="mhero"><div><small>Exemple</small><strong>Votre métier, en grand.</strong><p></p><p class="s"></p><em>Nous appeler</em></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
       <h3>Site vitrine</h3><p>Un site clair et rapide, avec vos photos de chantiers, vos services et un bouton pour vous appeler.</p>
       <div class="chips"><span>Maquettes au choix</span><span>Mobile</span><span>Google local</span></div>
     </article>
@@ -152,20 +177,20 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center}
 </div></section>
 
 <section id="avant-apres"><div class="wrap">
-  <div class="title"><span class="kicker">Réalisation · Piscine 40</span><h2>Avant / après</h2><p>Pisciniste dans les Landes, spécialiste des piscines lagon. Refonte en cours.</p></div>
+  <div class="title"><span class="kicker">Ce qu'on peut faire</span><h2>Avant / après</h2><p>Ce que change un site pensé pour votre métier, plutôt qu'un modèle tout fait.</p></div>
   <div class="case">
     <div class="side before"><small>Avant</small><h3>Un site comme les autres</h3>
-      <ul><li>Textes génériques</li><li>Spécialité lagon invisible</li><li>Une seule page</li></ul>
+      <ul><li>Des textes génériques</li><li>Des photos de banque d'images</li><li>Rien qui donne envie d'appeler</li></ul>
       <div class="ghostsite" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
-    <div class="side after"><small>Après</small><h3>Quatre directions à son image</h3>
-      <ul><li>Ses vraies photos de chantiers</li><li>Les couleurs de son logo</li><li>Un questionnaire pour choisir</li></ul>
-      <div class="shots"><img src="assets/img/p40-v1-vagues-mobile.jpg" alt="V1"><img src="assets/img/p40-v2-grand-bleu-mobile.jpg" alt="V2"><img src="assets/img/p40-v3-projet-mobile.jpg" alt="V3"><img src="assets/img/p40-v4-magazine-mobile.jpg" alt="V4"></div></div>
+    <div class="side after"><small>Après</small><h3>Un site à votre image</h3>
+      <ul><li>Vos vraies photos de chantiers</li><li>Vos couleurs et votre logo</li><li>Plusieurs maquettes pour choisir</li></ul>
+      <div class="shots" aria-hidden="true"><div class="mphone m1"><span></span><b></b><i></i><i></i><em></em></div><div class="mphone m2"><span></span><b></b><i></i><i></i><em></em></div><div class="mphone m3"><span></span><b></b><i></i><i></i><em></em></div><div class="mphone m4"><span></span><b></b><i></i><i></i><em></em></div></div></div>
   </div>
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap"><div class="box">
   <h2>On s'y met ?</h2>
-  <p>Racontez votre projet en quelques lignes. Réponse sous 48 h, devis gratuit.</p>
+  <p>Racontez votre projet en quelques lignes. Réponse sous 48&nbsp;h, devis gratuit.</p>
   <a class="btn" href="mailto:contact@triplerurban.fr">contact@triplerurban.fr</a>
   <div class="info">ou au 06 00 00 00 00</div>
 </div></div></section>
