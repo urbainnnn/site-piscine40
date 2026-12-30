@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Piscine 40 — Propositions de maquettes</title>
-<meta name="claude:search" content="Page de présentation de quatre maquettes de site internet pour un pisciniste des Landes. On compare les versions Vagues, Grand bleu, Devis et Galerie à partir de leurs aperçus, puis on ouvre chacune. Style bleu marine et bleu ciel, avec logo rond et feuillages.">
+<meta name="claude:search" content="Page de présentation de quatre maquettes de site internet pour un pisciniste des Landes. On compare les versions Vagues, Grand bleu, Votre projet et Magazine à partir de leurs aperçus, puis on remplit un questionnaire sur ses préférences et les besoins du site, et on copie ses réponses. Style bleu marine et bleu ciel, avec logo rond et feuillages.">
 <link rel="stylesheet" href="assets/base.css">
 <style>
 body{background:var(--ice)}
@@ -23,6 +23,34 @@ body{background:var(--ice)}
 .card .acts{display:flex;gap:10px;flex-wrap:wrap}
 .disc{max-width:680px;margin:18px auto 0 !important;font-size:15px;color:var(--sky) !important}
 .foot{text-align:center;color:var(--grey);font-size:16px;max-width:760px;margin:0 auto;padding:0 20px 56px}
+.sep{max-width:1200px;margin:10px auto 0;padding:0 24px}
+.sep svg{display:block;width:100%;height:40px}
+.quest{padding:50px 0 90px}
+.qwrap{max-width:900px;margin:0 auto;padding:0 24px}
+.qhead{text-align:center;margin-bottom:40px}
+.qhead h2{font-size:52px;color:var(--navy);margin:10px 0}
+.qhead p{color:var(--grey)}
+.block{background:#fff;border-radius:24px;padding:34px;margin-bottom:22px;box-shadow:0 10px 30px rgba(33,52,101,.08)}
+.block h3{font-size:34px;color:var(--navy);margin-bottom:18px}
+.q{margin-bottom:20px}
+.q label:not(.chip),.ql,.vcard label:not(.chip){display:block;font-weight:700;color:var(--ink);margin-bottom:8px}
+.vcard label:not(.chip){margin-top:14px;font-size:15px}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--ice);border:1.5px solid #dbe4f0;border-radius:14px;padding:12px 14px;resize:vertical}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--mid);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:10px 16px;border-radius:999px;border:1.5px solid var(--mist);color:var(--navy);font-weight:600;font-size:15px;cursor:pointer;min-height:44px}
+.chip input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:6px 0 22px}
+.vcard{border:1.5px solid #e1e9f4;border-radius:20px;padding:22px}
+.vcard h4{font-family:"Barlow Condensed";font-size:26px;font-weight:600;color:var(--navy);margin-bottom:10px}
+.send{text-align:center;background:var(--navy);color:#fff;border-radius:24px;padding:36px}
+.send p{color:#cdd9ea;margin-bottom:16px}
+.send .btn{background:#fff;color:var(--navy);border:0;cursor:pointer;font:inherit;font-weight:700;min-height:48px}
+#copied{display:block;margin-top:12px;color:var(--sky);min-height:1.5em}
+#out{margin-top:14px;text-align:left}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}.block{padding:22px}.qhead h2{font-size:38px}}
 @media(max-width:860px){.grid{grid-template-columns:1fr}.top h1{font-size:38px}.card .im{height:260px}}
 </style>
 </head>
@@ -40,5 +68,63 @@ body{background:var(--ice)}
   <div class="card"><div class="im"><img src="apercus/v3-projet-vignette.jpg" alt="Aperçu V3"></div><div class="t"><b>V3</b><h2>Votre projet</h2><p>Pensée pour faire venir des demandes : choix du projet en grandes photos, parcours du chantier, mini-devis en 3 étapes.</p><div class="acts"><a class="btn" href="v3-projet.html">Voir la maquette</a></div></div></div>
   <div class="card"><div class="im"><img src="apercus/v4-magazine-vignette.jpg" alt="Aperçu V4"></div><div class="t"><b>V4</b><h2>Magazine</h2><p>Grandes photos plein écran, le mot « PISCINE » en très grand comme sur le logo, galerie qui défile.</p><div class="acts"><a class="btn" href="v4-magazine.html">Voir la maquette</a></div></div></div>
 </div>
+<div class="sep"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 C 150 0 300 40 450 20 C 600 0 750 40 900 20 C 1050 0 1150 30 1200 20" fill="none" stroke="#9fb2ce" stroke-width="2"/></svg></div>
+<section class="quest" id="questionnaire"><div class="qwrap">
+<div class="qhead"><span class="label">Questionnaire</span><h2>Quelques questions pour la suite</h2><p>Pas besoin de tout remplir. À la fin, un bouton copie toutes les réponses pour les envoyer par message.</p></div>
+<div class="block"><h3>Qui répond ?</h3><div class="q"><label for="q-nom">Prénom</label><input type="text" id="q-nom" autocomplete="off"></div></div>
+<div class="block"><h3>Les maquettes</h3>
+<div class="q"><span class="ql">Quelle version plaît le plus ?</span><div class="chips"><label class="chip"><input type="radio" name="pref" id="q-pref-0" value="V1 · Vagues"><span>V1 · Vagues</span></label><label class="chip"><input type="radio" name="pref" id="q-pref-1" value="V2 · Grand bleu"><span>V2 · Grand bleu</span></label><label class="chip"><input type="radio" name="pref" id="q-pref-2" value="V3 · Votre projet"><span>V3 · Votre projet</span></label><label class="chip"><input type="radio" name="pref" id="q-pref-3" value="V4 · Magazine"><span>V4 · Magazine</span></label><label class="chip"><input type="radio" name="pref" id="q-pref-4" value="Un mélange de plusieurs"><span>Un mélange de plusieurs</span></label></div></div>
+<div class="vgrid">
+<div class="vcard"><h4>V1 · Vagues</h4><span class="ql">Ce qui plaît</span><div class="chips"><label class="chip"><input type="checkbox" id="q-v1-0" data-q="La photo dans un cercle"><span>La photo dans un cercle</span></label><label class="chip"><input type="checkbox" id="q-v1-1" data-q="Les vagues entre les sections"><span>Les vagues entre les sections</span></label><label class="chip"><input type="checkbox" id="q-v1-2" data-q="Les étapes du chantier en photos"><span>Les étapes du chantier en photos</span></label><label class="chip"><input type="checkbox" id="q-v1-3" data-q="L&#x27;ambiance claire"><span>L&#x27;ambiance claire</span></label><label class="chip"><input type="checkbox" id="q-v1-4" data-q="Les couleurs"><span>Les couleurs</span></label></div><label for="q-v1-plus">Autre chose qui plaît ?</label><textarea id="q-v1-plus" rows="2"></textarea><label for="q-v1-moins">Ce qui plaît moins ?</label><textarea id="q-v1-moins" rows="2"></textarea></div>
+<div class="vcard"><h4>V2 · Grand bleu</h4><span class="ql">Ce qui plaît</span><div class="chips"><label class="chip"><input type="checkbox" id="q-v2-0" data-q="Le grand « 40 » sur la photo"><span>Le grand « 40 » sur la photo</span></label><label class="chip"><input type="checkbox" id="q-v2-1" data-q="L&#x27;ambiance bleu nuit"><span>L&#x27;ambiance bleu nuit</span></label><label class="chip"><input type="checkbox" id="q-v2-2" data-q="La liste des services avec photos"><span>La liste des services avec photos</span></label><label class="chip"><input type="checkbox" id="q-v2-3" data-q="Le bandeau piscine lagon"><span>Le bandeau piscine lagon</span></label><label class="chip"><input type="checkbox" id="q-v2-4" data-q="Les couleurs"><span>Les couleurs</span></label></div><label for="q-v2-plus">Autre chose qui plaît ?</label><textarea id="q-v2-plus" rows="2"></textarea><label for="q-v2-moins">Ce qui plaît moins ?</label><textarea id="q-v2-moins" rows="2"></textarea></div>
+<div class="vcard"><h4>V3 · Votre projet</h4><span class="ql">Ce qui plaît</span><div class="chips"><label class="chip"><input type="checkbox" id="q-v3-0" data-q="Les tuiles pour choisir son projet"><span>Les tuiles pour choisir son projet</span></label><label class="chip"><input type="checkbox" id="q-v3-1" data-q="Le parcours du chantier en vague"><span>Le parcours du chantier en vague</span></label><label class="chip"><input type="checkbox" id="q-v3-2" data-q="Le comparatif chantier / terminé"><span>Le comparatif chantier / terminé</span></label><label class="chip"><input type="checkbox" id="q-v3-3" data-q="Le mini-devis en 3 étapes"><span>Le mini-devis en 3 étapes</span></label><label class="chip"><input type="checkbox" id="q-v3-4" data-q="La FAQ"><span>La FAQ</span></label></div><label for="q-v3-plus">Autre chose qui plaît ?</label><textarea id="q-v3-plus" rows="2"></textarea><label for="q-v3-moins">Ce qui plaît moins ?</label><textarea id="q-v3-moins" rows="2"></textarea></div>
+<div class="vcard"><h4>V4 · Magazine</h4><span class="ql">Ce qui plaît</span><div class="chips"><label class="chip"><input type="checkbox" id="q-v4-0" data-q="Le grand mot « PISCINE »"><span>Le grand mot « PISCINE »</span></label><label class="chip"><input type="checkbox" id="q-v4-1" data-q="La galerie qui défile"><span>La galerie qui défile</span></label><label class="chip"><input type="checkbox" id="q-v4-2" data-q="Les chapitres pleine largeur"><span>Les chapitres pleine largeur</span></label><label class="chip"><input type="checkbox" id="q-v4-3" data-q="Le grand numéro de téléphone"><span>Le grand numéro de téléphone</span></label><label class="chip"><input type="checkbox" id="q-v4-4" data-q="Le côté épuré"><span>Le côté épuré</span></label></div><label for="q-v4-plus">Autre chose qui plaît ?</label><textarea id="q-v4-plus" rows="2"></textarea><label for="q-v4-moins">Ce qui plaît moins ?</label><textarea id="q-v4-moins" rows="2"></textarea></div>
+</div>
+<div class="q"><span class="ql">Plutôt une ambiance…</span><div class="chips"><label class="chip"><input type="radio" name="amb" id="q-amb-0" value="Claire"><span>Claire</span></label><label class="chip"><input type="radio" name="amb" id="q-amb-1" value="Sombre"><span>Sombre</span></label><label class="chip"><input type="radio" name="amb" id="q-amb-2" value="Peu importe"><span>Peu importe</span></label></div></div>
+<div class="q"><label for="q-mix">Si mélange : quels éléments de quelles versions ?</label><textarea id="q-mix" rows="2" placeholder="Exemple : l&#x27;accueil de la V2 avec la galerie de la V4"></textarea></div>
+</div>
+<div class="block"><h3>L'essentiel</h3><div class="q"><label for="q-metier">Quel est le métier exactement, et quels travaux sont à mettre en avant ?</label><textarea id="q-metier" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-zone">Les chantiers se font dans quel secteur ? (villes, département)</label><textarea id="q-zone" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-objectif">Le site servirait surtout à quoi ? (trouver des clients, recevoir des demandes de devis, avoir une vitrine…)</label><textarea id="q-objectif" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-contact">Comment les clients doivent-ils pouvoir prendre contact ? (téléphone, formulaire, WhatsApp)</label><textarea id="q-contact" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-photos">Y a-t-il des photos de chantiers ? Même prises au téléphone, ça suffit.</label><textarea id="q-photos" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-logo">Y a-t-il déjà un logo ou des couleurs pour l'entreprise ?</label><textarea id="q-logo" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-infos">Les infos de base : nom de l'entreprise, téléphone, e-mail et numéro de SIRET.</label><textarea id="q-infos" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-delai">Y a-t-il une date souhaitée et un budget en tête ?</label><textarea id="q-delai" rows="2" placeholder=""></textarea></div></div>
+<div class="block"><h3>Pour la suite du site</h3><div class="q"><label for="q-lagon">Y a-t-il des photos de piscines lagon, ou des photos avant / après d'un même chantier ?</label><textarea id="q-lagon" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-priorite">Quelles prestations sont prioritaires ? Y en a-t-il à retirer du site ?</label><textarea id="q-priorite" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-avis">Existe-t-il une fiche Google avec des avis clients à afficher sur le site ?</label><textarea id="q-avis" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-reseaux">Quels réseaux sociaux mettre en avant (Facebook, Instagram, TikTok) ?</label><textarea id="q-reseaux" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-obat">Le site actuel est sur Obat Studio : l'abonnement est-il à garder ou à arrêter ? Combien coûte-t-il ?</label><textarea id="q-obat" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-domaine">Le nom de domaine piscine40.fr : qui le gère, et y a-t-il un accès ?</label><textarea id="q-domaine" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-mail">Une adresse e-mail pro est-elle souhaitée (par exemple contact@piscine40.fr) ?</label><textarea id="q-mail" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-assur">Pour les mentions légales : nom de l'assureur décennal et numéro de contrat.</label><textarea id="q-assur" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-duree">Combien de temps durent les travaux en général ? (pour répondre aux clients sur le site)</label><textarea id="q-duree" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-maj">Après la mise en ligne, qui ajoutera les nouvelles réalisations ?</label><textarea id="q-maj" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-autre">Autre chose à ajouter ?</label><textarea id="q-autre" rows="4" placeholder=""></textarea></div></div>
+<div class="send"><p>Une fois rempli, copiez les réponses et envoyez-les par message.</p><button type="button" class="btn" id="copy">Copier mes réponses</button><span id="copied" role="status"></span><textarea id="out" readonly rows="8" hidden aria-label="Réponses à copier"></textarea></div>
+</div></section>
+<script>
+{
+const qs=[...document.querySelectorAll('#questionnaire .q, #questionnaire .vcard, #questionnaire .block h3')];
+const KEY='p40-questionnaire';
+const fields=[...document.querySelectorAll('#questionnaire input, #questionnaire textarea:not(#out)')];
+try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');fields.forEach(e=>{if(!(e.id in d))return;if(e.type==='checkbox'||e.type==='radio')e.checked=d[e.id];else e.value=d[e.id];});}catch(e){}
+const save=()=>{try{const d={};fields.forEach(e=>d[e.id]=(e.type==='checkbox'||e.type==='radio')?e.checked:e.value);localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}};
+document.getElementById('questionnaire').addEventListener('input',save);
+document.getElementById('questionnaire').addEventListener('change',save);
+const text=()=>{
+  const secs=[];let cur=null;
+  for(const el of qs){
+    if(el.tagName==='H3'){cur={t:el.textContent,l:[]};secs.push(cur);continue;}
+    if(el.classList.contains('vcard')){
+      const likes=[...el.querySelectorAll('input:checked')].map(i=>i.dataset.q);
+      const tas=[...el.querySelectorAll('textarea')].filter(x=>x.value.trim());
+      if(!likes.length&&!tas.length)continue;
+      cur.l.push(el.querySelector('h4').textContent);
+      if(likes.length)cur.l.push('  Ce qui plaît : '+likes.join(', '));
+      tas.forEach(x=>cur.l.push('  '+document.querySelector('label[for="'+x.id+'"]').textContent+' '+x.value.trim()));
+      continue;
+    }
+    if(el.closest('.vcard'))continue;
+    const lab=(el.querySelector('label,.ql')||{}).textContent||'';
+    const checked=[...el.querySelectorAll('input:checked')].map(i=>i.value);
+    const val=checked.length?checked.join(', '):((el.querySelector('input[type=text],textarea')||{}).value||'').trim();
+    if(val)cur.l.push(lab+'\n  '+val);
+  }
+  const body=secs.filter(x=>x.l.length).map(x=>'== '+x.t+' ==\n'+x.l.join('\n')).join('\n\n');
+  return 'Réponses au questionnaire Piscine 40\n\n'+(body||'(aucune réponse)');
+};
+const out=document.getElementById('out'),msg=document.getElementById('copied');
+document.getElementById('copy').addEventListener('click',async()=>{
+  const t=text();out.value=t;
+  try{await navigator.clipboard.writeText(t);msg.textContent='Réponses copiées, il ne reste qu\'à les coller dans un message.';out.hidden=true;}
+  catch(e){out.hidden=false;out.focus();out.select();msg.textContent='Copie automatique impossible : sélectionnez le texte ci-dessous et copiez-le.';}
+});
+}
+</script>
 </body>
 </html>
