@@ -1,6 +1,12 @@
 .git
 .git/*
-wrangler.jsonc
 .assetsignore
+wrangler.jsonc
 README.md
-robots.txt.bak
+.nojekyll
+admin
+admin/*
+outils
+outils/*
+triplerurban
+triplerurban/*
