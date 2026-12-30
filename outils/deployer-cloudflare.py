@@ -9,7 +9,7 @@ TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "proxy-injected")
 NAME = os.environ.get("CF_WORKER", "piscine40")
 API = f"https://api.cloudflare.com/client/v4/accounts/{ACC}"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = ("README", "wrangler.jsonc", ".assetsignore", ".nojekyll", "outils/", ".gitignore")
+SKIP = ("README", "wrangler.jsonc", ".assetsignore", ".nojekyll", "outils/", ".gitignore", "admin/", "triplerurban/")
 
 def call(method, path, body=None, ctype="application/json", raw=False):
     data = body if raw or body is None else json.dumps(body).encode()
