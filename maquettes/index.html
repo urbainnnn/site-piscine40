@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Piscine 40 — Propositions de maquettes</title>
 <meta name="claude:search" content="Page de présentation de quatre maquettes de site internet pour un pisciniste des Landes. On compare les versions Vagues, Grand bleu, Votre projet et Magazine à partir de leurs aperçus, puis on remplit un questionnaire sur ses préférences et les besoins du site, et on copie ses réponses. Style bleu marine et bleu ciel, avec logo rond et feuillages.">
 <link rel="stylesheet" href="assets/base.css">
@@ -47,7 +48,10 @@ input[type=text]:focus,textarea:focus{outline:none;border-color:var(--mid);backg
 .vcard h4{font-family:"Barlow Condensed";font-size:26px;font-weight:600;color:var(--navy);margin-bottom:10px}
 .send{text-align:center;background:var(--navy);color:#fff;border-radius:24px;padding:36px}
 .send p{color:#cdd9ea;margin-bottom:16px}
+.sbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .send .btn{background:#fff;color:var(--navy);border:0;cursor:pointer;font:inherit;font-weight:700;min-height:48px}
+.send .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.send .btn[disabled]{opacity:.6;cursor:wait}
 #copied{display:block;margin-top:12px;color:var(--sky);min-height:1.5em}
 #out{margin-top:14px;text-align:left}
 @media(max-width:860px){.vgrid{grid-template-columns:1fr}.block{padding:22px}.qhead h2{font-size:38px}}
@@ -85,7 +89,7 @@ input[type=text]:focus,textarea:focus{outline:none;border-color:var(--mid);backg
 </div>
 <div class="block"><h3>L'essentiel</h3><div class="q"><label for="q-metier">Quel est le métier exactement, et quels travaux sont à mettre en avant ?</label><textarea id="q-metier" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-zone">Les chantiers se font dans quel secteur ? (villes, département)</label><textarea id="q-zone" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-objectif">Le site servirait surtout à quoi ? (trouver des clients, recevoir des demandes de devis, avoir une vitrine…)</label><textarea id="q-objectif" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-contact">Comment les clients doivent-ils pouvoir prendre contact ? (téléphone, formulaire, WhatsApp)</label><textarea id="q-contact" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-photos">Y a-t-il des photos de chantiers ? Même prises au téléphone, ça suffit.</label><textarea id="q-photos" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-logo">Y a-t-il déjà un logo ou des couleurs pour l'entreprise ?</label><textarea id="q-logo" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-infos">Les infos de base : nom de l'entreprise, téléphone, e-mail et numéro de SIRET.</label><textarea id="q-infos" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-delai">Y a-t-il une date souhaitée et un budget en tête ?</label><textarea id="q-delai" rows="2" placeholder=""></textarea></div></div>
 <div class="block"><h3>Pour la suite du site</h3><div class="q"><label for="q-lagon">Y a-t-il des photos de piscines lagon, ou des photos avant / après d'un même chantier ?</label><textarea id="q-lagon" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-priorite">Quelles prestations sont prioritaires ? Y en a-t-il à retirer du site ?</label><textarea id="q-priorite" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-avis">Existe-t-il une fiche Google avec des avis clients à afficher sur le site ?</label><textarea id="q-avis" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-reseaux">Quels réseaux sociaux mettre en avant (Facebook, Instagram, TikTok) ?</label><textarea id="q-reseaux" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-obat">Le site actuel est sur Obat Studio : l'abonnement est-il à garder ou à arrêter ? Combien coûte-t-il ?</label><textarea id="q-obat" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-domaine">Le nom de domaine piscine40.fr : qui le gère, et y a-t-il un accès ?</label><textarea id="q-domaine" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-mail">Une adresse e-mail pro est-elle souhaitée (par exemple contact@piscine40.fr) ?</label><textarea id="q-mail" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-assur">Pour les mentions légales : nom de l'assureur décennal et numéro de contrat.</label><textarea id="q-assur" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-duree">Combien de temps durent les travaux en général ? (pour répondre aux clients sur le site)</label><textarea id="q-duree" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-maj">Après la mise en ligne, qui ajoutera les nouvelles réalisations ?</label><textarea id="q-maj" rows="2" placeholder=""></textarea></div><div class="q"><label for="q-autre">Autre chose à ajouter ?</label><textarea id="q-autre" rows="4" placeholder=""></textarea></div></div>
-<div class="send"><p>Une fois rempli, copiez les réponses et envoyez-les par message.</p><button type="button" class="btn" id="copy">Copier mes réponses</button><span id="copied" role="status"></span><textarea id="out" readonly rows="8" hidden aria-label="Réponses à copier"></textarea></div>
+<div class="send"><p>Une fois rempli, un clic suffit pour envoyer vos réponses.</p><div class="sbtns"><button type="button" class="btn" id="send">Envoyer mes réponses</button><button type="button" class="btn ghost" id="copy">Copier mes réponses</button></div><input type="checkbox" id="botcheck" tabindex="-1" autocomplete="off" hidden><span id="copied" role="status"></span><textarea id="out" readonly rows="8" hidden aria-label="Réponses à copier"></textarea></div>
 </div></section>
 <script>
 {
@@ -119,10 +123,31 @@ const text=()=>{
   return 'Réponses au questionnaire Piscine 40\n\n'+(body||'(aucune réponse)');
 };
 const out=document.getElementById('out'),msg=document.getElementById('copied');
-document.getElementById('copy').addEventListener('click',async()=>{
-  const t=text();out.value=t;
-  try{await navigator.clipboard.writeText(t);msg.textContent='Réponses copiées, il ne reste qu\'à les coller dans un message.';out.hidden=true;}
-  catch(e){out.hidden=false;out.focus();out.select();msg.textContent='Copie automatique impossible : sélectionnez le texte ci-dessous et copiez-le.';}
+// Clé Web3Forms (publique par conception) : les réponses arrivent par e-mail à l'adresse liée à cette clé.
+const WEB3FORMS_KEY='A_REMPLACER';
+const copy=async(t,ok)=>{
+  out.value=t;
+  try{await navigator.clipboard.writeText(t);msg.textContent=ok;out.hidden=true;}
+  catch(e){out.hidden=false;out.focus();out.select();msg.textContent='Sélectionnez le texte ci-dessous, copiez-le et envoyez-le par message.';}
+};
+document.getElementById('copy').addEventListener('click',()=>copy(text(),'Réponses copiées, il ne reste qu\'à les coller dans un message.'));
+const sendBtn=document.getElementById('send');
+sendBtn.addEventListener('click',async()=>{
+  const t=text();
+  if(document.getElementById('botcheck').checked)return;
+  if(!WEB3FORMS_KEY||WEB3FORMS_KEY==='A_REMPLACER'){copy(t,'L\'envoi automatique n\'est pas encore activé : les réponses ont été copiées, il ne reste qu\'à les coller dans un message.');return;}
+  sendBtn.disabled=true;msg.textContent='Envoi en cours…';
+  const nom=document.getElementById('q-nom').value.trim();
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'Questionnaire Piscine 40'+(nom?' — '+nom:''),from_name:nom||'Questionnaire Piscine 40',message:t})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||j.success===false)throw new Error(j.message||r.status);
+    msg.textContent='Merci ! Vos réponses ont bien été envoyées.';sendBtn.textContent='Réponses envoyées ✓';
+  }catch(e){
+    sendBtn.disabled=false;
+    copy(t,'L\'envoi n\'a pas fonctionné : les réponses ont été copiées, il ne reste qu\'à les coller dans un message.');
+  }
 });
 }
 </script>
