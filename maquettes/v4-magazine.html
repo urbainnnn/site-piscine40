@@ -7,13 +7,14 @@
 <title>Piscine 40 — Maquette V4 « Magazine »</title>
 <meta name="claude:search" content="Maquette de site pour un pisciniste en style magazine : photo plein écran, très grand mot PISCINE espacé comme sur le logo, galerie de réalisations qui défile horizontalement, chapitres pleine largeur alternant photo et bleu marine, grand numéro de téléphone.">
 <link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/maquette.css">
 <style>
 .cover{position:relative;height:880px;overflow:hidden;color:#fff}
 .cover>img.bg{position:absolute;inset:0}
 .cover:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(33,52,101,.55),rgba(33,52,101,.1) 35%,rgba(33,52,101,.15) 55%,rgba(33,52,101,.92))}
 .cover nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;height:110px}
 .cover nav img{width:78px;height:78px}
-.cover nav .links{display:flex;gap:34px;align-items:center;font-family:"Josefin Sans";text-transform:uppercase;letter-spacing:.22em;font-size:13px}
+.cover nav .links{display:flex;gap:34px;align-items:center;font-family:"Josefin Sans";text-transform:uppercase;letter-spacing:.22em;font-size:13px}.cover nav .links a:not(.btn){position:relative}.cover nav .links a:not(.btn):after{content:"";position:absolute;left:0;right:.22em;bottom:-6px;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .35s}.cover nav .links a:not(.btn):hover:after{transform:none}
 .cover .bottom{position:absolute;left:0;right:0;bottom:46px;z-index:2}
 .cover .word{font-family:"Josefin Sans";font-weight:300;font-size:150px;letter-spacing:.42em;line-height:1;white-space:nowrap;margin-right:-.42em}
 .cover .row{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:26px;border-top:1px solid rgba(255,255,255,.35);padding-top:22px}
@@ -29,17 +30,22 @@
 .gal-h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
 .gal-h h2{font-size:64px;color:var(--navy)}
 .arrows{display:flex;gap:10px}
-.arrows span{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;color:var(--navy);font-size:20px}
-.arrows span.on{background:var(--navy);color:#fff}
-.scroller{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;padding-left:max(28px,calc(50% - 572px));scroll-padding-left:max(28px,calc(50% - 572px));scrollbar-width:none}
+.arrows button{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;color:var(--navy);background:transparent;font-size:20px;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.arrows button:hover{transform:scale(1.07)}
+.arrows button.on{background:var(--navy);color:#fff}
+.prog4{max-width:1144px;margin:6px auto 0;height:3px;background:#dbe4f0;border-radius:3px;overflow:hidden;width:calc(100% - 56px)}.prog4 i{display:block;height:100%;width:0;background:var(--navy);transition:width .5s}
+.scroller{cursor:grab;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;padding-left:max(28px,calc(50% - 572px));scroll-padding-left:max(28px,calc(50% - 572px));scrollbar-width:none}
 .scroller figure{flex:0 0 360px;scroll-snap-align:start;min-width:0}
 .scroller figure:nth-child(3n+1){flex-basis:480px}
-.scroller .im{height:500px;border-radius:24px;overflow:hidden}
+.scroller.drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}.scroller::-webkit-scrollbar{display:none}
+.scroller .im{height:500px;border-radius:24px;overflow:hidden}.scroller img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1);-webkit-user-drag:none}.scroller figure:hover img{transform:scale(1.06)}
 .scroller figcaption{display:flex;justify-content:space-between;margin-top:12px;color:var(--grey);font-size:15px}
 .scroller figcaption b{color:var(--navy)}
 .chap{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
 .chap .im{position:relative;overflow:hidden}
-.chap .im img{position:absolute;inset:0}
+.chap .im img{position:absolute;inset:-8% 0;height:116%}
+.chap .im{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}.chap.rev .im{clip-path:inset(0 0 0 100%)}.chap.drawn .im{clip-path:inset(0 0 0 0)}
+@media(prefers-reduced-motion:reduce){.chap .im{clip-path:none!important}}
 .chap .tx{padding:80px 70px;display:flex;flex-direction:column;justify-content:center;background:var(--navy);color:#fff;position:relative;overflow:hidden}
 .chap.alt .tx{background:var(--deep)}
 .chap.light .tx{background:var(--ice);color:var(--ink)}
@@ -50,7 +56,7 @@
 .chap p{color:#d3def0;font-size:17px;max-width:460px}
 .chap.light p{color:var(--grey)}
 .chap ul{list-style:none;margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
-.chap li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-size:14px}
+.chap li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 16px;font-size:14px;transition:background .25s,color .25s}.chap li:hover{background:#fff;color:var(--navy)}
 .chap.light li{border-color:var(--mist);color:var(--navy)}
 .chap .leaf{width:150px;right:30px;bottom:30px;opacity:.18}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #dbe4f0;border-bottom:1px solid #dbe4f0}
@@ -61,7 +67,7 @@
 .call{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden}
 .call .wrap{position:relative;z-index:1}
 .call .kick{font-family:"Josefin Sans";font-weight:300;text-transform:uppercase;letter-spacing:.42em;color:var(--sky)}
-.call .num{display:block;font-family:"Barlow Condensed";font-weight:600;font-size:150px;line-height:1;margin:20px 0 10px;color:#fff}
+.call .num{transition:letter-spacing .4s;display:block;font-family:"Barlow Condensed";font-weight:600;font-size:150px;line-height:1;margin:20px 0 10px;color:#fff}
 .call p{color:#cdd9ea;margin-bottom:30px}
 .call .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .call .meta{margin-top:70px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mist);font-size:14px;border-top:1px solid rgba(255,255,255,.15);padding-top:24px}
@@ -74,17 +80,17 @@
 }
 </style>
 </head>
-<body>
+<body data-rv=".edito blockquote,.edito .cols>*,.gal-h>*,.chap .tx>*,.facts>div,.call .wrap>*" data-cta="#contact" data-cta-open="#mq-devis">
 <div class="ribbon"><a href="./" style="color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px">← Les 4 propositions</a> · Maquette V4 « Magazine » · photos issues du site actuel</div>
 
 <header class="cover">
-  <img class="bg" src="assets/photos/banniere-mosaique.jpg" alt="Piscine vue du dessus">
+  <img class="bg mq-kb" src="assets/photos/banniere-mosaique.jpg" alt="Piscine vue du dessus">
   <div class="wrap">
-    <nav><img src="assets/logo.svg" alt="Piscine 40"><div class="links"><a>Réalisations</a><a>Savoir-faire</a><a>Contact</a><a class="btn light" href="#contact">06 65 67 14 12</a></div></nav>
+    <nav><a href="#" class="mq-up"><img src="assets/logo.svg" alt="Piscine 40"></a><div class="links mq-up" style="--d:.15s" data-nav="light"><a href="#real">Réalisations</a><a href="#savoir">Savoir-faire</a><a href="#contact">Contact</a><a class="btn light" href="tel:0665671412">06 65 67 14 12</a></div></nav>
   </div>
   <div class="bottom"><div class="wrap">
-    <div class="word">PISCINE</div>
-    <div class="row"><p>Création, rénovation et entretien de piscines dans les Landes, autour de <span style="white-space:nowrap">Mont-de-Marsan</span>.</p><b>Piscines lagon & traditionnelles</b></div>
+    <div class="word" data-letters>PISCINE</div>
+    <div class="row mq-up" style="--d:.9s"><p>Création, rénovation et entretien de piscines dans les Landes, autour de <span style="white-space:nowrap">Mont-de-Marsan</span>.</p><b>Piscines lagon & traditionnelles</b></div>
   </div></div>
 </header>
 
@@ -99,9 +105,9 @@
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap gal-h"><div><span class="label">Réalisations</span><h2>Nos derniers bassins</h2></div><div class="arrows"><span>←</span><span class="on">→</span></div></div>
-  <div class="scroller">
+<section style="padding-top:0" id="real">
+  <div class="wrap gal-h"><div><span class="label">Réalisations</span><h2>Nos derniers bassins</h2></div><div class="arrows"><button type="button" class="prev" aria-label="Photos précédentes">←</button><button type="button" class="next on" aria-label="Photos suivantes">→</button></div></div>
+  <div class="scroller" data-lightbox>
     <figure><div class="im"><img src="assets/photos/piscine-cascade-bois.jpg" alt=""></div><figcaption><b>Cascade et terrasse bois</b><span>Landes</span></figcaption></figure>
     <figure><div class="im"><img src="assets/photos/piscine-finitions.jpg" alt=""></div><figcaption><b>Finitions</b><span>Landes</span></figcaption></figure>
     <figure><div class="im"><img src="assets/photos/piscine-volet.jpg" alt=""></div><figcaption><b>Volet de sécurité</b><span>Landes</span></figcaption></figure>
@@ -109,24 +115,25 @@
     <figure><div class="im"><img src="assets/photos/piscine-cascade-claire.jpg" alt=""></div><figcaption><b>Eau claire et cascade</b><span>Landes</span></figcaption></figure>
     <figure><div class="im"><img src="assets/photos/piscine-dalles.jpg" alt=""></div><figcaption><b>Plage en dalles</b><span>Landes</span></figcaption></figure>
   </div>
+  <div class="prog4"><i></i></div>
 </section>
 
-<div class="chap">
-  <div class="im"><img src="assets/photos/banniere-lagon.jpg" alt="" style="object-position:center 85%"></div>
-  <div class="tx"><span class="kick">Signature</span><h2>Le lagon</h2><p>Formes organiques, plage immergée : une baignade comme à la mer, au fond du jardin. Et souvent pas plus chère qu'une piscine traditionnelle.</p><img class="leaf" src="assets/feuille-blanche.svg" alt=""></div>
+<div class="chap" data-draw id="savoir">
+  <div class="im"><img src="assets/photos/banniere-lagon.jpg" alt="" style="object-position:center 85%" data-parallax="0.08"></div>
+  <div class="tx"><span class="kick">Signature</span><h2>Le lagon</h2><p>Formes organiques, plage immergée : une baignade comme à la mer, au fond du jardin. Et souvent pas plus chère qu'une piscine traditionnelle.</p><img class="leaf mq-sway" src="assets/feuille-blanche.svg" alt=""></div>
 </div>
-<div class="chap light rev">
+<div class="chap light rev" data-draw>
   <div class="tx"><span class="kick">Classique</span><h2>La traditionnelle</h2><p>Un bassin maçonné sur mesure, avec des matériaux choisis pour durer et des finitions soignées.</p><ul><li>Liner</li><li>Margelles</li><li>Plages et terrasses</li></ul></div>
-  <div class="im"><img src="assets/photos/piscine-plage-beton.jpg" alt=""></div>
+  <div class="im"><img src="assets/photos/piscine-plage-beton.jpg" alt="" data-parallax="0.08"></div>
 </div>
-<div class="chap alt">
-  <div class="im"><img src="assets/photos/maconnerie-2.jpg" alt=""></div>
+<div class="chap alt" data-draw>
+  <div class="im"><img src="assets/photos/maconnerie-2.jpg" alt="" data-parallax="0.08"></div>
   <div class="tx"><span class="kick">Et autour</span><h2>Rénovation, entretien, maçonnerie</h2><p>Changement de liner, remise à neuf, entretien annuel, mais aussi terrasses, murs de soutènement et assainissement.</p><ul><li>Rénovation</li><li>Entretien</li><li>Maçonnerie</li><li>Assainissement</li></ul></div>
 </div>
 
 <section>
   <div class="wrap facts">
-    <div><b>10 ans +</b><span>d'expérience</span></div>
+    <div><b data-count>10 ans +</b><span>d'expérience</span></div>
     <div><b>Sur mesure</b><span>chaque projet est unique</span></div>
     <div><b>Décennale</b><span>sur chaque chantier</span></div>
     <div><b>Landes</b><span><span style="white-space:nowrap">Mont-de-Marsan</span>, Dax, <span style="white-space:nowrap">Saint-Sever</span>, <span style="white-space:nowrap">Aire-sur-l'Adour</span></span></div>
@@ -137,13 +144,31 @@
   <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="aspect-ratio:1440/120;height:auto;position:absolute;top:0;left:0;background:var(--white)"><path d="M0 50 C 300 10 600 90 900 50 C 1150 20 1300 40 1440 30 V120 H0Z" fill="#213465"/></svg>
   <div class="wrap" style="padding-top:60px">
     <span class="kick">Un projet ? <span style="white-space:nowrap">Appelez-nous</span></span>
-    <span class="num">06 65 67 14 12</span>
+    <a class="num" href="tel:0665671412">06 65 67 14 12</a>
     <p>Du lundi au vendredi, <span style="white-space:nowrap">de 8h à 19h</span> · 350 Route de Pinton, 40190 Le Frêche</p>
-    <div class="ctas"><a class="btn light">Demander un devis gratuit</a><a class="btn line">Écrire un message</a></div>
+    <div class="ctas"><a class="btn light" href="#contact" data-open="#mq-devis">Demander un devis gratuit</a><a class="btn line" href="#contact" data-open="#mq-msg">Écrire un message</a></div>
     <div class="meta"><span>Piscine 40 · Pisciniste dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div>
   </div>
 </section>
+<div class="mq-modal" id="mq-devis" role="dialog" aria-modal="true" aria-labelledby="md-t"><div class="box"><button class="close" type="button" aria-label="Fermer">✕</button>
+  <h3 id="md-t">Demander un devis gratuit</h3><p class="sub">Quelques infos, et Piscine 40 vous rappelle pour venir voir votre terrain.</p>
+  <form class="mq-form" data-demo novalidate>
+    <select name="projet" aria-label="Type de projet"><option>Piscine lagon</option><option>Piscine traditionnelle</option><option>Rénovation / liner</option><option>Entretien</option><option>Maçonnerie / assainissement</option></select>
+    <input name="nom" placeholder="Nom et prénom *" required autocomplete="name" aria-label="Nom et prénom">
+    <input name="tel" type="tel" placeholder="Téléphone *" required autocomplete="tel" aria-label="Téléphone">
+    <input name="commune" placeholder="Commune" aria-label="Commune">
+    <button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Envoyer ma demande</button>
+  </form></div></div>
+<div class="mq-modal" id="mq-msg" role="dialog" aria-modal="true" aria-labelledby="mm-t"><div class="box"><button class="close" type="button" aria-label="Fermer">✕</button>
+  <h3 id="mm-t">Écrire un message</h3><p class="sub">Une question sur votre piscine ? Piscine 40 vous répond rapidement.</p>
+  <form class="mq-form" data-demo data-title="Message envoyé !" data-text="Merci, Piscine 40 vous répond rapidement." data-again="Écrire un autre message" novalidate>
+    <input name="nom" placeholder="Nom et prénom *" required autocomplete="name" aria-label="Nom et prénom">
+    <input name="contact" placeholder="Téléphone ou e-mail *" required aria-label="Téléphone ou e-mail">
+    <textarea name="message" rows="4" placeholder="Votre message *" required aria-label="Votre message"></textarea>
+    <button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Envoyer</button>
+  </form></div></div>
 <div id="mq-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;transition:.3s;background:#1d2b55;color:#fff;font:500 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;max-width:calc(100% - 32px);text-align:center;pointer-events:none"></div>
-<script>{const t=document.getElementById('mq-toast');let h;document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||a.hasAttribute('href'))return;e.preventDefault();t.textContent='C\'est une maquette : ce bouton fonctionnera sur le vrai site.';t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(h);h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,20px)';},2600);});}</script>
+<script src="assets/maquette.js"></script>
+<script src="assets/v4-magazine.js"></script>
 </body>
 </html>
