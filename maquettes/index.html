@@ -124,7 +124,7 @@ const text=()=>{
 };
 const out=document.getElementById('out'),msg=document.getElementById('copied');
 // Clé Web3Forms (publique par conception) : les réponses arrivent par e-mail à l'adresse liée à cette clé.
-const WEB3FORMS_KEY='A_REMPLACER';
+const WEB3FORMS_KEY='ab25708c-bc38-4dd0-acb4-b33456e47f49';
 const copy=async(t,ok)=>{
   out.value=t;
   try{await navigator.clipboard.writeText(t);msg.textContent=ok;out.hidden=true;}
