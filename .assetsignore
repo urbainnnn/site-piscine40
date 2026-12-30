@@ -1,0 +1,6 @@
+.git
+.git/*
+wrangler.jsonc
+.assetsignore
+README.md
+robots.txt.bak
