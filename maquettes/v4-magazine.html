@@ -75,7 +75,7 @@
 </style>
 </head>
 <body>
-<div class="ribbon">Maquette V4 « Magazine » · photos issues du site actuel</div>
+<div class="ribbon"><a href="./" style="color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px">← Les 4 propositions</a> · Maquette V4 « Magazine » · photos issues du site actuel</div>
 
 <header class="cover">
   <img class="bg" src="assets/photos/banniere-mosaique.jpg" alt="Piscine vue du dessus">
@@ -84,7 +84,7 @@
   </div>
   <div class="bottom"><div class="wrap">
     <div class="word">PISCINE</div>
-    <div class="row"><p>Création, rénovation et entretien de piscines dans les Landes, autour de Mont-de-Marsan.</p><b>Piscines lagon & traditionnelles</b></div>
+    <div class="row"><p>Création, rénovation et entretien de piscines dans les Landes, autour de <span style="white-space:nowrap">Mont-de-Marsan</span>.</p><b>Piscines lagon & traditionnelles</b></div>
   </div></div>
 </header>
 
@@ -113,7 +113,7 @@
 
 <div class="chap">
   <div class="im"><img src="assets/photos/banniere-lagon.jpg" alt="" style="object-position:center 85%"></div>
-  <div class="tx"><span class="kick">Signature</span><h2>Le lagon</h2><p>Formes organiques, plage immergée : une baignade comme à la mer, au fond du jardin. Et souvent pas plus chère qu'une piscine traditionnelle.</p><img class="leaf" src="assets/feuille-blanche.svg" alt=""></div>
+  <div class="tx"><span class="kick">Signature</span><h2>Le lagon</h2><p>Formes organiques, plage immergée : une baignade comme à la mer, au fond du jardin. Et souvent pas plus chère qu'une piscine traditionnelle.</p><img class="leaf" src="assets/feuille-blanche.svg" alt=""></div>
 </div>
 <div class="chap light rev">
   <div class="tx"><span class="kick">Classique</span><h2>La traditionnelle</h2><p>Un bassin maçonné sur mesure, avec des matériaux choisis pour durer et des finitions soignées.</p><ul><li>Liner</li><li>Margelles</li><li>Plages et terrasses</li></ul></div>
@@ -129,19 +129,21 @@
     <div><b>10 ans +</b><span>d'expérience</span></div>
     <div><b>Sur mesure</b><span>chaque projet est unique</span></div>
     <div><b>Décennale</b><span>sur chaque chantier</span></div>
-    <div><b>Landes</b><span>Mont-de-Marsan, Dax, Saint-Sever, Aire-sur-l'Adour</span></div>
+    <div><b>Landes</b><span><span style="white-space:nowrap">Mont-de-Marsan</span>, Dax, <span style="white-space:nowrap">Saint-Sever</span>, <span style="white-space:nowrap">Aire-sur-l'Adour</span></span></div>
   </div>
 </section>
 
 <section class="call" id="contact">
   <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute;top:0;left:0;background:var(--white)"><path d="M0 50 C 300 10 600 90 900 50 C 1150 20 1300 40 1440 30 V120 H0Z" fill="#213465"/></svg>
   <div class="wrap" style="padding-top:60px">
-    <span class="kick">Un projet ? Appelez-nous</span>
+    <span class="kick">Un projet ? <span style="white-space:nowrap">Appelez-nous</span></span>
     <span class="num">06 65 67 14 12</span>
-    <p>Du lundi au vendredi, de 8h à 19h · 350 Route de Pinton, 40190 Le Frêche</p>
+    <p>Du lundi au vendredi, <span style="white-space:nowrap">de 8h à 19h</span> · 350 Route de Pinton, 40190 Le Frêche</p>
     <div class="ctas"><a class="btn light">Demander un devis gratuit</a><a class="btn line">Écrire un message</a></div>
     <div class="meta"><span>Piscine 40 · Pisciniste dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div>
   </div>
 </section>
+<div id="mq-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;transition:.3s;background:#1d2b55;color:#fff;font:500 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;max-width:calc(100% - 32px);text-align:center;pointer-events:none"></div>
+<script>{const t=document.getElementById('mq-toast');let h;document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||a.hasAttribute('href'))return;e.preventDefault();t.textContent='C\'est une maquette : ce bouton fonctionnera sur le vrai site.';t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(h);h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,20px)';},2600);});}</script>
 </body>
 </html>

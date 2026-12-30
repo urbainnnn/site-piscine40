@@ -73,7 +73,7 @@
 .qa{border-top:1px solid #dbe4f0;padding:22px 0}
 .qa:last-child{border-bottom:1px solid #dbe4f0}
 .qa h3{font-size:26px;color:var(--navy);display:flex;justify-content:space-between;gap:20px}
-.qa h3 span{color:var(--mid)}
+.qa h3{cursor:pointer;user-select:none}.qa h3 span{color:var(--mid)}.qa:not(.open) p{display:none}
 .qa p{color:var(--grey);margin-top:8px;max-width:620px}
 .qa .note{display:block;margin-top:6px}
 .end{background:var(--navy);color:#fff;text-align:center;padding-bottom:50px}
@@ -93,7 +93,7 @@
 </style>
 </head>
 <body>
-<div class="ribbon">Maquette V3 « Votre projet » · photos issues du site actuel</div>
+<div class="ribbon"><a href="./" style="color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px">← Les 4 propositions</a> · Maquette V3 « Votre projet » · photos issues du site actuel</div>
 
 <div class="hero">
   <div class="wrap">
@@ -102,8 +102,8 @@
       <div class="links"><a>Réalisations</a><a>Questions</a><a class="btn light" href="#devis">Devis gratuit</a></div>
     </nav>
     <div class="lead">
-      <h1>Quel projet de piscine <span>avez-vous en tête ?</span></h1>
-      <div class="call">Une question ? Appelez-nous<b>06 65 67 14 12</b>Lun – ven, 8h – 19h</div>
+      <h1>Quel projet de piscine <span>avez-vous en tête ?</span></h1>
+      <div class="call">Une question ? <span style="white-space:nowrap">Appelez-nous</span><b>06 65 67 14 12</b>Lun – ven, 8h – 19h</div>
     </div>
     <div class="tiles">
       <a class="tile on"><img src="assets/photos/banniere-lagon.jpg" alt="" style="object-position:center 80%"><span class="tag">Notre spécialité</span><div class="t"><div><h2>Piscine lagon</h2><p>Formes naturelles et plage immergée, comme à la mer.</p></div><span class="go">→</span></div></a>
@@ -132,7 +132,7 @@
     <div>
       <span class="label">Chantier et résultat</span>
       <h2 class="h2">Faites glisser pour voir la différence</h2>
-      <p>Chaque réalisation peut être montrée en deux temps : pendant les travaux, puis une fois la piscine terminée.</p>
+      <p>Chaque réalisation peut être montrée en deux temps : pendant les travaux, puis une fois la piscine terminée.</p>
       <span class="note">Exemple de mise en page avec deux photos de chantiers différents.</span>
     </div>
     <div class="slider">
@@ -157,14 +157,14 @@
       <div class="form">
         <div class="prog"><span class="on"></span><span></span><span></span></div>
         <div class="stepn">Étape 1 sur 3</div>
-        <h3>Quel est votre projet ?</h3>
+        <h3>Quel est votre projet ?</h3>
         <div class="opts">
           <div class="opt on"><i><img src="assets/photos/banniere-lagon.jpg" alt=""></i>Piscine lagon</div>
           <div class="opt"><i><img src="assets/photos/piscine-dalles.jpg" alt=""></i>Piscine traditionnelle</div>
           <div class="opt"><i><img src="assets/photos/piscine-volet.jpg" alt=""></i>Rénovation / liner</div>
           <div class="opt"><i><img src="assets/photos/maconnerie-1.jpg" alt=""></i>Maçonnerie / autre</div>
         </div>
-        <div class="next"><small>Ensuite : votre commune, puis vos coordonnées.</small><a class="btn">Continuer →</a></div>
+        <div class="next"><small>Ensuite : votre commune, puis vos coordonnées.</small><a class="btn">Continuer →</a></div>
       </div>
     </div>
   </div>
@@ -174,10 +174,10 @@
   <div class="wrap faq">
     <div><span class="label">Vos questions</span><h2 class="h2">Avant de vous lancer</h2><p class="sub">Les réponses aux questions qu'on nous pose le plus souvent.</p></div>
     <div>
-      <div class="qa"><h3>Une piscine lagon, c'est plus cher ?<span>−</span></h3><p>Pas forcément. Une piscine lagon n'est pas nécessairement plus chère qu'une piscine traditionnelle : tout dépend de la taille, des formes et des finitions choisies.</p></div>
-      <div class="qa"><h3>Faut-il une autorisation de la mairie ?<span>+</span></h3></div>
-      <div class="qa"><h3>Combien de temps durent les travaux ?<span>+</span></h3></div>
-      <div class="qa"><h3>Êtes-vous assurés ?<span>+</span></h3></div>
+      <div class="qa open"><h3>Une piscine lagon, c'est plus cher ?<span>−</span></h3><p>Pas forcément. Une piscine lagon n'est pas nécessairement plus chère qu'une piscine traditionnelle : tout dépend de la taille, des formes et des finitions choisies.</p></div>
+      <div class="qa"><h3>Faut-il une autorisation de la mairie ?<span>+</span></h3><p>Le plus souvent, une déclaration préalable suffit pour un bassin de 10 à 100 m². Au-delà de 100 m², ou avec un abri de plus de 1,80 m de haut, il faut un permis de construire. On en parle lors de la visite.</p></div>
+      <div class="qa"><h3>Combien de temps durent les travaux ?<span>+</span></h3><p>Cela dépend du type de piscine, du terrain et de la saison. La durée prévue est indiquée dans le devis.</p></div>
+      <div class="qa"><h3>Êtes-vous assurés ?<span>+</span></h3><p>Oui. Piscine 40 bénéficie d'une assurance décennale sur chaque projet réalisé.</p></div>
     </div>
   </div>
 </section>
@@ -185,11 +185,14 @@
 <div class="end">
   <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="background:var(--white)"><path d="M0 50 C 300 10 600 90 900 50 C 1150 20 1300 40 1440 30 V120 H0Z" fill="#213465"/></svg>
   <div class="wrap">
-    <h2>On s'occupe de votre piscine ?</h2>
-    <p>Basés au Frêche, nous intervenons autour de Mont-de-Marsan, Saint-Sever, Aire-sur-l'Adour et Dax.</p>
+    <h2>On s'occupe de votre piscine ?</h2>
+    <p>Basés au Frêche, nous intervenons autour de <span style="white-space:nowrap">Mont-de-Marsan</span>, <span style="white-space:nowrap">Saint-Sever</span>, <span style="white-space:nowrap">Aire-sur-l'Adour</span> et Dax.</p>
     <div class="ctas"><a class="btn light" href="#devis">Demander un devis gratuit</a><a class="btn line">06 65 67 14 12</a></div>
     <div class="meta"><span>Piscine 40 · 350 Route de Pinton, 40190 Le Frêche</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div>
   </div>
 </div>
+<script>document.querySelectorAll('.qa h3').forEach(h=>{h.setAttribute('role','button');h.tabIndex=0;const t=()=>{const q=h.parentElement;q.classList.toggle('open');h.querySelector('span').textContent=q.classList.contains('open')?'−':'+';};h.addEventListener('click',t);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});</script>
+<div id="mq-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;transition:.3s;background:#1d2b55;color:#fff;font:500 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;max-width:calc(100% - 32px);text-align:center;pointer-events:none"></div>
+<script>{const t=document.getElementById('mq-toast');let h;document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||a.hasAttribute('href'))return;e.preventDefault();t.textContent='C\'est une maquette : ce bouton fonctionnera sur le vrai site.';t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(h);h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,20px)';},2600);});}</script>
 </body>
 </html>

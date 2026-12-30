@@ -64,7 +64,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<div class="ribbon" style="background:#16244a">Maquette V2 « Grand bleu » · photos issues du site actuel</div>
+<div class="ribbon" style="background:#16244a"><a href="./" style="color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px">← Les 4 propositions</a> · Maquette V2 « Grand bleu » · photos issues du site actuel</div>
 <div class="hero">
   <img class="bg" src="assets/photos/banniere-piscine.jpg" alt="">
   <div class="wrap">
@@ -85,7 +85,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>
       <span class="label">Qui sommes-nous</span>
       <h2>Votre pisciniste local, basé au Frêche</h2>
-      <p>Piscine 40 conçoit et construit des piscines traditionnelles et lagon autour de Mont-de-Marsan, Saint-Sever, Aire-sur-l'Adour et Dax.</p>
+      <p>Piscine 40 conçoit et construit des piscines traditionnelles et lagon autour de <span style="white-space:nowrap">Mont-de-Marsan</span>, <span style="white-space:nowrap">Saint-Sever</span>, <span style="white-space:nowrap">Aire-sur-l'Adour</span> et Dax.</p>
       <p>Chaque projet commence par une visite de votre terrain, pour une piscine qui vous ressemble.</p>
     </div>
     <div class="stats">
@@ -140,8 +140,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <img class="leaf" src="assets/feuille-blanche.svg" alt="" style="width:220px;left:30px;bottom:40px;opacity:.18">
   <div class="wrap contact">
     <span class="label">Contact</span>
-    <h2>Un projet de piscine ?</h2>
-    <p>Appelez-nous, du lundi au vendredi de 8h à 19h</p>
+    <h2>Un projet de piscine ?</h2>
+    <p><span style="white-space:nowrap">Appelez-nous</span>, du lundi au vendredi <span style="white-space:nowrap">de 8h à 19h</span></p>
     <span class="ph">06 65 67 14 12</span>
     <p>350 Route de Pinton, 40190 Le Frêche</p>
     <div class="form">
@@ -153,5 +153,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 <footer><div class="wrap"><span>Piscine 40 · Pisciniste dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div></footer>
+<div id="mq-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;transition:.3s;background:#1d2b55;color:#fff;font:500 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;max-width:calc(100% - 32px);text-align:center;pointer-events:none"></div>
+<script>{const t=document.getElementById('mq-toast');let h;document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||a.hasAttribute('href'))return;e.preventDefault();t.textContent='C\'est une maquette : ce bouton fonctionnera sur le vrai site.';t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(h);h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,20px)';},2600);});}</script>
 </body>
 </html>

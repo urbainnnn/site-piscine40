@@ -70,7 +70,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 </style>
 </head>
 <body>
-<div class="ribbon">Maquette V1 « Vagues » · photos issues du site actuel</div>
+<div class="ribbon"><a href="./" style="color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px">← Les 4 propositions</a> · Maquette V1 « Vagues » · photos issues du site actuel</div>
 <header><div class="wrap nav">
   <a class="brand"><img src="assets/logo.svg" alt="Piscine 40"><span class="spaced" style="color:var(--navy)">Piscine 40</span></a>
   <ul><li>Piscines</li><li>Services</li><li>Réalisations</li><li>Contact</li></ul>
@@ -81,7 +81,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   <div>
     <span class="label">Pisciniste · Landes (40)</span>
     <h1>Votre piscine sur mesure <span>dans les Landes</span></h1>
-    <p>Création de piscines traditionnelles et lagon, rénovation, entretien et maçonnerie, autour de Mont-de-Marsan. Un seul interlocuteur, du terrassement à la mise en eau.</p>
+    <p>Création de piscines traditionnelles et lagon, rénovation, entretien et maçonnerie, autour de <span style="white-space:nowrap">Mont-de-Marsan</span>. Un seul interlocuteur, du terrassement à la mise en eau.</p>
     <div class="ctas"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" style="color:var(--navy)" href="#real">Voir nos réalisations</a></div>
   </div>
   <div class="disc">
@@ -149,12 +149,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
     <div>
       <span class="label">Contact</span>
       <h2>Parlons de votre projet</h2>
-      <p style="color:#dbe6f4">Appelez-nous ou laissez un message : nous venons voir votre terrain et le devis est gratuit.</p>
+      <p style="color:#dbe6f4"><span style="white-space:nowrap">Appelez-nous</span> ou laissez un message : nous venons voir votre terrain et le devis est gratuit.</p>
       <dl>
         <div><dt>Téléphone</dt><dd>06 65 67 14 12</dd></div>
         <div><dt>Adresse</dt><dd>350 Route de Pinton, 40190 Le Frêche</dd></div>
         <div><dt>Horaires</dt><dd>Du lundi au vendredi, 8h – 19h</dd></div>
-        <div><dt>Zone</dt><dd>Mont-de-Marsan, Saint-Sever, Aire-sur-l'Adour, Dax</dd></div>
+        <div><dt>Zone</dt><dd><span style="white-space:nowrap">Mont-de-Marsan</span>, <span style="white-space:nowrap">Saint-Sever</span>, <span style="white-space:nowrap">Aire-sur-l'Adour</span>, Dax</dd></div>
       </dl>
     </div>
     <div class="form">
@@ -167,5 +167,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   </div>
 </section>
 <footer><div class="wrap"><span>Piscine 40 · Création, rénovation et entretien de piscines dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div></footer>
+<div id="mq-toast" role="status" style="position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;transition:.3s;background:#1d2b55;color:#fff;font:500 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;max-width:calc(100% - 32px);text-align:center;pointer-events:none"></div>
+<script>{const t=document.getElementById('mq-toast');let h;document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||a.hasAttribute('href'))return;e.preventDefault();t.textContent='C\'est une maquette : ce bouton fonctionnera sur le vrai site.';t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(h);h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,20px)';},2600);});}</script>
 </body>
 </html>
