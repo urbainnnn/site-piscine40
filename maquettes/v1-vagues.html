@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piscine 40 — Maquette V1 « Vagues »</title>
+<link rel="stylesheet" href="assets/base.css">
+<style>
+header{background:#fff;border-bottom:1px solid #e4ecf6;position:sticky;top:0;z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;height:84px}
+.nav ul{display:flex;gap:34px;list-style:none;font-weight:600;color:var(--navy)}
+.hero{position:relative;overflow:hidden;padding:70px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:84px;color:var(--navy);margin:18px 0 22px}
+.hero h1 span{color:var(--mid);display:block}
+.hero p{font-size:19px;color:var(--grey);max-width:520px;margin-bottom:34px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.disc{position:relative;aspect-ratio:1;width:100%;max-width:520px;margin-left:auto}
+.disc .ph{position:absolute;inset:18px;border-radius:50%;overflow:hidden}
+.disc .ring{position:absolute;inset:0;border:1.5px solid var(--mist);border-radius:50%}
+.disc .leaf{width:46%;right:-4%;bottom:-6%;transform:rotate(8deg)}
+.disc .chip{position:absolute;left:-10px;bottom:60px;background:#fff;border-radius:16px;padding:14px 20px;box-shadow:0 16px 40px rgba(33,52,101,.18)}
+.disc .chip b{display:block;font-family:"Barlow Condensed";font-size:34px;color:var(--navy);line-height:1}
+.disc .chip span{font-size:13px;color:var(--grey)}
+.navy{background:var(--mid);color:#fff;position:relative;overflow:hidden}
+.navy .wrap{position:relative;z-index:1}
+.navy.n2{background:var(--navy)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px}
+.head h2{font-size:56px}
+.navy .label{color:var(--sky)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc .c{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:22px;overflow:hidden}
+.svc .c .im{height:220px}
+.svc .c .t{padding:24px}
+.svc h3{font-size:30px;margin-bottom:6px}
+.svc p{color:#e6eef8;font-size:15px}
+.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.more span{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 18px;font-size:14px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.gal div{border-radius:18px;overflow:hidden}
+.gal .big{grid-column:span 2;grid-row:span 2}
+.gal .tall{grid-row:span 2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step .im{height:260px;border-radius:200px 200px 18px 18px;overflow:hidden;margin-bottom:18px}
+.step b{font-family:"Barlow Condensed";font-size:46px;color:var(--sky);line-height:1}
+.step h3{font-size:28px;color:var(--navy);margin:4px 0}
+.step p{color:var(--grey);font-size:15px}
+.ice{background:var(--ice)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.trust b{display:block;font-family:"Barlow Condensed";font-weight:700;font-size:64px;color:var(--navy);line-height:1}
+.trust span{color:var(--grey)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.contact h2{font-size:60px;margin:14px 0 18px}
+.contact dl{display:grid;gap:16px;margin-top:28px}
+.contact dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
+.contact dd{font-size:18px;font-weight:600}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:34px;display:grid;gap:12px}
+.in{background:var(--ice);border-radius:12px;padding:14px 16px;color:#8592a8}
+.in.big{height:110px}
+.form .btn{margin-top:6px}
+footer{background:var(--navy);color:var(--mist);border-top:1px solid rgba(255,255,255,.12);padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:860px){
+.nav ul{display:none}.hero .wrap,.contact{grid-template-columns:1fr}.hero h1{font-size:54px}
+.svc{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.steps,.trust{grid-template-columns:1fr 1fr}
+.head{flex-direction:column;align-items:start}.head h2,.contact h2{font-size:42px}.trust b{font-size:40px}.navy .leaf{display:none}.disc{margin:0 auto;width:90%}.nav .btn{padding:10px 16px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Maquette V1 « Vagues » · photos issues du site actuel</div>
+<header><div class="wrap nav">
+  <a class="brand"><img src="assets/logo.svg" alt="Piscine 40"><span class="spaced" style="color:var(--navy)">Piscine 40</span></a>
+  <ul><li>Piscines</li><li>Services</li><li>Réalisations</li><li>Contact</li></ul>
+  <a class="btn" href="#contact">06 65 67 14 12</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="label">Pisciniste · Landes (40)</span>
+    <h1>Votre piscine sur mesure <span>dans les Landes</span></h1>
+    <p>Création de piscines traditionnelles et lagon, rénovation, entretien et maçonnerie, autour de Mont-de-Marsan. Un seul interlocuteur, du terrassement à la mise en eau.</p>
+    <div class="ctas"><a class="btn" href="#contact">Demander un devis gratuit</a><a class="btn line" style="color:var(--navy)" href="#real">Voir nos réalisations</a></div>
+  </div>
+  <div class="disc">
+    <div class="ring"></div>
+    <div class="ph"><img src="assets/photos/piscine-terrasse-bois.jpg" alt="Piscine avec terrasse bois"></div>
+    <img class="leaf" src="assets/feuille-blanche.svg" alt="">
+    <div class="chip"><b>10 ans +</b><span>d'expérience</span></div>
+  </div>
+</div></div>
+
+<svg class="wave" viewBox="0 0 1440 150" preserveAspectRatio="none"><path d="M0 40 C 300 0 520 70 760 45 C 1000 20 1200 10 1440 40 V150 H0Z" fill="#213465"/><path d="M0 85 C 260 60 520 110 800 85 C 1060 62 1250 70 1440 95 V150 H0Z" fill="#124c80"/><path d="M0 120 C 320 100 600 145 900 122 C 1150 105 1300 115 1440 128 V150 H0Z" fill="#548ab3"/></svg>
+<section class="navy" style="padding-top:60px">
+  <img class="leaf" src="assets/feuille-blanche.svg" alt="" style="width:260px;right:-40px;top:40px;opacity:.25">
+  <div class="wrap">
+    <div class="head"><div><span class="label">Ce que nous faisons</span><h2>Nos services</h2></div><p style="max-width:380px;color:#e6eef8">De la création à l'entretien, nous nous occupons de votre piscine et de ses abords.</p></div>
+    <div class="svc">
+      <div class="c"><div class="im"><img src="assets/photos/piscine-dalles.jpg" alt=""></div><div class="t"><h3>Création de piscines</h3><p>Piscines traditionnelles et lagon, conçues selon votre terrain et vos envies.</p></div></div>
+      <div class="c"><div class="im"><img src="assets/photos/piscine-volet.jpg" alt=""></div><div class="t"><h3>Rénovation & entretien</h3><p>Changement de liner, remise à neuf et entretien annuel de votre bassin.</p></div></div>
+      <div class="c"><div class="im"><img src="assets/photos/maconnerie-1.jpg" alt=""></div><div class="t"><h3>Maçonnerie & assainissement</h3><p>Plages, terrasses, murs de soutènement, drainage et eaux usées.</p></div></div>
+    </div>
+    <div class="more"><span>Piscine traditionnelle</span><span>Piscine lagon</span><span>Changement de liner</span><span>Entretien annuel</span><span>Terrasses</span><span>Assainissement</span></div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" style="background:#548ab3"><path d="M0 50 C 300 10 600 90 900 50 C 1150 20 1300 40 1440 30 V120 H0Z" fill="#fafdff"/></svg>
+
+<section id="real">
+  <div class="wrap">
+    <div class="head"><div><span class="label">Réalisations</span><h2 style="color:var(--navy)">Nos derniers chantiers</h2></div><a class="btn line" style="color:var(--navy)">Toutes les réalisations</a></div>
+    <div class="gal">
+      <div class="big"><img src="assets/photos/piscine-cascade-bois.jpg" alt=""></div>
+      <div class="tall"><img src="assets/photos/piscine-finitions.jpg" alt=""></div>
+      <div><img src="assets/photos/piscine-terrasse-bois.jpg" alt=""></div>
+      <div><img src="assets/photos/piscine-cascade-claire.jpg" alt=""></div>
+      <div><img src="assets/photos/piscine-plage-beton.jpg" alt=""></div>
+      <div><img src="assets/photos/piscine-volet.jpg" alt=""></div>
+      <div style="grid-column:span 2"><img src="assets/photos/piscine-dalles.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<section class="ice">
+  <div class="wrap">
+    <div class="head"><div><span class="label">Notre méthode</span><h2 style="color:var(--navy)">Du terrassement à la mise en eau</h2></div></div>
+    <div class="steps">
+      <div class="step"><div class="im"><img src="assets/photos/terrassement-2.jpg" alt=""></div><b>01</b><h3>Terrassement</h3><p>Visite, implantation et creusement du bassin.</p></div>
+      <div class="step"><div class="im"><img src="assets/photos/terrassement-3.jpg" alt=""></div><b>02</b><h3>Structure</h3><p>Fondations et maçonnerie de la piscine.</p></div>
+      <div class="step"><div class="im"><img src="assets/photos/piscine-finitions.jpg" alt=""></div><b>03</b><h3>Finitions</h3><p>Revêtement, margelles, plages et terrasses.</p></div>
+      <div class="step"><div class="im"><img src="assets/photos/piscine-cascade-claire.jpg" alt=""></div><b>04</b><h3>Mise en eau</h3><p>Premier plongeon, puis entretien si besoin.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap trust">
+    <div><b>10+</b><span>ans d'expérience</span></div>
+    <div><b>100 %</b><span>sur mesure</span></div>
+    <div><b>Décennale</b><span>sur chaque projet</span></div>
+    <div><b>Gratuit</b><span>le devis</span></div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 150" preserveAspectRatio="none"><path d="M0 40 C 300 0 520 70 760 45 C 1000 20 1200 10 1440 40 V150 H0Z" fill="#548ab3"/><path d="M0 85 C 260 60 520 110 800 85 C 1060 62 1250 70 1440 95 V150 H0Z" fill="#124c80"/><path d="M0 120 C 320 100 600 145 900 122 C 1150 105 1300 115 1440 128 V150 H0Z" fill="#213465"/></svg>
+<section class="navy n2" id="contact" style="padding-top:60px">
+  <img class="leaf" src="assets/feuille-blanche.svg" alt="" style="width:320px;right:-50px;top:30px;opacity:.15">
+  <div class="wrap contact">
+    <div>
+      <span class="label">Contact</span>
+      <h2>Parlons de votre projet</h2>
+      <p style="color:#dbe6f4">Appelez-nous ou laissez un message : nous venons voir votre terrain et le devis est gratuit.</p>
+      <dl>
+        <div><dt>Téléphone</dt><dd>06 65 67 14 12</dd></div>
+        <div><dt>Adresse</dt><dd>350 Route de Pinton, 40190 Le Frêche</dd></div>
+        <div><dt>Horaires</dt><dd>Du lundi au vendredi, 8h – 19h</dd></div>
+        <div><dt>Zone</dt><dd>Mont-de-Marsan, Saint-Sever, Aire-sur-l'Adour, Dax</dd></div>
+      </dl>
+    </div>
+    <div class="form">
+      <div class="in">Nom et prénom</div>
+      <div class="in">Téléphone</div>
+      <div class="in">Type de projet (création, rénovation, entretien…)</div>
+      <div class="in big">Votre message</div>
+      <a class="btn">Envoyer ma demande</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Piscine 40 · Création, rénovation et entretien de piscines dans les Landes</span><span>Facebook · Instagram · TikTok · Mentions légales</span></div></footer>
+</body>
+</html>

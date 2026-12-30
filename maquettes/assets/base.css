@@ -1,0 +1,36 @@
+/* Identité Piscine 40 — couleurs tirées du logo */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Josefin+Sans:wght@300;400&family=Nunito+Sans:wght@400;600;700&display=swap");
+:root{
+  --navy:#213465;   /* vague du haut */
+  --deep:#124c80;   /* vague du milieu */
+  --mid:#548ab3;    /* vague du bas */
+  --sky:#bdd0eb;    /* le « 40 » */
+  --mist:#9fb2ce;   /* contour */
+  --white:#fafdff;
+  --ice:#eef4fb;
+  --ink:#1a2747;
+  --grey:#5d6b85;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.02;letter-spacing:.01em}
+.spaced{font-family:"Josefin Sans",sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.42em}
+.label{font-family:"Josefin Sans",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.28em;font-size:13px;color:var(--mid)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.ribbon{background:var(--navy);color:var(--sky);font-size:12px;text-align:center;padding:6px;letter-spacing:.05em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;background:var(--navy);color:#fff;font-size:15px}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.line{background:transparent;border:1.5px solid currentColor}
+.btn.mid{background:var(--mid)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:54px;height:54px}
+.brand .spaced{font-size:15px;letter-spacing:.38em}
+.wave{display:block;width:100%;height:auto}
+.leaf{position:absolute;pointer-events:none}
+section{padding:96px 0}
+.note{font-size:12px;color:var(--grey);font-style:italic}
+html,body{overflow-x:hidden}
+.btn{white-space:nowrap}
+@media(max-width:600px){.brand .spaced{display:none}}
