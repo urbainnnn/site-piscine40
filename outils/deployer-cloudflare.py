@@ -10,6 +10,11 @@ NAME = os.environ.get("CF_WORKER", "piscine40")
 API = f"https://api.cloudflare.com/client/v4/accounts/{ACC}"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = ("README", "wrangler.jsonc", ".assetsignore", ".nojekyll", "outils/", ".gitignore", "admin/", "triplerurban/")
+# Pour un site rangé dans un sous-dossier (ex. CF_DIR=triplerurban), seul ce dossier est envoyé, servi à la racine.
+DIR = os.environ.get("CF_DIR", "").strip("/")
+NOINDEX = os.environ.get("CF_NOINDEX", "1") == "1"
+DOMAINS = [d for d in os.environ.get("CF_DOMAINS", "").split(",") if d]
+ZONE = os.environ.get("CF_ZONE", "")
 
 def call(method, path, body=None, ctype="application/json", raw=False):
     data = body if raw or body is None else json.dumps(body).encode()
@@ -21,8 +26,12 @@ def call(method, path, body=None, ctype="application/json", raw=False):
     except urllib.error.HTTPError as e:
         sys.exit(f"{method} {path} -> {e.code} {e.read().decode()[:500]}")
 
-files = [f for f in subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).split("\n")
-         if f and not f.startswith(SKIP)]
+tracked = [f for f in subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).split("\n") if f]
+if DIR:
+    src = {f[len(DIR) + 1:]: f for f in tracked if f.startswith(DIR + "/")}
+else:
+    src = {f: f for f in tracked if not f.startswith(SKIP)}
+files = list(src)
 
 # 1. Espace de stockage KV du site
 ns = next((n["id"] for n in call("GET", "/storage/kv/namespaces?per_page=100")["result"]
@@ -39,7 +48,7 @@ def flush():
         print(f"  {len(batch)} fichiers envoyés")
     batch, size = [], 0
 for f in files:
-    b = open(os.path.join(ROOT, f), "rb").read()
+    b = open(os.path.join(ROOT, src[f]), "rb").read()
     item = {"key": f, "value": base64.b64encode(b).decode(), "base64": True}
     if size + len(item["value"]) > 40_000_000:
         flush()
@@ -53,6 +62,7 @@ for f in types:
         types[f] += "; charset=utf-8"
 script = """
 const TYPES = %s;
+const NOINDEX = %s;
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -67,11 +77,11 @@ export default {
     return new Response(body, {headers: {
       "content-type": TYPES[key],
       "cache-control": html ? "no-cache" : "public, max-age=3600",
-      "x-robots-tag": "noindex, nofollow"
+      ...(NOINDEX ? {"x-robots-tag": "noindex, nofollow"} : {})
     }});
   }
 };
-""" % json.dumps(types)
+""" % (json.dumps(types), "true" if NOINDEX else "false")
 meta = {"main_module": "worker.js", "compatibility_date": "2025-09-01",
         "bindings": [{"type": "kv_namespace", "name": "SITE", "namespace_id": ns}]}
 bd = uuid.uuid4().hex
@@ -84,3 +94,9 @@ call("PUT", f"/workers/scripts/{NAME}", body, f"multipart/form-data; boundary={b
 call("POST", f"/workers/scripts/{NAME}/subdomain", {"enabled": True, "previews_enabled": False})
 sub = call("GET", "/workers/subdomain")["result"]["subdomain"]
 print(f"En ligne : https://{NAME}.{sub}.workers.dev/")
+
+# 5. Noms de domaine (ex. CF_DOMAINS=triplerurban.fr,www.triplerurban.fr avec CF_ZONE)
+for d in DOMAINS:
+    call("PUT", "/workers/domains", {"hostname": d, "service": NAME, "zone_id": ZONE,
+                                     "environment": "production", "override_existing_dns_record": True})
+    print(f"En ligne : https://{d}/")

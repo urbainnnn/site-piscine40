@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
 <title>Studio Tripler Urban · Sites web et automatisations pour artisans</title>
 <meta name="claude:search" content="Maquette du site du Studio Tripler Urban : sites vitrines, refontes et automatisations administratives pour artisans et indépendants, avec exemple de site pour le bâtiment.">
 <meta name="description" content="Sites vitrines, refontes et automatisations administratives pour les artisans et les indépendants.">
@@ -391,7 +390,6 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   <div class="cl rv">
     <h2>On en parle ?</h2>
     <p>Quelques lignes suffisent. On vous répond rapidement, et le devis est gratuit.</p>
-    <div class="info"><span>contact@triplerurban.fr</span><span>06 00 00 00 00</span></div>
   </div>
   <form id="f" class="rv" style="--d:.1s" novalidate>
     <input id="c-nom" name="nom" placeholder="Votre nom" autocomplete="name" aria-label="Votre nom">
@@ -412,7 +410,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <footer><div class="wrap">
   <div class="fcol"><a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a><p>Sites web et automatisations pour les artisans et les indépendants.</p></div>
   <div class="fcol"><b>Le studio</b><a href="#services">Services</a><a href="#exemple">Exemple</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a></div>
-  <div class="fcol"><b>Contact</b><span>contact@triplerurban.fr</span><span>06 00 00 00 00</span><a href="#">Mentions légales</a></div>
+  <div class="fcol"><b>Contact</b><a href="#contact">Demander un devis</a></div>
 </div><div class="wrap fbottom"><span>© Studio Tripler Urban</span><span>SIRET à venir</span></div></footer>
 
 <script>
@@ -478,7 +476,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();
   btn.disabled=true;sent.className='';sent.textContent='Envoi en cours…';
   try{const r=await fetch(API+'/api/demande',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom:v('c-nom'),activite:v('c-metier'),contact:v('c-contact'),besoins,message:v('c-msg'),site:v('c-site'),source:location.hostname||'maquette'})});
     if(!r.ok)throw 0;f.reset();sent.className='ok';sent.textContent='Merci, votre demande est bien arrivée. On vous recontacte rapidement.';}
-  catch(_){sent.className='';sent.textContent='L\'envoi n\'a pas marché. Vous pouvez écrire à contact@triplerurban.fr.';}
+  catch(_){sent.className='';sent.textContent='L\'envoi n\'a pas marché. Réessayez dans un instant.';}
   btn.disabled=false;});
 })();
 </script>
