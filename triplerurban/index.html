@@ -193,6 +193,21 @@ section{padding:120px 0}
 .track>div:nth-child(3) .n{background:var(--sage)}
 .track h3{font-size:30px;margin-bottom:8px}
 .track p{color:var(--brown)}
+.me{padding-top:20px}
+.me .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center;max-width:1080px}
+.me .card{background:var(--peach);border-radius:36px;padding:44px 36px 36px;position:relative;overflow:hidden}
+.me .card::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#f9c9a6,transparent 70%);top:-90px;right:-90px}
+.me .mono{position:relative;width:132px;height:132px;border-radius:40px;background:var(--ink);color:var(--cream);display:grid;place-items:center;font:800 54px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;margin-bottom:26px;transform:rotate(-4deg);box-shadow:0 20px 40px -20px rgba(43,35,32,.6)}
+.me .mono i{position:absolute;right:-8px;bottom:-8px;width:34px;height:34px;border-radius:50%;background:var(--terra);border:5px solid var(--peach)}
+.me .card b{display:block;position:relative;font:800 30px/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
+.me .card small{display:block;position:relative;color:var(--brown);font-size:15.5px;margin:6px 0 22px}
+.me .card ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.me .card li{background:rgba(255,253,249,.8);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:500}
+.me .txt h2{font-size:clamp(38px,4.4vw,58px);margin:14px 0 22px}
+.me .txt p{color:var(--brown);font-size:18.5px;line-height:1.65;margin-bottom:16px}
+.me .txt p strong{color:var(--ink);font-weight:600}
+.me .txt .btn{margin-top:10px}
+@media(max-width:860px){.me .wrap{grid-template-columns:1fr;gap:36px}.me .card{padding:34px 26px 28px}.me .mono{width:104px;height:104px;font-size:42px;border-radius:32px}.me .txt p{font-size:17px}}
 .promises{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .promises div{border-top:3px solid var(--terra);padding-top:18px}
 .promises div:nth-child(2){border-color:var(--apricot)}.promises div:nth-child(3){border-color:var(--sage)}.promises div:nth-child(4){border-color:var(--ink)}
@@ -292,7 +307,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <body>
 <header id="hd"><div class="wrap">
   <a class="logo" href="#"><svg class="mark" width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="28" width="9" height="14" rx="4.5" fill="#e8a87c"/><rect x="19.5" y="18" width="9" height="24" rx="4.5" fill="#d9653b"/><rect x="33" y="6" width="9" height="36" rx="4.5" fill="#2b2320"/></svg><span><b>Tripler Urban</b><small>Studio</small></span></a>
-  <nav><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a><a class="btn" href="#contact">Devis gratuit</a></nav>
+  <nav><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#moi">Qui je suis</a><a href="#questions">Questions</a><a class="btn" href="#contact">Devis gratuit</a></nav>
 </div></header>
 
 <div class="top">
@@ -404,6 +419,23 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   </div>
 </div></section>
 
+<section class="me" id="moi"><div class="wrap">
+  <div class="card rv">
+    <div class="mono" aria-hidden="true">MA<i></i></div>
+    <b>Mehdi Abdellaoui</b>
+    <small>Fondateur de Studio Tripler Urban</small>
+    <ul><li>Je travaille seul</li><li>Sites internet</li><li>Automatisations</li><li>Un seul interlocuteur</li></ul>
+  </div>
+  <div class="txt rv" style="--d:.1s">
+    <span class="kicker">Qui je suis</span>
+    <h2>Moi, c'est Mehdi.</h2>
+    <p>Je m'appelle <strong>Mehdi Abdellaoui</strong> et Studio Tripler Urban, c'est moi. Je crée des sites internet et des petits outils qui font gagner du temps aux artisans et aux indépendants.</p>
+    <p>Je travaille seul, et c'est voulu. Quand vous m'écrivez, c'est moi qui vous réponds, qui prépare les maquettes, qui construis le site et qui le mets en ligne. <strong>Pas de commercial, pas de sous-traitant, pas de standard.</strong></p>
+    <p>Avant de parler couleurs ou photos, je commence toujours par comprendre votre métier : ce que vos clients cherchent, ce qui les fait appeler. Le site vient après.</p>
+    <a class="btn" href="#contact">M'écrire directement <span class="arr">→</span></a>
+  </div>
+</div></section>
+
 <section class="promise"><div class="wrap">
   <div class="title rv"><span class="kicker">Mes règles</span><h2>Ce qui ne change pas</h2></div>
   <div class="promises">
@@ -448,7 +480,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 
 <footer><div class="wrap">
   <div class="fcol"><a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a><p>Sites web et automatisations pour les artisans et les indépendants.</p></div>
-  <div class="fcol"><b>Le studio</b><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a></div>
+  <div class="fcol"><b>Le studio</b><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#moi">Qui je suis</a><a href="#questions">Questions</a></div>
   <div class="fcol"><b>Contact</b><a href="#contact">Demander un devis</a></div>
 </div><div class="wrap fbottom"><span>© Studio Tripler Urban</span><span>SIRET à venir</span></div></footer>
 
