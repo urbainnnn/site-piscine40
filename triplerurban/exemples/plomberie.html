@@ -26,7 +26,7 @@ h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.01em}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:22px;letter-spacing:-.02em;line-height:1.1}
-.logo i{width:36px;height:36px;border-radius:6px;background:var(--yellow);display:grid;place-items:center;font-style:normal;font-size:20px;font-weight:900}
+.logo i{width:36px;height:36px;border-radius:6px;background:var(--yellow);display:grid;place-items:center;flex:none}.logo i svg{width:22px;height:22px}
 .logo small{font-weight:500;font-size:13px;color:var(--mute);letter-spacing:0;display:block}
 .menu{display:flex;align-items:center;gap:26px;font-weight:500;font-size:15.5px}
 .menu a{text-decoration:none}.menu a:not(.btn):hover{color:var(--blue)}
@@ -131,7 +131,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
 
 <header data-sticky><div class="wrap">
-  <a class="logo" href="#"><i>L</i><span>Lafon<small>Plomberie · Chauffage</small></span></a>
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#131722" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s5.5 6 5.5 10.2a5.5 5.5 0 0 1-11 0C6.5 9.5 12 3.5 12 3.5z"/><path d="M9.6 14.2a2.6 2.6 0 0 0 2.4 2.4"/></svg></i><span>Lafon<small>Plomberie · Chauffage</small></span></a>
   <nav class="menu"><a href="#fuite">Une fuite ?</a><a href="#tarifs">Tarifs</a><a href="#salle-de-bain">Salle de bain</a><a href="#contact">Zone</a><a class="btn y" href="tel:0536490245">05 36 49 02 45</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>

@@ -27,7 +27,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 header{position:sticky;top:0;z-index:50;background:var(--paper);transition:box-shadow .3s}
 header.scrolled{box-shadow:0 1px 0 var(--rule)}
 .logo{text-decoration:none;display:flex;align-items:center;gap:12px}
-.logo i{width:42px;height:42px;border-radius:50%;background:var(--terra);display:grid;place-items:center;color:var(--sand);font:22px "Young Serif";font-style:normal}
+.logo i{width:42px;height:42px;border-radius:50%;background:var(--terra);display:grid;place-items:center;flex:none}.logo i svg{width:24px;height:24px}
 .logo b{font:400 21px "Young Serif";display:block;line-height:1.1}
 .logo small{font-size:13.5px;color:var(--mute)}
 .menu{display:flex;align-items:center;gap:28px;font-weight:500;font-size:16px}
@@ -123,7 +123,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
 
 <header data-sticky><div class="wrap">
-  <a class="logo" href="#"><i>D</i><span><b>Julien Daguerre</b><small>Paysagiste à Seignosse</small></span></a>
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#f2ecdf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13c0-4 3-7 7.5-7 0 4.2-3 7-7.5 7z"/><path d="M12 15.5C12 12 9.5 9.5 5 9.5c0 3.6 2.6 6 7 6z"/></svg></i><span><b>Julien Daguerre</b><small>Paysagiste à Seignosse</small></span></a>
   <nav class="menu"><a href="#creation">Création</a><a href="#carnet">Le carnet</a><a href="#entretien">Entretien</a><a class="btn t" href="#contact">Prendre rendez-vous</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>

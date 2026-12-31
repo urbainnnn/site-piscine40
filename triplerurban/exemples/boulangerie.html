@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Boulangerie Brun · Hossegor · Démonstration</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d2442f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' font-weight='bold' text-anchor='middle' fill='%23fff7ea'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23d2442f'/%3E%3Cg fill='none' stroke='%23fff7ea' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M12 22V8'/%3E%3Cpath d='M12 8c-2.2-.6-3.2-2.4-3-4.6 2.2.2 3.2 2 3 4.6zM12 8c2.2-.6 3.2-2.4 3-4.6-2.2.2-3.2 2-3 4.6z'/%3E%3Cpath d='M12 13c-2.4-.4-3.7-2.2-3.6-4.6 2.4.2 3.7 2 3.6 4.6zM12 13c2.4-.4 3.7-2.2 3.6-4.6-2.4.2-3.7 2-3.6 4.6z'/%3E%3Cpath d='M12 18c-2.4-.4-3.7-2.2-3.6-4.6 2.4.2 3.7 2 3.6 4.6zM12 18c2.4-.4 3.7-2.2 3.6-4.6-2.4.2-3.7 2-3.6 4.6z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Courier+Prime:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="demo.css">
@@ -24,7 +24,7 @@ h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05}
 header{background:var(--cream);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:50}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
 .logo{text-decoration:none;display:flex;align-items:center;gap:12px}
-.logo i{width:44px;height:44px;background:var(--red);color:var(--cream);display:grid;place-items:center;font:24px Gloock;font-style:normal}
+.logo i{width:44px;height:44px;background:var(--red);display:grid;place-items:center;flex:none}.logo i svg{width:28px;height:28px}
 .logo b{font:400 26px Gloock;line-height:1}
 .logo small{display:block;font-family:"Courier Prime";font-size:13px;color:var(--mute)}
 .menu{display:flex;gap:28px;align-items:center;font-weight:600;font-size:15.5px}
@@ -117,7 +117,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
 
 <header data-sticky><div class="wrap">
-  <a class="logo" href="#"><i>B</i><span><b>Boulangerie Brun</b><small>place du marché, Hossegor</small></span></a>
+  <a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff7ea" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V8"/><path d="M12 8c-2.2-.6-3.2-2.4-3-4.6 2.2.2 3.2 2 3 4.6zM12 8c2.2-.6 3.2-2.4 3-4.6-2.2.2-3.2 2-3 4.6z"/><path d="M12 13c-2.4-.4-3.7-2.2-3.6-4.6 2.4.2 3.7 2 3.6 4.6zM12 13c2.4-.4 3.7-2.2 3.6-4.6-2.4.2-3.7 2-3.6 4.6z"/><path d="M12 18c-2.4-.4-3.7-2.2-3.6-4.6 2.4.2 3.7 2 3.6 4.6zM12 18c2.4-.4 3.7-2.2 3.6-4.6-2.4.2-3.7 2-3.6 4.6z"/></svg></i><span><b>Boulangerie Brun</b><small>place du marché, Hossegor</small></span></a>
   <span class="today" id="today"><i></i>Ouvert aujourd'hui</span>
   <nav class="menu"><a href="#fournees">Fournées</a><a href="#ardoise">L'ardoise</a><a href="#infos">Horaires</a><a class="btn" href="#commander">Commander</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
