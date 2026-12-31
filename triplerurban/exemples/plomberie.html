@@ -4,219 +4,208 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Lafon Plomberie · Salles de bain et dépannage · Démonstration</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230e2a47'/%3E%3Cpath d='M16 7c-3 4.5-5 7.5-5 10a5 5 0 0 0 10 0c0-2.5-2-5.5-5-10z' fill='%2339c3d6'/%3E%3C/svg%3E">
+<title>Lafon Plomberie · Mont-de-Marsan · Démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd23f'/%3E%3Cpath d='M9 22h14M12 22V10h8v4' fill='none' stroke='%23131722' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="demo.css">
 <style>
-:root{--navy:#0e2a47;--navy-d:#081b30;--aqua:#39c3d6;--aqua-d:#1fa4b8;--ice:#eef6f9;--line:#dbe7ee;--grey:#5a6b7b;--ok:#1fa4b8}
+:root{--black:#131722;--yellow:#ffd23f;--blue:#2457d6;--grey:#f1f2f4;--line:#dfe2e7;--mute:#5b6270;--ok:#2457d6}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Manrope,system-ui,sans-serif;color:var(--navy);background:#fff;font-size:17px;line-height:1.65;overflow-x:hidden}
+body{font-family:Rubik,system-ui,sans-serif;color:var(--black);background:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
-h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1.04}
-.wrap{max-width:1220px;margin:0 auto;padding:0 32px}
-.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--aqua-d);margin-bottom:16px}
-.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--aqua)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:14px;font-weight:700;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.3s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}
-.btn.a{background:var(--aqua);color:var(--navy-d)}.btn.a:hover{background:#5fd3e2;box-shadow:0 14px 30px rgba(57,195,214,.35)}
-.btn.n{background:var(--navy);color:#fff}
-.btn.w{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
-/* En-tête */
-.urg{background:var(--navy-d);color:#cfe3ee;font-size:14px}
-.urg .wrap{display:flex;justify-content:space-between;align-items:center;height:42px;gap:16px}
-.urg b{color:#fff}.urg a{color:var(--aqua);font-weight:700;text-decoration:none}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ee08f;margin-right:8px;box-shadow:0 0 0 0 rgba(62,224,143,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(62,224,143,0)}100%{box-shadow:0 0 0 0 rgba(62,224,143,0)}}
-header{position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .3s}
-header.scrolled{box-shadow:0 8px 30px rgba(14,42,71,.08)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:-.03em}
-.brand i{width:38px;height:38px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
-.brand i::after{content:"";width:13px;height:17px;background:var(--aqua);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;clip-path:polygon(50% 0,100% 62%,100% 100%,0 100%,0 62%)}
-.brand b span{color:var(--aqua-d)}
-.menu{display:flex;align-items:center;gap:30px;font-weight:600;font-size:15px}
-.menu a{text-decoration:none;transition:color .2s}.menu a:not(.btn):hover{color:var(--aqua-d)}
-.menu .btn{padding:12px 18px}
-.tu-burger{color:var(--navy)}.tu-burger i{background:#fff}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(.94)}
+.btn.y{background:var(--yellow);color:var(--black)}
+.btn.k{background:var(--black);color:#fff}
+.btn.b{background:var(--blue);color:#fff}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:22px;letter-spacing:-.02em;line-height:1.1}
+.logo i{width:36px;height:36px;border-radius:6px;background:var(--yellow);display:grid;place-items:center;font-style:normal;font-size:20px;font-weight:900}
+.logo small{font-weight:500;font-size:13px;color:var(--mute);letter-spacing:0;display:block}
+.menu{display:flex;align-items:center;gap:26px;font-weight:500;font-size:15.5px}
+.menu a{text-decoration:none}.menu a:not(.btn):hover{color:var(--blue)}
+.menu .btn{padding:10px 16px}
+.tu-burger{color:var(--black);border-radius:6px}.tu-burger i{background:#fff}
 /* Accueil */
-.hero{padding:26px 0 0}
-.hero .box{position:relative;border-radius:32px;overflow:hidden;min-height:640px;display:flex;align-items:flex-end;color:#fff}
-.hero .box>img{position:absolute;inset:0;animation:kb 16s ease-out both}
-@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
-.hero .box::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,27,48,.92) 0%,rgba(8,27,48,.7) 40%,rgba(8,27,48,.05) 75%);z-index:1}
-.hero .inner{position:relative;z-index:2;padding:64px;max-width:690px}
-.hero h1{font-size:clamp(44px,5.4vw,78px);margin-bottom:22px}
-.hero h1 span{color:var(--aqua)}
-.hero p{font-size:19px;color:#d5e3ec;margin-bottom:32px;max-width:520px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.chips{position:absolute;right:30px;bottom:30px;z-index:2;display:flex;flex-direction:column;gap:10px}
-.chip{background:rgba(255,255,255,.95);color:var(--navy);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-weight:700;font-size:14.5px;box-shadow:0 14px 30px rgba(0,0,0,.18);animation:up .9s both}
-.chip:nth-child(2){animation-delay:.2s}.chip:nth-child(3){animation-delay:.4s}
-.chip em{font-style:normal;width:34px;height:34px;border-radius:10px;background:var(--ice);display:grid;place-items:center;color:var(--aqua-d)}
-@keyframes up{from{opacity:0;transform:translateY(18px)}}
-/* Services */
-section{padding:110px 0}
-.head{text-align:center;max-width:680px;margin:0 auto 56px}
-.head h2{font-size:clamp(36px,4vw,56px);margin-bottom:14px}
-.head p{color:var(--grey)}
-.srv{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.s{background:var(--ice);border-radius:26px;overflow:hidden;transition:transform .4s,box-shadow .4s}
-.s:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(14,42,71,.12)}
-.s .im{height:230px}
-.s div.t{padding:26px 28px 30px}
-.s h3{font-size:24px;margin-bottom:8px}
-.s p{color:var(--grey);font-size:15.5px;margin-bottom:16px}
-.s ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
-.s li{font-size:13px;font-weight:700;background:#fff;border-radius:999px;padding:5px 12px}
+.hero{background:var(--black);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;min-height:560px}
+.hero .t{padding:64px 48px 64px 0;display:flex;flex-direction:column;justify-content:center}
+.hero .where{display:inline-block;align-self:flex-start;background:#262b38;color:#c9cfdb;font-size:14px;padding:5px 10px;border-radius:4px;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,4.6vw,62px);margin-bottom:18px}
+.hero h1 mark{background:var(--yellow);color:var(--black);padding:0 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{color:#c9cfdb;font-size:18.5px;margin-bottom:28px;max-width:480px}
+.phone{display:flex;align-items:center;gap:16px;background:var(--yellow);color:var(--black);border-radius:8px;padding:16px 20px;text-decoration:none;align-self:flex-start;transition:transform .2s}
+.phone:hover{transform:translateY(-2px)}
+.phone span{font-size:13.5px;font-weight:500;line-height:1.3}
+.phone b{display:block;font-size:30px;font-weight:900;letter-spacing:-.01em}
+.hero .alt{margin:16px 0 0;font-size:15px;color:#c9cfdb}.hero .alt a{color:#fff}
+.hero .pic{margin-right:calc(-1 * max(28px,(100vw - 1160px)/2 + 28px))}
+/* Bandeau */
+.facts{background:var(--grey)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:22px 18px;border-left:1px solid var(--line);font-size:15px;color:var(--mute)}
+.facts div:last-child{border-right:1px solid var(--line)}
+.facts b{display:block;color:var(--black);font-size:16.5px}
+section{padding:90px 0}
+h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:14px}
+.lead{color:var(--mute);max-width:620px;margin-bottom:40px}
+/* Urgence */
+.urg .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.urg ol{list-style:none;counter-reset:u;display:grid;gap:14px}
+.urg li{counter-increment:u;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:var(--grey);border-radius:8px;padding:18px}
+.urg li::before{content:counter(u);display:grid;place-items:center;width:44px;height:44px;border-radius:6px;background:var(--black);color:var(--yellow);font-weight:900;font-size:20px}
+.urg li b{display:block;font-size:17.5px}
+.urg li span{color:var(--mute);font-size:15.5px}
+/* Tarifs */
+.tarifs{background:var(--grey)}
+.tarifs .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;font-size:16px}
+td{padding:16px 20px;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+tr:last-child td{border:0}
+tr:hover td{background:#fffbe8}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
 /* Salle de bain */
-.sdb{background:var(--navy);color:#fff;border-radius:40px;margin:0 20px}
-.sdb .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
-.sdb .kick{color:var(--aqua)}
-.sdb h2{font-size:clamp(36px,4vw,56px);margin-bottom:20px}
-.sdb p{color:#bcd0de;margin-bottom:28px}
-.sdb .pics{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:560px}
-.sdb .pics div{border-radius:24px}
-.sdb .pics div:first-child{grid-row:span 2}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:34px}
-.nums div{background:rgba(255,255,255,.07);border-radius:18px;padding:18px}
-.nums b{display:block;font-size:30px;color:var(--aqua);letter-spacing:-.03em}
-.nums span{font-size:13.5px;color:#bcd0de}
-/* Étapes */
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:c}
-.how div{border:1.5px solid var(--line);border-radius:24px;padding:30px;counter-increment:c;position:relative}
-.how div::before{content:counter(c);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--aqua);color:var(--navy-d);font-weight:800;margin-bottom:20px}
-.how h3{font-size:22px;margin-bottom:8px}.how p{color:var(--grey);font-size:15.5px}
-/* Zone + contact */
-.zone{background:var(--ice)}
-.zone .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
-.zone h2{font-size:clamp(36px,4vw,54px);margin-bottom:16px}
-.zone p{color:var(--grey)}
-.towns{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0 34px}
-.towns span{background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14.5px;transition:.25s}
-.towns span:hover{background:var(--navy);color:#fff}
-.call{display:flex;gap:18px;align-items:center;background:#fff;border-radius:22px;padding:22px 24px;text-decoration:none}
-.call i{font-style:normal;width:54px;height:54px;border-radius:16px;background:var(--aqua);display:grid;place-items:center;font-size:24px}
-.call small{display:block;color:var(--grey);font-size:13.5px}.call b{font-size:26px;letter-spacing:-.02em}
-form{background:#fff;border-radius:28px;padding:36px;box-shadow:0 30px 60px rgba(14,42,71,.1)}
-form h3{font-size:26px;margin-bottom:6px}form>p{color:var(--grey);font-size:15px;margin-bottom:22px}
-.urgent{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
-.urgent label{cursor:pointer}.urgent input{position:absolute;opacity:0;width:1px}
-.urgent span{display:block;border:1.5px solid var(--line);border-radius:16px;padding:14px;font-weight:700;font-size:15px;transition:.25s}
-.urgent small{display:block;font-weight:500;color:var(--grey);font-size:13px}
-.urgent input:checked+span{border-color:var(--aqua);background:#e8f9fb;box-shadow:0 0 0 3px rgba(57,195,214,.2)}
-label.l{display:block;font-size:13.5px;font-weight:700;margin-bottom:7px}
-input,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);margin-bottom:14px;color:var(--navy)}
-input:focus,textarea:focus{outline:0;border-color:var(--aqua)}
+.sdb .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.sdb .ph{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:240px 240px;gap:10px}
+.sdb .ph div{border-radius:8px;overflow:hidden}
+.sdb .ph div:first-child{grid-row:span 2}
+.sdb ul{list-style:none;display:grid;gap:10px;margin:22px 0 30px}
+.sdb li{padding-left:28px;position:relative}
+.sdb li::before{content:"";position:absolute;left:2px;top:8px;width:13px;height:7px;border-left:3px solid var(--blue);border-bottom:3px solid var(--blue);transform:rotate(-45deg)}
+/* Contact */
+.contact{background:var(--black);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact .lead{color:#c9cfdb}
+.zone{font-size:16px;color:#c9cfdb;line-height:1.9}
+.zone b{color:#fff}
+form{background:#fff;color:var(--black);border-radius:10px;padding:30px}
+.kind{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.kind label{cursor:pointer;margin:0}.kind input{position:absolute;opacity:0;width:1px}
+.kind span{display:block;text-align:center;border:2px solid var(--line);border-radius:6px;padding:12px;font-weight:700;transition:.2s}
+.kind input:checked+span{border-color:var(--black);background:var(--yellow)}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:2px solid var(--line);border-radius:6px;margin-bottom:14px;color:var(--black)}
+input:focus,textarea:focus{outline:0;border-color:var(--blue)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-form .btn{width:100%;justify-content:center}
-footer{padding:36px 0;font-size:14px;color:var(--grey)}
+form .btn{width:100%}
+footer{background:var(--black);color:#7d8494;font-size:14px;border-top:1px solid #262b38;padding:24px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer b{color:var(--navy)}
-@media(max-width:1000px){
-  .hero .box{min-height:600px}.hero .inner{padding:44px}
-  .chips{display:none}
-  .srv{grid-template-columns:1fr 1fr}.srv .s:last-child{grid-column:span 2}.srv .s:last-child .im{height:280px}
-  .sdb .wrap,.zone .wrap{grid-template-columns:1fr;gap:50px}
-  .sdb .pics{height:440px}
-  .how{grid-template-columns:1fr}
+.callbar{display:none}
+@media(max-width:960px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero .t{padding:48px 0}
+  .hero .pic{margin:0 -28px;height:320px}
+  .facts .wrap{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:1px solid var(--line)}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .urg .wrap,.tarifs .wrap,.sdb .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
 }
 @media(max-width:760px){
-  .wrap{padding:0 20px}
-  .urg .hide{display:none}
-  header .wrap{height:70px}
+  .wrap{padding:0 18px}
+  header .wrap{height:64px}
   .tu-burger{display:block}
-  .menu{position:fixed;inset:0;background:#fff;flex-direction:column;justify-content:center;gap:24px;font-size:26px;font-weight:800;clip-path:circle(0 at calc(100% - 43px) 77px);transition:clip-path .6s cubic-bezier(.7,0,.2,1);z-index:-1}
+  .menu{position:fixed;inset:0;background:#fff;flex-direction:column;justify-content:center;gap:22px;font-size:24px;font-weight:700;opacity:0;visibility:hidden;transition:.25s;z-index:-1}
   .menu .btn{font-size:17px}
-  .tu-open .menu{clip-path:circle(150% at calc(100% - 43px) 77px)}
-  .hero{padding:12px 0 0}.hero .wrap{padding:0 12px}
-  .hero .box{min-height:560px;border-radius:26px}
-  .hero .box::before{background:linear-gradient(0deg,rgba(8,27,48,.95) 0%,rgba(8,27,48,.75) 55%,rgba(8,27,48,.1) 100%)}
-  .hero .inner{padding:30px 22px}
+  .tu-open .menu{opacity:1;visibility:visible}
+  .hero .t{padding:36px 0}
+  .hero .pic{margin:0 -18px;height:240px}
   .hero p{font-size:16.5px}
-  .hero .btn{width:100%;justify-content:center}
-  section{padding:80px 0}
-  .srv{grid-template-columns:1fr}.srv .s:last-child{grid-column:auto}.srv .s:last-child .im{height:230px}
-  .sdb{margin:0 10px;border-radius:30px}
-  .sdb .pics{height:360px;gap:10px}
-  .nums{grid-template-columns:1fr 1fr 1fr;gap:8px}.nums div{padding:14px 10px}.nums b{font-size:22px}
-  form{padding:26px 20px}
+  .phone{align-self:stretch}.phone b{font-size:26px}
+  .facts .wrap{padding:0}.facts div{padding:16px 14px;font-size:14px}
+  section{padding:64px 0}
+  td{padding:13px 14px;font-size:15px}
+  .sdb .ph{grid-template-rows:170px 170px}
+  form{padding:22px 16px}
   .row{grid-template-columns:1fr;gap:0}
-  .call b{font-size:22px}
+  .callbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:40;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translateY(140%);transition:transform .35s}.callbar.on{transform:none}
+  footer{padding-bottom:90px}
 }
 </style>
 </head>
 <body>
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
-<div class="urg"><div class="wrap"><span><span class="dot"></span><b>Disponible aujourd'hui</b><span class="hide"> · dépannage autour de <span style="white-space:nowrap">Mont-de-Marsan</span></span></span><a href="tel:0536490245">05 36 49 02 45</a></div></div>
 
 <header data-sticky><div class="wrap">
-  <a class="brand" href="#"><i></i><b>Lafon<span>.</span></b></a>
-  <nav class="menu"><a href="#services">Services</a><a href="#salle-de-bain">Salle de bain</a><a href="#zone">Zone</a><a class="btn n" href="#contact">Demande d'intervention</a></nav>
+  <a class="logo" href="#"><i>L</i><span>Lafon<small>Plomberie · Chauffage</small></span></a>
+  <nav class="menu"><a href="#fuite">Une fuite ?</a><a href="#tarifs">Tarifs</a><a href="#salle-de-bain">Salle de bain</a><a href="#contact">Zone</a><a class="btn y" href="tel:0536490245">05 36 49 02 45</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>
 
-<section class="hero" style="padding-top:26px;padding-bottom:0"><div class="wrap"><div class="box">
-  <img src="img/plo-sdb.jpg" alt="Salle de bain avec douche à l'italienne et double vasque">
-  <div class="inner">
-    <span class="kick rv" style="color:var(--aqua)">Plomberie · Chauffage · Salles de bain</span>
-    <h1 class="rv" style="--d:.1s">Une fuite ?<br>Un projet ?<br><span>On s'en occupe.</span></h1>
-    <p class="rv" style="--d:.2s">Dépannage, chauffe-eau et salles de bain clés en main autour de Mont-de-Marsan. Un devis clair avant chaque intervention.</p>
-    <div class="ctas rv" style="--d:.3s"><a class="btn a" href="tel:0536490245">Appeler le 05 36 49 02 45</a><a class="btn w" href="#salle-de-bain">Refaire ma salle de bain</a></div>
+<section class="hero" style="padding:0"><div class="wrap">
+  <div class="t">
+    <span class="where">Mont-de-Marsan et alentours</span>
+    <h1>Plombier chauffagiste, <mark>on décroche</mark> et on vient.</h1>
+    <p>Fuite, chauffe-eau en panne, WC bouché, salle de bain à refaire. Appelez : on vous dit tout de suite quand on peut passer et combien ça coûte à peu près.</p>
+    <a class="phone" href="tel:0536490245"><span>Lun – sam<br>7h30 – 19h</span><b>05 36 49 02 45</b></a>
+    <p class="alt">Pas urgent ? <a href="#contact">Écrivez-nous</a>, réponse dans la journée.</p>
   </div>
-  <div class="chips"><div class="chip"><em>✓</em>Devis gratuit</div><div class="chip"><em>✓</em>Prix annoncé avant travaux</div><div class="chip"><em>✓</em>Chantier laissé propre</div></div>
-</div></div></section>
+  <div class="pic"><img src="img/plo-sdb.jpg" alt="Salle de bain refaite avec douche vitrée"></div>
+</div></section>
 
-<section id="services"><div class="wrap">
-  <div class="head"><span class="kick rv">Services</span><h2 class="rv">Tout ce qui touche à l'eau</h2><p class="rv">Des petites réparations aux rénovations complètes.</p></div>
-  <div class="srv">
-    <article class="s rv"><div class="im zoom"><img src="img/plo-robinet.jpg" alt="Robinetterie chromée" loading="lazy"></div><div class="t"><h3>Dépannage</h3><p>Fuite, robinet, WC bouché, canalisation : on vient vite et on répare proprement.</p><ul><li>Fuites</li><li>Débouchage</li><li>Robinetterie</li></ul></div></article>
-    <article class="s rv" style="--d:.1s"><div class="im zoom"><img src="img/plo-tuyaux.jpg" alt="Installation de tuyauterie sur mur de briques" loading="lazy"></div><div class="t"><h3>Chauffage et eau chaude</h3><p>Chauffe-eau, ballon thermodynamique, radiateurs : installation et entretien.</p><ul><li>Chauffe-eau</li><li>Radiateurs</li><li>Entretien</li></ul></div></article>
-    <article class="s rv" style="--d:.2s"><div class="im zoom"><img src="img/plo-baignoire.jpg" alt="Salle de bain avec baignoire îlot" loading="lazy"></div><div class="t"><h3>Salle de bain</h3><p>Douche à l'italienne, baignoire, meuble vasque : on refait tout, de A à Z.</p><ul><li>Douche italienne</li><li>Accessibilité</li><li>Carrelage</li></ul></div></article>
+<div class="facts"><div class="wrap">
+  <div><b>Devis gratuit</b>pour les travaux</div>
+  <div><b>Prix annoncé</b>avant d'intervenir</div>
+  <div><b>CB, chèque, virement</b>sur place</div>
+  <div><b>Assurance décennale</b>sur la rénovation</div>
+</div></div>
+
+<section class="urg" id="fuite"><div class="wrap">
+  <div><h2>Une fuite ? Voilà quoi faire en nous attendant.</h2><p class="lead" style="margin-bottom:24px">Ça limite les dégâts, et ça nous fait gagner du temps sur place.</p><a class="btn k" href="tel:0536490245">Appeler maintenant</a></div>
+  <ol>
+    <li class="rv"><div><b>Coupez l'eau</b><span>Le robinet d'arrivée est souvent près du compteur, sous l'évier ou dans le garage. Tournez dans le sens des aiguilles d'une montre.</span></div></li>
+    <li class="rv"><div><b>Coupez le chauffe-eau</b><span>Si la fuite vient du ballon ou d'un tuyau d'eau chaude, coupez son disjoncteur au tableau électrique.</span></div></li>
+    <li class="rv"><div><b>Prenez une photo</b><span>Envoyez-la par SMS au 05 36 49 02 45 : souvent, on sait déjà quelle pièce apporter.</span></div></li>
+    <li class="rv"><div><b>Prévenez votre assurance</b><span>En cas de dégât des eaux, déclarez-le sous 5 jours ouvrés. On vous fournit la facture et le compte rendu de recherche de fuite.</span></div></li>
+  </ol>
+</div></section>
+
+<section class="tarifs" id="tarifs"><div class="wrap">
+  <div><h2>Les tarifs, sans surprise.</h2><p class="lead">Ce sont des prix de départ, pour vous donner une idée. Le prix exact est toujours annoncé avant de commencer.</p></div>
+  <div>
+    <table>
+      <tr><td>Déplacement et diagnostic</td><td>45 €</td></tr>
+      <tr><td>Recherche et réparation de fuite</td><td>dès 90 €</td></tr>
+      <tr><td>Débouchage évier, WC ou douche</td><td>dès 90 €</td></tr>
+      <tr><td>Remplacement d'un mitigeur (fourni)</td><td>dès 160 €</td></tr>
+      <tr><td>Chauffe-eau électrique 200 L posé</td><td>dès 980 €</td></tr>
+      <tr><td>Entretien de chaudière gaz</td><td>130 €</td></tr>
+    </table>
+    <p class="note">Tarifs TTC indicatifs. Site de démonstration : prix fictifs.</p>
   </div>
 </div></section>
 
 <section class="sdb" id="salle-de-bain"><div class="wrap">
+  <div class="ph rv"><div class="zoom"><img src="img/plo-sdb2.jpg" alt="Petite salle de bain claire avec carrelage damier" loading="lazy"></div><div class="zoom"><img src="img/plo-baignoire.jpg" alt="Baignoire îlot" loading="lazy"></div><div class="zoom"><img src="img/plo-robinet.jpg" alt="Robinetterie chromée" loading="lazy"></div></div>
   <div>
-    <span class="kick rv">Salle de bain clés en main</span>
-    <h2 class="rv">Une seule entreprise, du démontage à la dernière vis.</h2>
-    <p class="rv" style="--d:.1s">Plomberie, carrelage, électricité et finitions : on coordonne tout, vous n'avez qu'un seul contact et une seule facture.</p>
-    <div class="nums rv" style="--d:.2s"><div><b>1</b><span>seul contact</span></div><div><b>3D</b><span>avant travaux</span></div><div><b>0</b><span>surprise sur le prix</span></div></div>
-    <a class="btn a rv" style="--d:.3s" href="#contact">Demander un devis →</a>
-  </div>
-  <div class="pics rv" style="--d:.1s"><div class="zoom"><img src="img/plo-sdb2.jpg" alt="Petite salle de bain lumineuse" loading="lazy"></div><div class="zoom"><img src="img/plo-baignoire.jpg" alt="Baignoire îlot" loading="lazy"></div><div class="zoom"><img src="img/plo-robinet.jpg" alt="Robinet" loading="lazy"></div></div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="head"><span class="kick rv">Comment ça marche</span><h2 class="rv">Simple, du premier appel à la fin du chantier</h2></div>
-  <div class="how">
-    <div class="rv"><h3>Vous appelez ou écrivez</h3><p>Décrivez le problème ou le projet, photo à l'appui si vous le pouvez.</p></div>
-    <div class="rv" style="--d:.1s"><h3>On vous donne un prix</h3><p>Devis détaillé, gratuit, avant toute intervention. Vous décidez.</p></div>
-    <div class="rv" style="--d:.2s"><h3>On intervient</h3><p>À l'heure convenue, avec le matériel. Chantier nettoyé en partant.</p></div>
+    <h2>Refaire une salle de bain sans courir après cinq artisans.</h2>
+    <p style="color:var(--mute)">On s'occupe de la plomberie et on coordonne le carreleur et l'électricien avec qui on travaille depuis des années. Un seul devis, une seule date de fin.</p>
+    <ul><li>Remplacement d'une baignoire par une douche plain-pied</li><li>Salle de bain adaptée aux personnes âgées</li><li>Comptez 2 à 3 semaines de travaux en moyenne</li></ul>
+    <a class="btn b" href="#contact">Demander un devis salle de bain</a>
   </div>
 </div></section>
 
-<section class="zone" id="zone"><div class="wrap">
+<section class="contact" id="contact"><div class="wrap">
   <div>
-    <span class="kick rv">Zone d'intervention</span>
-    <h2 class="rv">Autour de <span style="white-space:nowrap">Mont-de-Marsan</span></h2>
-    <p class="rv">Jusqu'à 30 km de l'atelier. Plus loin ? Demandez, on s'arrange souvent.</p>
-    <div class="towns rv" style="--d:.1s"><span>Mont-de-Marsan</span><span>Saint-Pierre-du-Mont</span><span>Saint-Avit</span><span>Bretagne-de-Marsan</span><span>Grenade-sur-l'Adour</span><span>Villeneuve-de-Marsan</span><span>Roquefort</span></div>
-    <a class="call rv" style="--d:.2s" href="tel:0536490245"><i>☎</i><span><small>Du lundi au samedi</small><b>05 36 49 02 45</b></span></a>
+    <h2>Écrire ou appeler</h2>
+    <p class="lead">Pour une urgence, appelez plutôt : on répond plus vite au téléphone qu'aux messages.</p>
+    <p class="zone"><b>On intervient à</b> Mont-de-Marsan, Saint-Pierre-du-Mont, Saint-Perdon, Bretagne-de-Marsan, Benquet, Mazerolles, Uchacq, Grenade-sur-l'Adour, Villeneuve-de-Marsan.</p>
   </div>
-  <form class="rv" id="contact" style="--d:.1s" data-demo data-title="Demande bien reçue&nbsp;!" data-text="Merci, on vous rappelle très vite." novalidate>
-    <h3>Demande d'intervention</h3><p>Réponse le jour même en semaine.</p>
-    <div class="urgent"><label><input type="radio" name="u" checked><span>C'est urgent<small>Fuite, panne</small></span></label><label><input type="radio" name="u"><span>Un projet<small>Devis, rénovation</small></span></label></div>
-    <div class="row"><div><label class="l" for="n">Nom</label><input id="n" required></div><div><label class="l" for="t">Téléphone</label><input id="t" type="tel" required></div></div>
-    <label class="l" for="m">Le problème ou le projet</label><textarea id="m" rows="3"></textarea>
-    <button class="btn n" type="submit">Envoyer la demande</button>
+  <form data-demo data-title="Message reçu." data-text="On vous répond dans la journée." novalidate>
+    <div class="kind"><label><input type="radio" name="k" checked><span>Dépannage</span></label><label><input type="radio" name="k"><span>Devis travaux</span></label></div>
+    <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
+    <label for="a">Commune</label><input id="a">
+    <label for="m">Le problème</label><textarea id="m" rows="4" placeholder="Ex. : fuite sous l'évier depuis ce matin, eau coupée."></textarea>
+    <button class="btn k" type="submit">Envoyer</button>
   </form>
 </div></section>
-
-<footer><div class="wrap"><span><b>Lafon Plomberie</b> · Mont-de-Marsan (entreprise fictive)</span><span>Photos : Unsplash · Site réalisé par <a href="https://triplerurban.fr"><b>Studio Tripler Urban</b></a></span></div></footer>
+<footer><div class="wrap"><span>Lafon Plomberie, Mont-de-Marsan · entreprise fictive</span><span>Photos Unsplash · site réalisé par <a href="https://triplerurban.fr" style="color:#c9cfdb">Studio Tripler Urban</a></span></div></footer>
+<a class="btn y callbar" href="tel:0536490245">Appeler le 05 36 49 02 45</a>
 <script src="demo.js"></script>
+<script>const cb=document.querySelector('.callbar');addEventListener('scroll',()=>cb.classList.toggle('on',scrollY>560),{passive:true});</script>
 </body>
 </html>

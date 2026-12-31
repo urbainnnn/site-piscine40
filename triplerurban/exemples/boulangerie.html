@@ -4,130 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Maison Brun · Boulangerie · Démonstration</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%231c1410'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' font-style='italic' text-anchor='middle' fill='%23e3b35f'%3EB%3C/text%3E%3C/svg%3E">
+<title>Boulangerie Brun · Hossegor · Démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d2442f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' font-weight='bold' text-anchor='middle' fill='%23fff7ea'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Work+Sans:wght@400;500;600&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Courier+Prime:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="demo.css">
 <style>
-:root{--noir:#1c1410;--crust:#8a4b24;--gold:#e3b35f;--flour:#f8f1e6;--cream:#fffaf2;--line:#eadcc6;--grey:#76665a;--ok:#8a4b24}
+:root{--cream:#fff7ea;--red:#d2442f;--ink:#1d1a17;--board:#22302a;--chalk:#eef0e6;--mute:#6f675d;--rule:#e9dcc6;--ok:#d2442f}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Work Sans",system-ui,sans-serif;color:var(--noir);background:var(--cream);font-size:17px;line-height:1.65;overflow-x:hidden}
+body{font-family:"Inter Tight",system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;overflow-x:hidden}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.01em}
-h1 em,h2 em{font-weight:500;color:var(--crust)}
-.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
-.kick{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--crust);margin-bottom:14px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.3s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}
-.btn.n{background:var(--noir);color:var(--flour)}.btn.n:hover{background:var(--crust)}
-.btn.o{box-shadow:inset 0 0 0 1.5px var(--noir)}
-/* En-tête */
-header{position:sticky;top:0;z-index:50;background:var(--cream);transition:box-shadow .3s}
-header.scrolled{box-shadow:0 1px 0 var(--line)}
-header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:88px;gap:20px}
-.menu{display:contents}
-.menu .l,.menu .r{display:flex;gap:30px;font-weight:500;font-size:15px}
-.menu .r{justify-content:flex-end;align-items:center}
-.menu a{text-decoration:none}.menu a:not(.btn):hover{color:var(--crust)}
-.menu .btn{padding:11px 20px}
-.brand{text-decoration:none;text-align:center;font-family:"Playfair Display";font-size:30px;font-weight:700;line-height:.9}
-.brand em{font-weight:500;color:var(--crust)}
-.brand small{display:block;font-family:"Work Sans";font-size:10.5px;letter-spacing:.32em;font-weight:600;text-transform:uppercase;color:var(--grey);margin-top:6px}
-.brand.mob{display:none}
-.tu-burger{color:var(--noir)}.tu-burger i{background:var(--flour)}
-/* Accueil */
-.hero{padding:20px 0 0}
-.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.hero .txt{background:var(--flour);border-radius:30px;padding:70px 60px;display:flex;flex-direction:column;justify-content:center}
-.hero h1{font-size:clamp(48px,5.4vw,82px);margin-bottom:22px}
-.hero p{color:var(--grey);font-size:18px;margin-bottom:30px;max-width:440px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .pic{border-radius:30px;overflow:hidden;position:relative;min-height:600px}
-.hero .pic img{animation:kb 18s ease-out both}
-@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-.open{position:absolute;top:22px;right:22px;background:var(--cream);border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px;display:flex;gap:8px;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.2)}
-.open i{width:9px;height:9px;border-radius:50%;background:#4caf6a}
-/* Défilant */
-.tick{overflow:hidden;padding:26px 0;border-bottom:1px solid var(--line)}
-.tick div{display:flex;gap:44px;width:max-content;animation:mq 34s linear infinite;font-family:"Playfair Display";font-style:italic;font-size:30px;color:var(--crust)}
-.tick span::after{content:"✦";font-style:normal;font-size:16px;color:var(--gold);margin-left:44px}
-@keyframes mq{to{transform:translateX(-50%)}}
-/* Produits */
-section{padding:110px 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px}
-.head h2{font-size:clamp(40px,4.4vw,64px)}
-.tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tabs button{font:inherit;font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:none;cursor:pointer;color:var(--noir);transition:.25s}
-.tabs button[aria-pressed=true]{background:var(--noir);color:var(--flour);border-color:var(--noir)}
-.prods{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.prod{transition:opacity .35s,transform .35s}
-.prod.hide{display:none}
-.prod .im{aspect-ratio:1/1;border-radius:24px;margin-bottom:16px;position:relative}
-.prod .im span{position:absolute;top:14px;left:14px;background:var(--cream);border-radius:999px;font-size:12.5px;font-weight:600;padding:5px 12px}
-.prod h3{font-size:25px;margin-bottom:4px}
-.prod p{color:var(--grey);font-size:15px}
-/* Commande */
-.order{background:var(--noir);color:var(--flour);border-radius:40px;margin:0 20px}
-.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.order .kick{color:var(--gold)}
-.order h2{font-size:clamp(40px,4.4vw,62px);margin-bottom:20px}
-.order h2 em{color:var(--gold)}
-.order p{color:#cbbcad;margin-bottom:14px}
-.order form{background:var(--cream);color:var(--noir);border-radius:28px;padding:36px}
-label{display:block;font-size:13.5px;font-weight:600;margin-bottom:7px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;margin-bottom:16px;color:var(--noir)}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--crust)}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-form .btn{width:100%;justify-content:center}
-/* Infos */
-.infos{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:22px}
-.card{background:var(--flour);border-radius:28px;padding:34px}
-.card h3{font-size:30px;margin-bottom:18px}
-.hours{list-style:none}
-.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
-.hours li.today{font-weight:700;color:var(--crust)}
-.hours li:last-child{border:0}
-.card.pic{padding:0;overflow:hidden;min-height:320px}
-.card p{color:var(--grey);font-size:15.5px;margin-bottom:12px}
-.card a.big{font-family:"Playfair Display";font-size:28px;text-decoration:none;font-weight:700}
-footer{padding:36px 0;font-size:14px;color:var(--grey);border-top:1px solid var(--line)}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.btn{display:inline-block;padding:13px 22px;font-weight:700;font-size:15.5px;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--cream);cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.l{background:transparent;color:var(--ink)}.btn.l:hover{background:var(--ink);color:var(--cream)}
+header{background:var(--cream);border-bottom:2px solid var(--ink);position:sticky;top:0;z-index:50}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:12px}
+.logo i{width:44px;height:44px;background:var(--red);color:var(--cream);display:grid;place-items:center;font:24px Gloock;font-style:normal}
+.logo b{font:400 26px Gloock;line-height:1}
+.logo small{display:block;font-family:"Courier Prime";font-size:13px;color:var(--mute)}
+.menu{display:flex;gap:28px;align-items:center;font-weight:600;font-size:15.5px}
+.menu a{text-decoration:none}.menu a:not(.btn):hover{color:var(--red)}
+.menu .btn{padding:9px 16px}
+.today{font-family:"Courier Prime";font-size:14px;display:flex;align-items:center;gap:8px}
+.today i{width:9px;height:9px;border-radius:50%;background:#3d9a5b}
+.tu-burger{color:var(--ink);border-radius:0}.tu-burger i{background:var(--cream)}
+.hero{padding:40px 0 0}
+.hero .wrap>div.box{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}
+.hero .t{padding:56px 48px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.hero h1{font-size:clamp(42px,5vw,72px)}
+.hero p{font-size:18px;color:var(--mute);max-width:440px;margin:18px 0 26px}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero .addr{font-family:"Courier Prime";font-size:15px;border-top:1px solid var(--rule);padding-top:16px}
+.hero .pic{border-left:2px solid var(--ink);min-height:540px}
+section{padding:90px 0}
+h2{font-size:clamp(34px,3.8vw,52px);margin-bottom:12px}
+.sub{color:var(--mute);max-width:560px;margin-bottom:38px}
+.batches{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.batch{padding:24px 22px 0 0;position:relative}
+.batch time{font-family:Gloock;font-size:44px;display:block;line-height:1}
+.batch b{display:block;margin:10px 0 4px;font-size:17px}
+.batch p{color:var(--mute);font-size:15.5px}
+.batch.now time{color:var(--red)}
+.batch.now::before{content:"en ce moment";position:absolute;top:-13px;left:0;background:var(--red);color:#fff;font:700 12px "Courier Prime";padding:3px 8px}
+.ardoise{background:var(--board);color:var(--chalk)}
+.ardoise .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+.ardoise h2{color:#fff}
+.ardoise .sub{color:#b9c2b6}
+.ardoise .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ardoise .pics div{height:200px;overflow:hidden}
+.board{font-family:"Courier Prime";font-size:17px}
+.board h3{font-family:"Courier Prime";font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#f3c96b;margin:26px 0 8px}
+.board h3:first-child{margin-top:0}
+.board ul{list-style:none}
+.board li{display:flex;gap:8px;padding:6px 0;align-items:baseline}
+.board li span:nth-child(2){flex:1;border-bottom:1px dotted rgba(238,240,230,.35);transform:translateY(-4px);min-width:20px}
+.board li span:nth-child(3){white-space:nowrap}
+.board li small{display:block;color:#9fa99b;font-size:14px}
+.board .n{margin-top:20px;color:#9fa99b;font-size:14px}
+.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.order ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.order li{border-left:3px solid var(--red);padding-left:14px}
+form{border:2px solid var(--ink);padding:30px;background:#fffdf8}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #cbbfa9;background:#fff;margin-bottom:15px;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:-1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{width:100%}
+.infos{background:#fbeedd}
+.infos .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+.infos h3{font-size:26px;margin-bottom:14px}
+.hours{list-style:none;font-family:"Courier Prime";font-size:16px}
+.hours li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #d9c8ab}
+.hours li.on{color:var(--red);font-weight:700}
+.infos p{color:var(--mute);margin-bottom:8px}
+.infos a.tel{font:400 26px Gloock;text-decoration:none;color:var(--ink)}
+footer{border-top:2px solid var(--ink);padding:22px 0;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer b{color:var(--noir)}
-@media(max-width:1000px){
-  header .wrap{grid-template-columns:auto 1fr auto}
-  .menu .l{display:none}
-  .hero .wrap,.order .wrap{grid-template-columns:1fr}
-  .hero .pic{min-height:420px}
-  .prods{grid-template-columns:1fr 1fr}
-  .infos{grid-template-columns:1fr 1fr}.card.pic{grid-column:span 2}
-  .head{flex-direction:column;align-items:start}
+@media(max-width:960px){
+  .hero .wrap>div.box{grid-template-columns:1fr}.hero .pic{border-left:0;border-top:2px solid var(--ink);min-height:360px}
+  .batches{grid-template-columns:1fr 1fr;row-gap:34px}
+  .ardoise .wrap,.order .wrap{grid-template-columns:1fr;gap:40px}
+  .infos .wrap{grid-template-columns:1fr 1fr}
+  .today{display:none}
 }
 @media(max-width:760px){
-  .wrap{padding:0 18px}
-  header .wrap{display:flex;justify-content:space-between;height:74px}
-  .brand.mob{display:block}.menu .brand{display:none}
-  .brand{text-align:left;font-size:26px}
+  .wrap{padding:0 16px}
+  header .wrap{height:68px}.logo b{font-size:22px}
   .tu-burger{display:block}
-  .menu{display:flex;position:fixed;inset:0;background:var(--flour);flex-direction:column;justify-content:center;align-items:center;gap:22px;clip-path:circle(0 at calc(100% - 41px) 89px);transition:clip-path .6s cubic-bezier(.7,0,.2,1);z-index:-1}
-  .menu .l,.menu .r{display:flex;flex-direction:column;align-items:center;gap:22px;font:600 30px "Playfair Display",serif}
-  .menu .btn{font:600 16px "Work Sans"}
-  .tu-open .menu{clip-path:circle(150% at calc(100% - 41px) 89px)}
-  .hero{padding:8px 0 0}.hero .wrap{gap:10px;padding:0 10px}
-  .hero .txt{padding:40px 24px;border-radius:24px}
-  .hero .pic{min-height:340px;border-radius:24px}
+  .menu{position:fixed;inset:0;background:var(--cream);flex-direction:column;justify-content:center;gap:22px;font:400 30px Gloock;opacity:0;visibility:hidden;transition:.25s;z-index:-1}
+  .menu .btn{font:700 16px "Inter Tight"}
+  .tu-open .menu{opacity:1;visibility:visible}
+  .hero{padding-top:16px}
+  .hero .t{padding:30px 20px;gap:26px}
   .hero p{font-size:16.5px}
-  .tick div{font-size:24px}
-  section{padding:80px 0}
-  .prods{grid-template-columns:1fr 1fr;gap:14px}
-  .prod h3{font-size:20px}.prod p{font-size:14px}
-  .order{margin:0 10px;border-radius:30px}
-  .order form{padding:24px 18px}
+  .hero .pic{min-height:280px}
+  section{padding:64px 0}
+  .batch time{font-size:36px}
+  .ardoise .pics div{height:140px}
+  .board{font-size:15.5px}
+  form{padding:22px 16px}
   .row{grid-template-columns:1fr;gap:0}
-  .infos{grid-template-columns:1fr}.card.pic{grid-column:auto}
-  .card{padding:28px 22px}
+  .infos .wrap{grid-template-columns:1fr;gap:30px}
 }
 </style>
 </head>
@@ -135,69 +117,89 @@ footer b{color:var(--noir)}
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
 
 <header data-sticky><div class="wrap">
-  <a class="brand mob" href="#">Maison <em>Brun</em><small>Boulangerie · Hossegor</small></a>
-  <nav class="menu"><div class="l"><a href="#pains">Nos pains</a><a href="#commande">Commander</a></div>
-  <a class="brand" href="#">Maison <em>Brun</em><small>Boulangerie · Hossegor</small></a>
-  <div class="r"><a href="#infos">Horaires</a><a class="btn n" href="#commande">Commander</a></div></nav>
+  <a class="logo" href="#"><i>B</i><span><b>Boulangerie Brun</b><small>place du marché, Hossegor</small></span></a>
+  <span class="today" id="today"><i></i>Ouvert aujourd'hui</span>
+  <nav class="menu"><a href="#fournees">Fournées</a><a href="#ardoise">L'ardoise</a><a href="#infos">Horaires</a><a class="btn" href="#commander">Commander</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>
 
-<section class="hero" style="padding-bottom:0"><div class="wrap">
-  <div class="txt">
-    <span class="kick rv">Depuis le fournil, chaque matin</span>
-    <h1 class="rv" style="--d:.1s">Le pain du quartier, <em>pétri ici.</em></h1>
-    <p class="rv" style="--d:.2s">Levain naturel, farines de meuniers du Sud-Ouest et viennoiseries au beurre, cuites sur place dès 6h30.</p>
-    <div class="ctas rv" style="--d:.3s"><a class="btn n" href="#commande">Commander pour un événement</a><a class="btn o" href="#infos">Horaires</a></div>
+<section class="hero"><div class="wrap"><div class="box">
+  <div class="t">
+    <div>
+      <h1>Du pain au levain, cuit sur place deux fois par jour.</h1>
+      <p>Anne et Thomas Brun, boulangers à Hossegor depuis 2011. Farines de moulins du Gers et des Landes, levain naturel, viennoiseries au beurre.</p>
+      <div class="ctas"><a class="btn" href="#commander">Commander pour un repas</a><a class="btn l" href="#ardoise">Voir l'ardoise</a></div>
+    </div>
+    <div class="addr">12 place du marché · Hossegor · <a href="tel:0536490491" style="white-space:nowrap">05 36 49 04 91</a></div>
   </div>
-  <div class="pic"><img src="img/bou-vitrine.jpg" alt="Vitrine de boulangerie avec baguettes et pains"><span class="open" id="open"><i></i>Ouvert aujourd'hui</span></div>
+  <div class="pic"><img src="img/bou-vitrine.jpg" alt="Vitrine de la boulangerie avec pains et baguettes"></div>
+</div></div></section>
+
+<section id="fournees"><div class="wrap">
+  <h2>Les heures de fournée</h2>
+  <p class="sub">Pour avoir votre pain encore tiède, passez juste après.</p>
+  <div class="batches">
+    <div class="batch rv" data-h="6.5"><time>6h30</time><b>Baguettes et pains</b><p>La première fournée, pour ceux qui partent tôt.</p></div>
+    <div class="batch rv" style="--d:.1s" data-h="7.25"><time>7h15</time><b>Viennoiseries</b><p>Croissants et chocolatines, encore chauds jusqu'à 8h.</p></div>
+    <div class="batch rv" style="--d:.2s" data-h="11.5"><time>11h30</time><b>Tradition</b><p>Pour le déjeuner. Il en reste rarement après 13h.</p></div>
+    <div class="batch rv" style="--d:.3s" data-h="17"><time>17h</time><b>Deuxième fournée</b><p>Baguettes, tourtes de seigle et pains aux céréales.</p></div>
+  </div>
 </div></section>
 
-<div class="tick" aria-hidden="true"><div><span>Pain au levain</span><span>Baguette de tradition</span><span>Croissant au beurre</span><span>Pain aux céréales</span><span>Fougasse</span><span>Tourte de seigle</span><span>Pain au levain</span><span>Baguette de tradition</span><span>Croissant au beurre</span><span>Pain aux céréales</span><span>Fougasse</span><span>Tourte de seigle</span></div></div>
-
-<section id="pains"><div class="wrap">
-  <div class="head"><div><span class="kick rv">La boutique</span><h2 class="rv">Ce qui sort du four</h2></div>
-    <div class="tabs rv" role="group" aria-label="Filtrer"><button aria-pressed="true" data-f="tout">Tout</button><button aria-pressed="false" data-f="pain">Pains</button><button aria-pressed="false" data-f="vien">Viennoiseries</button></div></div>
-  <div class="prods">
-    <article class="prod rv" data-c="pain"><div class="im zoom"><img src="img/bou-pains.jpg" alt="Pains aux céréales" loading="lazy"><span>Pain</span></div><h3>Le céréales</h3><p>Graines de lin, tournesol et sésame, croûte épaisse.</p></article>
-    <article class="prod rv" style="--d:.1s" data-c="vien"><div class="im zoom"><img src="img/bou-croissant.jpg" alt="Croissants au beurre" loading="lazy"><span>Viennoiserie</span></div><h3>Le croissant</h3><p>Pur beurre, feuilleté sur trois jours.</p></article>
-    <article class="prod rv" style="--d:.15s" data-c="pain"><div class="im zoom"><img src="img/bou-vitrine.jpg" alt="Baguettes en vitrine" loading="lazy" style="object-position:30% 20%"><span>Pain</span></div><h3>La tradition</h3><p>La baguette du quotidien, cuite toute la journée.</p></article>
-    <article class="prod rv" style="--d:.2s" data-c="pain"><div class="im zoom"><img src="img/bou-tranche.jpg" alt="Pain au levain tranché" loading="lazy"><span>Pain</span></div><h3>Le levain</h3><p>Fermentation longue, mie souple, se garde 4 jours.</p></article>
-  </div>
-</div></section>
-
-<section class="order" id="commande"><div class="wrap">
+<section class="ardoise" id="ardoise"><div class="wrap">
   <div>
-    <span class="kick rv">Sur commande</span>
-    <h2 class="rv">Un anniversaire, un mariage, <em>une tablée&nbsp;?</em></h2>
-    <p class="rv" style="--d:.1s">Pains, plateaux de viennoiseries et gâteaux de partage, préparés pour le jour J.</p>
-    <p class="rv" style="--d:.15s">Commandez au moins 48 h à l'avance, on vous confirme par téléphone.</p>
+    <h2>L'ardoise</h2>
+    <p class="sub">Les prix affichés en boutique. Le pain du jour change selon la saison.</p>
+    <div class="pics"><div class="zoom"><img src="img/bou-pains.jpg" alt="Pains aux céréales" loading="lazy"></div><div class="zoom"><img src="img/bou-croissant.jpg" alt="Croissants" loading="lazy"></div><div class="zoom"><img src="img/bou-tranche.jpg" alt="Pain au levain tranché" loading="lazy"></div><div class="zoom"><img src="img/bou-vitrine.jpg" alt="Comptoir de la boulangerie" loading="lazy" style="object-position:70% 60%"></div></div>
   </div>
-  <form class="rv" style="--d:.1s" data-demo data-title="Commande reçue&nbsp;!" data-text="Merci, on vous appelle pour la confirmer." novalidate>
-    <div class="row"><div><label for="q">Pour</label><select id="q"><option>10 personnes</option><option>20 personnes</option><option>30 personnes</option><option>Plus de 30</option></select></div><div><label for="d">Le</label><input id="d" type="date" required></div></div>
+  <div class="board">
+    <h3>Pains</h3>
+    <ul>
+      <li><span>Baguette</span><span></span><span>1,20 €</span></li>
+      <li><span>Baguette de tradition</span><span></span><span>1,40 €</span></li>
+      <li><span>Pain au levain, 500 g<small>se garde 4 à 5 jours</small></span><span></span><span>4,20 €</span></li>
+      <li><span>Tourte de seigle, 1 kg</span><span></span><span>7,80 €</span></li>
+      <li><span>Pain aux céréales</span><span></span><span>3,60 €</span></li>
+    </ul>
+    <h3>Viennoiseries</h3>
+    <ul>
+      <li><span>Croissant</span><span></span><span>1,30 €</span></li>
+      <li><span>Chocolatine</span><span></span><span>1,40 €</span></li>
+      <li><span>Pastis landais, la part</span><span></span><span>3,20 €</span></li>
+    </ul>
+    <p class="n">Site de démonstration : prix fictifs.</p>
+  </div>
+</div></section>
+
+<section class="order" id="commander"><div class="wrap">
+  <div>
+    <h2>Commander pour un repas</h2>
+    <p class="sub" style="margin-bottom:0">Un anniversaire, un mariage, un pique-nique à la plage : on prépare tout pour l'heure qui vous arrange.</p>
+    <ul><li>Commande au moins 48 h avant</li><li>Plateaux de viennoiseries de 20 pièces</li><li>Pains de 2 kg à couper sur la table</li></ul>
+  </div>
+  <form data-demo data-title="Commande reçue." data-text="On vous appelle pour la confirmer." novalidate>
+    <div class="row"><div><label for="d">Pour le</label><input id="d" type="date" required></div><div><label for="q">Nombre de personnes</label><select id="q"><option>Moins de 10</option><option>10 à 20</option><option>20 à 40</option><option>Plus de 40</option></select></div></div>
     <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
-    <label for="m">Votre commande</label><textarea id="m" rows="3" placeholder="Deux plateaux de viennoiseries, trois pains…"></textarea>
-    <button class="btn n" type="submit">Envoyer ma commande</button>
+    <label for="m">Votre commande</label><textarea id="m" rows="4" placeholder="Ex. : 2 plateaux de viennoiseries, 3 pains au levain, retrait samedi 9h."></textarea>
+    <button class="btn" type="submit">Envoyer la commande</button>
   </form>
 </div></section>
 
-<section id="infos"><div class="wrap">
-  <div class="infos">
-    <div class="card rv"><h3>Horaires</h3><ul class="hours" id="hours"><li data-d="1"><span>Lundi</span><span>Fermé</span></li><li data-d="2"><span>Mardi</span><span>6h30 – 19h30</span></li><li data-d="3"><span>Mercredi</span><span>6h30 – 19h30</span></li><li data-d="4"><span>Jeudi</span><span>6h30 – 19h30</span></li><li data-d="5"><span>Vendredi</span><span>6h30 – 19h30</span></li><li data-d="6"><span>Samedi</span><span>6h30 – 19h30</span></li><li data-d="0"><span>Dimanche</span><span>7h – 13h</span></li></ul></div>
-    <div class="card rv" style="--d:.1s"><h3>Nous trouver</h3><p>Place du marché<br>Hossegor</p><p>Parking juste en face.</p><a class="big" href="tel:0536490491">05 36 49 04 91</a></div>
-    <div class="card pic zoom rv" style="--d:.2s"><img src="img/bou-pains.jpg" alt="Pains sur un plan de travail fariné" loading="lazy"></div>
-  </div>
+<section class="infos" id="infos"><div class="wrap">
+  <div><h3>Horaires</h3><ul class="hours" id="hours"><li data-d="1"><span>Lundi</span><span>fermé</span></li><li data-d="2"><span>Mardi</span><span>6h30–19h30</span></li><li data-d="3"><span>Mercredi</span><span>6h30–19h30</span></li><li data-d="4"><span>Jeudi</span><span>6h30–19h30</span></li><li data-d="5"><span>Vendredi</span><span>6h30–19h30</span></li><li data-d="6"><span>Samedi</span><span>6h30–19h30</span></li><li data-d="0"><span>Dimanche</span><span>7h–13h</span></li></ul></div>
+  <div><h3>Adresse</h3><p>12 place du marché<br>Hossegor</p><p>Parking gratuit en face. Le marché a lieu le dimanche matin.</p></div>
+  <div><h3>Téléphone</h3><p>Pour réserver du pain ou passer une commande :</p><a class="tel" href="tel:0536490491">05 36 49 04 91</a></div>
 </div></section>
-
-<footer><div class="wrap"><span><b>Maison Brun</b> · Boulangerie à Hossegor (entreprise fictive)</span><span>Photos : Unsplash · Site réalisé par <a href="https://triplerurban.fr"><b>Studio Tripler Urban</b></a></span></div></footer>
+<footer><div class="wrap"><span>Boulangerie Brun, Hossegor · entreprise fictive</span><span>Photos Unsplash · site réalisé par <a href="https://triplerurban.fr">Studio Tripler Urban</a></span></div></footer>
 <script src="demo.js"></script>
 <script>
-// Filtre des produits
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;
-  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  document.querySelectorAll('.prod').forEach(p=>p.classList.toggle('hide',f!=='tout'&&p.dataset.c!==f));}));
-// Jour en cours et ouverture
-const d=new Date().getDay(),li=document.querySelector(`#hours li[data-d="${d}"]`);if(li)li.classList.add('today');
-if(d===1){const o=document.getElementById('open');o.innerHTML='<i style="background:#d9653b"></i>Fermé le lundi';}
+(()=>{const d=new Date(),day=d.getDay(),h=d.getHours()+d.getMinutes()/60;
+const li=document.querySelector(`#hours li[data-d="${day}"]`);if(li)li.classList.add('on');
+const open=day===1?null:day===0?[7,13]:[6.5,19.5];const t=document.getElementById('today');
+if(!open)t.innerHTML='<i style="background:#d2442f"></i>Fermé le lundi';
+else if(h<open[0]||h>=open[1])t.innerHTML='<i style="background:#d2442f"></i>Fermé en ce moment';
+else t.innerHTML='<i></i>Ouvert jusqu\'à '+(day===0?'13h':'19h30');
+if(open&&day!==0){let cur=null;document.querySelectorAll('.batch').forEach(b=>{if(h>=+b.dataset.h&&h<+b.dataset.h+1.5)cur=b;});if(cur)cur.classList.add('now');}})();
 </script>
 </body>
 </html>

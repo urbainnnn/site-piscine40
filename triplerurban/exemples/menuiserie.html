@@ -4,229 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Atelier Lacoste · Menuiserie sur mesure · Démonstration</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a211b'/%3E%3Cpath d='M9 23V9h3v11h8v3z' fill='%23d6a46a'/%3E%3C/svg%3E">
+<title>Menuiserie Lacoste · Dax · Démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f1d1a'/%3E%3Cpath d='M10 8v16h12' fill='none' stroke='%23e9e3d6' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Karla:wght@400;500;700&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="demo.css">
 <style>
-:root{--ink:#2a211b;--wood:#b07a45;--wood-l:#d6a46a;--cream:#f6f0e7;--paper:#fbf8f3;--line:#e5dacb;--grey:#6d6258}
+:root{--ink:#1f1d1a;--paper:#f4f1ea;--white:#fbfaf6;--rust:#8c3b22;--rule:#d6cfc1;--mute:#6b655b}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.65;overflow-x:hidden}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;overflow-x:hidden}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.05}
-.wrap{max-width:1240px;margin:0 auto;padding:0 36px}
-.kick{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--wood);margin-bottom:18px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .3s,background .3s,box-shadow .3s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}
-.btn.d{background:var(--ink);color:#fff}.btn.d:hover{background:#000;box-shadow:0 12px 28px rgba(42,33,27,.25)}
-.btn.l{box-shadow:inset 0 0 0 1.5px currentColor}
-/* En-tête */
-header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.9);backdrop-filter:blur(12px);transition:box-shadow .3s}
-header.scrolled{box-shadow:0 1px 0 var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand .m{width:40px;height:40px;border-radius:10px;background:var(--ink);display:grid;place-items:center;color:var(--wood-l);font:600 20px Fraunces,serif}
-.brand b{font-family:Fraunces,serif;font-weight:600;font-size:21px;display:block;line-height:1}
-.brand small{font-size:12px;color:var(--grey);letter-spacing:.04em}
-.menu{display:flex;align-items:center;gap:34px;font-size:15px;font-weight:500}
-.menu a{text-decoration:none;position:relative}
-.menu a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1.5px;background:var(--wood);transition:right .35s}
-.menu a:not(.btn):hover::after{right:0}
-.menu .btn{padding:12px 20px}
-.tu-burger{color:var(--ink)}.tu-burger i{background:#fff}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.12}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.btn{display:inline-block;padding:14px 22px;font-weight:700;font-size:15.5px;text-decoration:none;border:1.5px solid var(--ink);background:var(--ink);color:var(--white);cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn:hover{background:var(--rust);border-color:var(--rust)}
+.btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:var(--ink);color:var(--white)}
+/* Haut */
+.info{border-bottom:1px solid var(--rule);font-size:14px;color:var(--mute)}
+.info .wrap{display:flex;justify-content:space-between;gap:16px;height:40px;align-items:center}
+.info a{color:var(--ink);font-weight:700;text-decoration:none}
+header{background:var(--paper);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:12px}
+.logo b{font-family:"Libre Caslon Text";font-weight:700;font-size:25px;letter-spacing:.02em}
+.logo span{font-size:13.5px;color:var(--mute)}
+.menu{display:flex;gap:30px;align-items:center;font-weight:500;font-size:15.5px}
+.menu a{text-decoration:none}
+.menu a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+.menu .btn{padding:10px 16px;font-size:14.5px}
+.tu-burger{color:var(--ink);border-radius:0}.tu-burger i{background:var(--white)}
 /* Accueil */
-.hero{display:grid;grid-template-columns:1fr 1.08fr;min-height:calc(100vh - 120px);max-height:820px}
-.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:60px 64px 60px max(36px,calc((100vw - 1240px)/2 + 36px))}
-.hero h1{font-size:clamp(46px,5.6vw,84px);margin-bottom:26px}
-.hero h1 em{font-style:italic;color:var(--wood)}
-.hero p{font-size:19px;color:var(--grey);max-width:470px;margin-bottom:36px}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
-.hero .pic{position:relative;overflow:hidden;border-bottom-left-radius:60px}
-.hero .pic img{animation:kb 18s ease-out both}
-@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero .tag{position:absolute;left:28px;bottom:28px;background:var(--paper);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 40px rgba(0,0,0,.18);font-size:14px;animation:up 1s .9s both}
-.hero .tag b{font:600 30px/1 Fraunces,serif;color:var(--wood)}
-@keyframes up{from{opacity:0;transform:translateY(20px)}}
-.facts{display:flex;gap:40px;margin-top:52px;padding-top:28px;border-top:1px solid var(--line);font-size:14px;color:var(--grey)}
-.facts b{display:block;font:500 28px/1.1 Fraunces,serif;color:var(--ink)}
-/* Savoir-faire */
-section{padding:120px 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
-.head h2{font-size:clamp(38px,4.2vw,60px);max-width:640px}
-.head p{max-width:380px;color:var(--grey)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.card{text-decoration:none}
-.card .im{aspect-ratio:4/5;border-radius:24px;margin-bottom:22px}
-.card h3{font-size:28px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
-.card h3 span{font:500 20px Inter;color:var(--wood);transition:transform .3s}
-.card:hover h3 span{transform:translateX(6px)}
-.card p{color:var(--grey);font-size:15.5px}
+.hero{position:relative;height:min(82vh,760px);min-height:520px}
+.hero .box{position:absolute;left:max(0px,calc((100vw - 1180px)/2 - 8px));bottom:0;background:var(--paper);padding:44px 48px 0 40px;max-width:660px}
+.hero h1{font-size:clamp(36px,4.2vw,56px);margin-bottom:18px}
+.hero p{font-size:18px;color:var(--mute);margin-bottom:26px;max-width:520px}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.cap{position:absolute;right:32px;top:24px;background:rgba(31,29,26,.75);color:#fff;font-size:13px;padding:6px 10px}
+/* Sections */
+section{padding:100px 0}
+.sh{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:44px}
+.sh small{font-size:14px;color:var(--rust);font-weight:700;padding-top:12px;border-top:2px solid var(--rust);align-self:start}
+.sh h2{font-size:clamp(30px,3.2vw,42px)}
+/* Ce qu'on fabrique */
+.rows{border-top:1px solid var(--ink)}
+.r{display:grid;grid-template-columns:260px 1fr 180px;gap:40px;align-items:center;padding:24px 0;border-bottom:1px solid var(--rule)}
+.r h3{font-size:25px}
+.r p{color:var(--mute)}
+.r .th{height:110px;overflow:hidden}
+.r .th img{filter:grayscale(.35);transition:filter .4s,transform .6s}
+.r:hover .th img{filter:none;transform:scale(1.04)}
+/* Chantiers */
+.chantiers{background:var(--white)}
+.fiches{display:grid;grid-template-columns:1.25fr 1fr;gap:40px 36px}
+.fiche .im{height:420px;overflow:hidden;margin-bottom:16px}
+.fiche:nth-child(2) .im{height:300px}
+.fiche:nth-child(3) .im,.fiche:nth-child(4) .im{height:300px}
+.fiche h3{font-size:22px;margin-bottom:8px}
+.fiche dl{display:grid;grid-template-columns:auto 1fr;gap:3px 16px;font-size:14.5px;color:var(--mute)}
+.fiche dt{font-weight:700;color:var(--ink)}
 /* Atelier */
-.atelier{background:var(--ink);color:var(--cream);overflow:hidden}
-.atelier .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.atelier h2{font-size:clamp(38px,4.2vw,58px);margin-bottom:24px}
-.atelier p{color:#cbbfb1;margin-bottom:18px;max-width:500px}
-.atelier ul{list-style:none;margin-top:30px;display:grid;gap:14px}
-.atelier li{display:flex;gap:14px;align-items:center;font-weight:500}
-.atelier li::before{content:"";width:28px;height:1.5px;background:var(--wood-l)}
-.duo{position:relative;height:620px}
-.duo .a{position:absolute;inset:0 22% 18% 0;border-radius:24px}
-.duo .b{position:absolute;right:0;bottom:0;width:48%;height:56%;border-radius:24px;border:8px solid var(--ink)}
-/* Réalisations */
-.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:18px}
-.gal figure{border-radius:20px;position:relative;cursor:zoom-in}
-.gal figure:first-child{grid-row:span 2}
-.gal figcaption{position:absolute;left:16px;bottom:16px;background:rgba(251,248,243,.94);padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600}
-/* Méthode */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
-.step{padding:34px 28px 0 0;position:relative}
-.step::before{content:"";position:absolute;top:-1px;left:0;width:0;height:2px;background:var(--wood);transition:width 1.2s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
-.step.in::before{width:calc(100% - 28px)}
-.step b{font:500 15px Fraunces,serif;color:var(--wood)}
-.step h3{font-size:25px;margin:10px 0 8px}
-.step p{color:var(--grey);font-size:15.5px}
+.atelier .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.atelier .ph{height:560px}
+.atelier .ph figcaption{font-size:13.5px;color:var(--mute);margin-top:10px}
+.atelier p{font-size:18px;margin-bottom:18px}
+.atelier p:first-of-type::first-letter{font-family:"Libre Caslon Text";font-size:64px;float:left;line-height:.9;margin:6px 10px 0 0;color:var(--rust)}
+.atelier .sign{font-family:"Libre Caslon Text";font-style:italic;font-size:20px;margin-top:8px}
+/* Bon à savoir */
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--rule);padding:20px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:"Libre Caslon Text";font-size:21px;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Karla;font-size:26px;line-height:1;color:var(--rust);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mute);max-width:720px;margin-top:10px}
 /* Contact */
-.contact{background:var(--cream)}
-.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:70px}
-.contact h2{font-size:clamp(38px,4.2vw,58px);margin-bottom:22px}
-.contact .info{display:grid;gap:22px;margin-top:36px}
-.contact .info small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--wood);font-weight:600}
-.contact .info a,.contact .info span{font:500 22px Fraunces,serif;text-decoration:none}
-form{background:#fff;border-radius:28px;padding:40px;box-shadow:0 30px 60px rgba(42,33,27,.08)}
+.contact{background:var(--ink);color:var(--paper)}
+.contact .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}
+.contact h2{font-size:clamp(30px,3.2vw,42px);margin-bottom:16px}
+.contact .grid>div>p{color:#b7b0a3;margin-bottom:30px}
+.coord{display:grid;gap:18px;font-size:16px}
+.coord b{display:block;font-size:13px;color:#b7b0a3;font-weight:500}
+.coord a,.coord span{font-size:20px;text-decoration:none}
+form{background:var(--paper);color:var(--ink);padding:34px}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #bdb5a6;background:var(--white);margin-bottom:16px;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--rust);outline-offset:-1px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:block;font-size:13.5px;font-weight:600;margin:0 0 7px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);margin-bottom:16px;color:var(--ink);transition:border-color .25s}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--wood)}
-.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.pick label{margin:0;cursor:pointer}
-.pick input{position:absolute;opacity:0;width:1px}
-.pick span{display:inline-block;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:500;transition:.25s}
-.pick input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
-form .btn{width:100%;justify-content:center;margin-top:4px}
-footer{background:var(--ink);color:#b9ab9c;font-size:14px;padding:40px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer b{color:#fff;font-family:Fraunces,serif;font-weight:500}
-@media(max-width:1000px){
-  .hero{grid-template-columns:1fr;max-height:none;min-height:0}
-  .hero .txt{padding:56px 36px 44px}
-  .hero .pic{height:62vh;border-radius:0}
-  .cards{grid-template-columns:1fr 1fr}.cards .card:last-child{display:none}
-  .atelier .wrap,.contact .wrap{grid-template-columns:1fr;gap:56px}
-  .duo{height:480px}
-  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
-  .gal{grid-template-columns:1fr 1fr;grid-template-rows:260px 220px 220px}
-  .gal figure:first-child{grid-column:span 2;grid-row:auto}
+form .btn{width:100%}
+.legal{font-size:13px;color:var(--mute);margin-top:12px}
+footer{background:var(--ink);color:#8f887b;font-size:14px;border-top:1px solid #38342e;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:960px){
+  .sh{grid-template-columns:1fr;gap:16px}
+  .r{grid-template-columns:1fr 140px;gap:6px 20px}.r h3{grid-column:1}.r p{grid-column:1}.r .th{grid-row:1/span 2;grid-column:2}
+  .fiches,.atelier .grid,.contact .grid{grid-template-columns:1fr}
+  .atelier .ph{height:420px}
 }
 @media(max-width:760px){
-  .wrap{padding:0 22px}
-  header .wrap{height:72px}
+  .wrap{padding:0 20px}
+  .info .hide{display:none}
   .tu-burger{display:block}
-  .menu{position:fixed;inset:0;top:0;background:var(--paper);flex-direction:column;justify-content:center;gap:26px;font:500 30px Fraunces,serif;clip-path:circle(0 at calc(100% - 45px) 45px);transition:clip-path .6s cubic-bezier(.7,0,.2,1);z-index:-1}
-  .menu .btn{font:600 17px Inter;padding:16px 28px}
-  .tu-open .menu{clip-path:circle(150% at calc(100% - 45px) 45px)}
-  .hero .txt{padding:44px 22px 36px}
-  .hero p{font-size:17px}
-  .hero .pic{height:56vh}
-  .facts{gap:22px;flex-wrap:wrap}
-  section{padding:84px 0}
-  .head{flex-direction:column;align-items:start;gap:16px;margin-bottom:38px}
-  .cards{grid-template-columns:1fr}.cards .card:last-child{display:block}
-  .card .im{aspect-ratio:5/4}
-  .duo{height:400px}
-  .steps{grid-template-columns:1fr}
-  .gal{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:240px}
-  .gal figure:first-child{grid-column:auto}
-  form{padding:26px 20px;border-radius:22px}
+  header .wrap{height:66px}
+  .logo span{display:none}
+  .menu{position:fixed;inset:0;background:var(--paper);flex-direction:column;justify-content:center;gap:22px;font:400 28px "Libre Caslon Text",serif;opacity:0;visibility:hidden;transition:.3s;z-index:-1}
+  .menu .btn{font:700 16px Karla}
+  .tu-open .menu{opacity:1;visibility:visible}
+  .hero{height:auto;min-height:0}.hero>img{height:300px}
+  .hero .box{position:static;padding:30px 20px 0;max-width:none}
+  .cap{right:12px;top:12px}
+  section{padding:70px 0}
+  .r{grid-template-columns:1fr 96px}.r .th{height:80px}.r h3{font-size:21px}.r p{font-size:15px}
+  .fiche .im,.fiche:nth-child(n) .im{height:250px}
+  .atelier .ph{height:320px}
+  form{padding:22px 18px}
   .row{grid-template-columns:1fr;gap:0}
 }
 </style>
 </head>
 <body>
 <div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
+<div class="info"><div class="wrap"><span class="hide">Atelier ouvert du lundi au vendredi, 8h–12h et 13h30–17h30</span><span>Devis gratuit · <a href="tel:0536490112">05 36 49 01 12</a></span></div></div>
 
 <header data-sticky><div class="wrap">
-  <a class="brand" href="#"><span class="m">L</span><span><b>Atelier Lacoste</b><small>Menuiserie sur mesure · Dax</small></span></a>
-  <nav class="menu"><a href="#savoir-faire">Savoir-faire</a><a href="#atelier">L'atelier</a><a href="#realisations">Réalisations</a><a href="#methode">Méthode</a><a class="btn d" href="#contact">Demander un devis</a></nav>
+  <a class="logo" href="#"><b>LACOSTE</b><span>Menuiserie · Agencement · Dax</span></a>
+  <nav class="menu"><a href="#fabrication">Ce qu'on fabrique</a><a href="#chantiers">Chantiers</a><a href="#atelier">L'atelier</a><a href="#questions">Questions</a><a class="btn" href="#contact">Demander un devis</a></nav>
   <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>
 
 <section class="hero" style="padding:0">
-  <div class="txt">
-    <span class="kick rv">Cuisines · Dressings · Escaliers</span>
-    <h1 class="rv" style="--d:.1s">Des meubles qui tombent <em>juste</em>.</h1>
-    <p class="rv" style="--d:.2s">Nous dessinons, fabriquons et posons vos meubles dans notre atelier de Dax. Chaque pièce est faite aux mesures de votre maison.</p>
-    <div class="ctas rv" style="--d:.3s"><a class="btn d" href="#contact">Parler de votre projet →</a><a class="btn l" href="#realisations">Voir les réalisations</a></div>
-    <div class="facts rv" style="--d:.4s"><div><b>100 %</b>fabriqué à l'atelier</div><div><b>Chêne, noyer</b>bois massifs</div><div><b>Visite</b>et devis offerts</div></div>
+  <img src="img/men-cuisine.jpg" alt="Cuisine en façades laquées avec îlot, réalisée sur mesure">
+  <span class="cap">Cuisine laquée, Saint-Paul-lès-Dax</span>
+  <div class="box">
+    <h1>Menuiserie et agencement sur mesure, à Dax depuis 1998.</h1>
+    <p>Cuisines, placards, escaliers et parquets. On dessine, on fabrique à l'atelier et on pose nous-mêmes. Le devis est gratuit, après une visite chez vous.</p>
+    <div class="ctas"><a class="btn" href="#contact">Demander un devis</a><a class="btn line" href="tel:0536490112">05 36 49 01 12</a></div>
   </div>
-  <div class="pic"><img src="img/men-cuisine.jpg" alt="Cuisine sur mesure avec îlot en marbre et façades bleues"><div class="tag"><b>1 seul</b><span>interlocuteur, du dessin<br>à la pose</span></div></div>
 </section>
 
-<section id="savoir-faire"><div class="wrap">
-  <div class="head"><h2 class="rv">Ce que nous fabriquons</h2><p class="rv" style="--d:.1s">Pas de catalogue : on part de votre pièce, de vos habitudes et de votre budget.</p></div>
-  <div class="cards">
-    <a class="card rv" href="#contact"><div class="im zoom"><img src="img/men-cuisine.jpg" alt="Cuisine sur mesure" loading="lazy"></div><h3>Cuisines <span>→</span></h3><p>Façades, plans de travail, îlots et rangements pensés pour votre façon de cuisiner.</p></a>
-    <a class="card rv" style="--d:.1s" href="#contact"><div class="im zoom"><img src="img/men-chambre.jpg" alt="Chambre avec tête de lit en bois sombre" loading="lazy"></div><h3>Dressings et chambres <span>→</span></h3><p>Placards sous pente, têtes de lit, portes coulissantes : chaque centimètre sert.</p></a>
-    <a class="card rv" style="--d:.2s" href="#contact"><div class="im zoom"><img src="img/men-salon.jpg" alt="Salon avec mur habillé de bois" loading="lazy"></div><h3>Habillages et escaliers <span>→</span></h3><p>Bibliothèques, habillages muraux et escaliers en bois massif.</p></a>
+<section id="fabrication"><div class="wrap">
+  <div class="sh"><small>Ce qu'on fabrique</small><h2>Tout ce qui se fait en bois dans une maison, ou presque.</h2></div>
+  <div class="rows">
+    <div class="r rv"><h3>Cuisines</h3><p>Caissons, façades, plans de travail en bois massif ou stratifié. On récupère votre électroménager si vous le souhaitez.</p><div class="th"><img src="img/men-cuisine.jpg" alt="" loading="lazy"></div></div>
+    <div class="r rv"><h3>Placards et dressings</h3><p>Sous un escalier, sous une pente de toit, dans une niche de 40 cm : on fait avec la place qu'il y a.</p><div class="th"><img src="img/men-chambre.jpg" alt="" loading="lazy"></div></div>
+    <div class="r rv"><h3>Habillages et bibliothèques</h3><p>Murs en tasseaux, meubles TV, bibliothèques du sol au plafond.</p><div class="th"><img src="img/men-salon.jpg" alt="" loading="lazy"></div></div>
+    <div class="r rv"><h3>Escaliers</h3><p>Droits, quart tournant ou suspendus, en chêne, hêtre ou frêne. Rénovation de marches existantes aussi.</p><div class="th"><img src="img/men-tour.jpg" alt="" loading="lazy"></div></div>
   </div>
 </div></section>
 
-<section class="atelier" id="atelier"><div class="wrap">
+<section class="chantiers" id="chantiers"><div class="wrap">
+  <div class="sh"><small>Derniers chantiers</small><h2>Quelques réalisations de l'année.</h2></div>
+  <div class="fiches">
+    <article class="fiche rv"><div class="im zoom"><img src="img/men-cuisine.jpg" alt="Cuisine laquée bleue avec îlot marbre" loading="lazy"></div><h3>Cuisine laquée et îlot</h3><dl><dt>Où</dt><dd>Saint-Paul-lès-Dax</dd><dt>Bois</dt><dd>Caissons en chêne, façades laquées</dd><dt>Durée</dt><dd>3 semaines d'atelier, 2 jours de pose</dd></dl></article>
+    <article class="fiche rv"><div class="im zoom"><img src="img/men-salon.jpg" alt="Salon avec mur habillé de bois" loading="lazy"></div><h3>Mur habillé et meuble bas</h3><dl><dt>Où</dt><dd>Tercis-les-Bains</dd><dt>Bois</dt><dd>Chêne huilé</dd><dt>Durée</dt><dd>1 semaine d'atelier, 1 jour de pose</dd></dl></article>
+    <article class="fiche rv"><div class="im zoom"><img src="img/men-chambre.jpg" alt="Chambre avec tête de lit en bois foncé" loading="lazy"></div><h3>Tête de lit et rangements</h3><dl><dt>Où</dt><dd>Hossegor</dd><dt>Bois</dt><dd>Noyer, finition vernis mat</dd><dt>Durée</dt><dd>10 jours d'atelier, 1 jour de pose</dd></dl></article>
+    <article class="fiche rv"><div class="im zoom"><img src="img/men-plans.jpg" alt="Plan dessiné à la main sur l'établi" loading="lazy"></div><h3>Avant chaque chantier : le plan</h3><dl><dt>Quoi</dt><dd>Plan coté et rendu 3D, envoyés avec le devis</dd><dt>Délai</dt><dd>Sous 10 jours après la visite</dd></dl></article>
+  </div>
+</div></section>
+
+<section class="atelier" id="atelier"><div class="wrap grid">
+  <figure class="ph rv"><img src="img/men-outils.jpg" alt="Mur d'outils de l'atelier" loading="lazy"><figcaption>Le mur d'outils, en partie hérité de mon père.</figcaption></figure>
+  <div class="rv">
+    <div class="sh" style="grid-template-columns:1fr;gap:14px;margin-bottom:28px"><small style="justify-self:start">L'atelier</small><h2>On est trois, dans 400 m² de zone artisanale.</h2></div>
+    <p>Mon père a ouvert l'atelier en 1998, je l'ai repris en 2015. On travaille surtout du chêne et du frêne de scieries landaises et gersoises, et des panneaux quand le budget le demande. On vous le dit franchement au moment du devis.</p>
+    <p>Tout est débité, usiné et monté ici, puis posé par les mêmes personnes. Comme ça, si quelque chose cloche, vous savez qui appeler.</p>
+    <p class="sign">Pierre Lacoste</p>
+  </div>
+</div></section>
+
+<section id="questions" style="padding-top:20px"><div class="wrap">
+  <div class="sh"><small>Questions</small><h2>Ce qu'on nous demande souvent.</h2></div>
+  <div class="faq">
+    <details open><summary>Combien de temps entre le devis et la pose ?</summary><p>En général 6 à 10 semaines, selon la saison et la taille du projet. La date de pose est fixée dès la signature du devis.</p></details>
+    <details><summary>Est-ce que vous vous déplacez loin ?</summary><p>On intervient surtout dans un rayon de 40 km autour de Dax : Saint-Paul, Peyrehorade, Hossegor, Castets. Au-delà, ça dépend du chantier.</p></details>
+    <details><summary>Le devis est-il vraiment gratuit ?</summary><p>Oui, visite et devis sont gratuits et sans engagement. Seul le rendu 3D détaillé est facturé si le projet ne se fait pas, et c'est indiqué à l'avance.</p></details>
+    <details><summary>Vous faites aussi les petites réparations ?</summary><p>Une porte qui frotte, une marche qui grince : oui, quand l'agenda le permet. Appelez plutôt que d'écrire.</p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap grid">
   <div>
-    <span class="kick rv" style="color:var(--wood-l)">L'atelier</span>
-    <h2 class="rv">Tout est fait ici, à la main et à la machine.</h2>
-    <p class="rv" style="--d:.1s">Nos bois viennent de scieries du Sud-Ouest. Les pièces sont débitées, assemblées et finies à l'atelier avant d'arriver chez vous.</p>
-    <p class="rv" style="--d:.15s">Résultat : une pose rapide et propre, en général en quelques jours.</p>
-    <ul class="rv" style="--d:.2s"><li>Plans et rendu 3D avant fabrication</li><li>Finitions huile, vernis ou laque</li><li>Pose par l'équipe qui a fabriqué</li></ul>
+    <h2>Demander un devis</h2>
+    <p>Décrivez votre projet en quelques lignes. On vous rappelle sous 48 h pour fixer une visite.</p>
+    <div class="coord"><div><b>Téléphone</b><a href="tel:0536490112">05 36 49 01 12</a></div><div><b>Atelier</b><span>Zone artisanale du Sablar, Dax</span></div><div><b>Horaires</b><span>Lundi – vendredi, 8h–12h / 13h30–17h30</span></div></div>
   </div>
-  <div class="duo rv" style="--d:.1s"><div class="a zoom"><img src="img/men-outils.jpg" alt="Mur d'outils de menuisier" loading="lazy"></div><div class="b zoom"><img src="img/men-tour.jpg" alt="Pièce de bois travaillée au tour" loading="lazy"></div></div>
-</div></section>
-
-<section id="realisations"><div class="wrap">
-  <div class="head"><h2 class="rv">Quelques réalisations</h2><p class="rv" style="--d:.1s">Cuisines, chambres et pièces de vie, de Dax à Hossegor.</p></div>
-  <div class="gal">
-    <figure class="zoom rv"><img src="img/men-cuisine.jpg" alt="Cuisine avec îlot" loading="lazy"><figcaption>Cuisine avec îlot · Dax</figcaption></figure>
-    <figure class="zoom rv" style="--d:.1s"><img src="img/men-salon.jpg" alt="Salon avec mur en bois" loading="lazy"><figcaption>Habillage mural · Saint-Paul-lès-Dax</figcaption></figure>
-    <figure class="zoom rv" style="--d:.15s"><img src="img/men-chambre.jpg" alt="Chambre" loading="lazy"><figcaption>Tête de lit · Hossegor</figcaption></figure>
-    <figure class="zoom rv" style="--d:.2s"><img src="img/men-plans.jpg" alt="Plans dessinés à la main" loading="lazy"><figcaption>Plans sur mesure</figcaption></figure>
-    <figure class="zoom rv" style="--d:.25s"><img src="img/men-outils.jpg" alt="Outils de l'atelier" loading="lazy"><figcaption>L'atelier</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="methode" style="padding-top:0"><div class="wrap">
-  <div class="head"><h2 class="rv">Comment ça se passe</h2></div>
-  <div class="steps">
-    <div class="step rv"><b>01</b><h3>La visite</h3><p>On vient voir la pièce, on prend les mesures et on écoute vos envies.</p></div>
-    <div class="step rv" style="--d:.15s"><b>02</b><h3>Le dessin</h3><p>Plans, rendu 3D et devis détaillé. Vous validez chaque détail.</p></div>
-    <div class="step rv" style="--d:.3s"><b>03</b><h3>La fabrication</h3><p>Vos meubles prennent forme à l'atelier, dans le bois choisi.</p></div>
-    <div class="step rv" style="--d:.45s"><b>04</b><h3>La pose</h3><p>Installation et finitions chez vous, chantier laissé propre.</p></div>
-  </div>
-</div></section>
-
-<section class="contact" id="contact"><div class="wrap">
-  <div>
-    <span class="kick rv">Contact</span>
-    <h2 class="rv">Parlons de votre projet.</h2>
-    <p class="rv" style="--d:.1s;color:var(--grey);max-width:420px">Racontez-nous ce que vous avez en tête : on vous rappelle pour fixer une visite.</p>
-    <div class="info rv" style="--d:.2s">
-      <div><small>Téléphone</small><a href="tel:0536490112">05 36 49 01 12</a></div>
-      <div><small>Atelier</small><span>Zone artisanale, Dax</span></div>
-      <div><small>Horaires</small><span>Lun – ven, 8h – 18h</span></div>
-    </div>
-  </div>
-  <form class="rv" style="--d:.1s" data-demo novalidate>
-    <label>Votre projet</label>
-    <div class="pick"><label><input type="radio" name="p" checked><span>Cuisine</span></label><label><input type="radio" name="p"><span>Dressing</span></label><label><input type="radio" name="p"><span>Escalier</span></label><label><input type="radio" name="p"><span>Autre</span></label></div>
+  <form data-demo data-title="Demande envoyée." data-text="Merci, on vous rappelle sous 48 h." novalidate>
+    <label for="p">Type de projet</label><select id="p"><option>Cuisine</option><option>Placard ou dressing</option><option>Escalier</option><option>Habillage, bibliothèque</option><option>Autre</option></select>
     <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
-    <label for="v">Commune</label><input id="v" placeholder="Dax, Hossegor…">
-    <label for="m">Quelques mots sur le projet</label><textarea id="m" rows="4"></textarea>
-    <button class="btn d" type="submit">Envoyer ma demande →</button>
+    <label for="v">Commune du chantier</label><input id="v">
+    <label for="m">Votre projet</label><textarea id="m" rows="4" placeholder="Dimensions approximatives, bois souhaité, délai…"></textarea>
+    <button class="btn" type="submit">Envoyer la demande</button>
+    <p class="legal">Vos coordonnées servent uniquement à vous recontacter.</p>
   </form>
 </div></section>
-
-<footer><div class="wrap"><span><b>Atelier Lacoste</b> · Menuiserie sur mesure à Dax (entreprise fictive)</span><span>Photos : Unsplash · Site réalisé par <a href="https://triplerurban.fr" style="color:#fff">Studio Tripler Urban</a></span></div></footer>
+<footer><div class="wrap"><span>Menuiserie Lacoste, Dax · entreprise fictive</span><span>Photos Unsplash · site réalisé par <a href="https://triplerurban.fr" style="color:#d6cfc1">Studio Tripler Urban</a></span></div></footer>
 <script src="demo.js"></script>
 </body>
 </html>
