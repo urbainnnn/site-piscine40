@@ -1,10 +1,10 @@
-/* Animations et interactions communes aux maquettes Piscine 40 */
+/* Animations et interactions communes aux maquettes */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const body = document.body;
-  const TEL = body.dataset.tel || '0665671412';
+  const TEL = body.dataset.tel || '0600000000';
   const TEL_TXT = TEL.replace(/(\d{2})(?=\d)/g, '$1 ');
 
   /* Message pour les boutons qui n'ont pas de destination dans la maquette */
@@ -131,7 +131,7 @@
   $$('[data-open-lightbox]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); const g = $(b.dataset.openLightbox); g && openLb(g, 0); }));
 
   /* Formulaires de démonstration */
-  const okHTML = (dark, title, text, again) => `<div class="mq-ok" role="status"><svg viewBox="0 0 74 74" fill="none" stroke="${dark ? '#bdd0eb' : '#548ab3'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="37" r="30"/><path d="M24 38l9 9 17-19"/></svg><h3>${title || 'Demande envoyée\u00a0!'}</h3><p>${text || 'Merci, Piscine 40 vous rappelle rapidement pour organiser la visite.'}</p><small>Démonstration\u00a0: sur le vrai site, le message arrivera directement par e-mail chez Piscine 40.</small><button type="button">${again || 'Faire une autre demande'}</button></div>`;
+  const okHTML = (dark, title, text, again) => `<div class="mq-ok" role="status"><svg viewBox="0 0 74 74" fill="none" stroke="${dark ? '#bdd0eb' : '#548ab3'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="37" r="30"/><path d="M24 38l9 9 17-19"/></svg><h3>${title || 'Demande envoyée\u00a0!'}</h3><p>${text || 'Merci, nous vous rappelons rapidement pour organiser la visite.'}</p><small>Démonstration\u00a0: sur le vrai site, le message arrivera directement par e-mail.</small><button type="button">${again || 'Faire une autre demande'}</button></div>`;
   window.mqDemoForm = (form, onReset) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();

@@ -1,10 +1,10 @@
-# Piscine 40 — maquettes du futur site
+# Maquettes de site pour un pisciniste
 
-Propositions de maquettes visuelles (non fonctionnelles) pour le site de Piscine 40, pisciniste dans les Landes.
+Propositions de maquettes visuelles (non fonctionnelles) pour le site d'un pisciniste (nom, logo et coordonnées provisoires).
 
 - `maquettes/index.html` : page de présentation des 4 versions et questionnaire
 - `maquettes/v1-vagues.html`, `v2-grand-bleu.html`, `v3-projet.html`, `v4-magazine.html` : les maquettes
-- `maquettes/assets/` : logo, styles communs, photos issues du site actuel
+- `maquettes/assets/` : logo, styles communs, photos d'exemple libres de droit (Unsplash)
 
 En ligne : https://piscine40.triplerurban.fr/ (aussi https://piscine40.urbainnpro.workers.dev/)
 

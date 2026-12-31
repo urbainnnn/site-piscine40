@@ -75,7 +75,7 @@
     }
     if (step < 3) { go(step + 1); return; }
     f.style.minHeight = f.offsetHeight + 'px';
-    f.innerHTML = '<div class="mq-ok" role="status"><svg viewBox="0 0 74 74" fill="none" stroke="#548ab3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="37" r="30"/><path d="M24 38l9 9 17-19"/></svg><h3>Demande envoyée\u00a0!</h3><p>Merci, Piscine 40 vous rappelle rapidement pour organiser la visite de votre terrain.</p><small>Démonstration\u00a0: sur le vrai site, la demande arrivera directement par e-mail chez Piscine 40.</small><button type="button">Faire une autre demande</button></div>';
+    f.innerHTML = '<div class="mq-ok" role="status"><svg viewBox="0 0 74 74" fill="none" stroke="#548ab3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="37" r="30"/><path d="M24 38l9 9 17-19"/></svg><h3>Demande envoyée\u00a0!</h3><p>Merci, nous vous rappelons rapidement pour organiser la visite de votre terrain.</p><small>Démonstration\u00a0: sur le vrai site, la demande arrivera directement par e-mail.</small><button type="button">Faire une autre demande</button></div>';
     q('.mq-ok button').onclick = () => { f.innerHTML = keep; f.style.minHeight = ''; step = 1; when = 'Dès que possible'; init(); go(1); };
   });
   f.addEventListener('input', (e) => e.target.classList.remove('err'));
