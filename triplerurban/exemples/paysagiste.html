@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jardins Daguerre · Paysagiste · Démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23233a2b'/%3E%3Cpath d='M16 26V14M16 14c0-5 4-8 8-8 0 5-4 8-8 8zM16 18c0-4-3-6-7-6 0 4 3 6 7 6z' fill='none' stroke='%23c9d9a2' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{--forest:#233a2b;--forest-d:#16261c;--moss:#6f8f4e;--sage:#c9d9a2;--sand:#f3efe4;--paper:#faf8f2;--line:#e2dccb;--grey:#5f675e;--ok:#4d6f3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--forest);background:var(--paper);font-size:17px;line-height:1.7;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 36px}
+.kick{display:block;font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--moss);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:.3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.s{background:var(--sage);color:var(--forest-d)}.btn.s:hover{background:#d8e6b5}
+.btn.f{background:var(--forest);color:#fff}.btn.f:hover{background:var(--forest-d)}
+.btn.g{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+/* En-tête */
+header{position:fixed;top:var(--tubar,36px);left:0;right:0;z-index:50;transition:background .4s,top .3s,box-shadow .4s;color:#fff}
+header.scrolled{top:0;background:rgba(250,248,242,.95);backdrop-filter:blur(10px);color:var(--forest);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px;gap:20px}
+.brand{text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;line-height:1}
+.brand em{font-style:italic;font-weight:500}
+.brand small{display:block;font-family:"DM Sans";font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;opacity:.75;margin-top:4px}
+.menu{display:flex;align-items:center;gap:34px;font-size:15px;font-weight:500}
+.menu a{text-decoration:none;opacity:.9}.menu a:hover{opacity:1}
+.menu .btn{padding:12px 22px;opacity:1}
+header:not(.scrolled) .menu .btn{background:#fff;color:var(--forest)}
+.tu-burger{color:#fff}.tu-burger i{background:var(--forest)}
+header.scrolled .tu-burger{color:var(--forest)}header.scrolled .tu-burger i{background:#fff}
+/* Accueil */
+.hero{position:relative;height:100vh;min-height:640px;max-height:980px;color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;animation:kb 20s ease-out both}
+@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,38,28,.88) 0%,rgba(22,38,28,.35) 50%,rgba(22,38,28,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:80px;display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:end}
+.hero h1{font-size:clamp(56px,7.6vw,118px)}
+.hero h1 em{color:var(--sage)}
+.hero p{font-size:18.5px;color:#e5ecdc;margin-bottom:28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+/* Intro */
+section{padding:120px 0}
+.intro{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:center}
+.intro h2{font-size:clamp(42px,4.8vw,70px)}
+.intro h2 em{color:var(--moss)}
+.intro p{color:var(--grey);font-size:18px;margin-bottom:16px}
+.sig{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:14px;color:var(--grey)}
+.sig b{font-family:"Cormorant Garamond";font-style:italic;font-size:26px;color:var(--forest);font-weight:500}
+/* Prestations */
+.pres{background:var(--forest);color:var(--sand)}
+.pres .top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:60px}
+.pres h2{font-size:clamp(42px,4.8vw,70px)}
+.pres .top p{max-width:360px;color:#b9c7b2}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.item{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:3/4.3}
+.item img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.item:hover img{transform:scale(1.06)}
+.item::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,38,28,.9),transparent 55%)}
+.item div{position:absolute;left:28px;right:28px;bottom:26px;z-index:2}
+.item h3{font-size:36px;margin-bottom:6px}
+.item p{font-size:15px;color:#d5dfcc}
+/* Saisons */
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.season{padding:34px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .35s}
+.season:hover{background:var(--sand)}
+.season small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--moss)}
+.season h3{font-size:34px;margin:8px 0 10px}
+.season p{color:var(--grey);font-size:15.5px}
+.head{text-align:center;margin-bottom:56px}
+.head h2{font-size:clamp(42px,4.8vw,70px)}
+/* Galerie */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:220px;gap:16px}
+.gal figure{border-radius:20px;overflow:hidden}
+.g1{grid-column:span 7;grid-row:span 2}.g2{grid-column:span 5}.g3{grid-column:span 5}.g4{grid-column:span 4;grid-row:span 1}.g5{grid-column:span 8}
+/* Contact */
+.contact{background:var(--sand)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.contact h2{font-size:clamp(42px,4.8vw,68px);margin-bottom:20px}
+.contact p{color:var(--grey)}
+.towns{margin-top:28px;font-family:"Cormorant Garamond";font-style:italic;font-size:24px;line-height:1.5;color:var(--forest)}
+form{background:var(--paper);border-radius:28px;padding:38px;box-shadow:0 30px 60px rgba(35,58,43,.1)}
+label{display:block;font-size:13px;font-weight:700;letter-spacing:.04em;margin-bottom:7px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;margin-bottom:16px;color:var(--forest)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--moss)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center}
+footer{background:var(--forest-d);color:#9fb09a;font-size:14px;padding:38px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff;font-family:"Cormorant Garamond";font-size:19px;font-weight:600}
+@media(max-width:1000px){
+  .hero .wrap{grid-template-columns:1fr;gap:20px}
+  .intro,.contact .wrap{grid-template-columns:1fr;gap:50px}
+  .list{grid-template-columns:1fr 1fr}.list .item:last-child{display:none}
+  .seasons{grid-template-columns:1fr 1fr}
+  .pres .top{flex-direction:column;align-items:start}
+}
+@media(max-width:760px){
+  .wrap{padding:0 22px}
+  header .wrap{height:72px}
+  .brand{font-size:26px}
+  .tu-burger{display:block}
+  .menu{position:fixed;inset:0;background:var(--forest);color:var(--sand);flex-direction:column;justify-content:center;gap:24px;font:500 34px "Cormorant Garamond",serif;clip-path:circle(0 at calc(100% - 45px) calc(var(--tubar,0px) + 36px));transition:clip-path .6s cubic-bezier(.7,0,.2,1);z-index:-1}
+  .menu .btn{font:700 16px "DM Sans";background:var(--sage)!important;color:var(--forest)!important}
+  .tu-open .menu{clip-path:circle(150% at calc(100% - 45px) 40px)}
+  .tu-open header .brand{color:var(--sand)}
+  .hero{height:92vh;min-height:600px}
+  .hero .wrap{padding-bottom:44px}
+  .hero p{font-size:16.5px}
+  section{padding:84px 0}
+  .list{grid-template-columns:1fr}.list .item:last-child{display:block}
+  .item{aspect-ratio:4/4.4}
+  .seasons{grid-template-columns:1fr}
+  .gal{grid-auto-rows:180px;gap:10px}
+  .g1{grid-column:span 12}.g2,.g3{grid-column:span 6}.g4{grid-column:span 12}.g5{grid-column:span 12}
+  form{padding:26px 20px}
+  .row{grid-template-columns:1fr;gap:0}
+  .towns{font-size:21px}
+}
+</style>
+</head>
+<body>
+<div class="tu-bar"><span><b>Site de démonstration</b> · entreprise fictive, réalisé par Studio Tripler Urban</span><a href="https://triplerurban.fr/#exemples">← Retour au studio</a></div>
+
+<header data-sticky><div class="wrap">
+  <a class="brand" href="#">Jardins <em>Daguerre</em><small>Paysagiste · Côte landaise</small></a>
+  <nav class="menu"><a href="#approche">L'approche</a><a href="#prestations">Prestations</a><a href="#saisons">Entretien</a><a href="#jardins">Jardins</a><a class="btn f" href="#contact">Demander une visite</a></nav>
+  <button class="tu-burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <img src="img/pay-allee.jpg" alt="Allée de jardin bordée de rosiers et de haies taillées">
+  <div class="wrap">
+    <h1 class="rv">Des jardins qui<br><em>vivent</em> avec vous.</h1>
+    <div class="rv" style="--d:.2s"><p>Création, plantation et entretien de jardins entre Capbreton et Biarritz. Des espaces pensés pour le climat de la côte, beaux toute l'année.</p>
+    <div class="ctas"><a class="btn s" href="#contact">Demander une visite</a><a class="btn g" href="#jardins">Voir des jardins</a></div></div>
+  </div>
+</section>
+
+<section id="approche"><div class="wrap intro">
+  <h2 class="rv">Un jardin, ça ne se pose pas. <em>Ça se compose.</em></h2>
+  <div class="rv" style="--d:.1s">
+    <p>On commence par marcher le terrain avec vous : l'exposition, le sol, le vent, ce que vous aimez faire dehors.</p>
+    <p>Ensuite, on dessine un jardin qui demande peu d'arrosage, résiste aux embruns et garde de la couleur à chaque saison.</p>
+    <div class="sig"><b>Julien Daguerre</b>paysagiste, fondateur</div>
+  </div>
+</div></section>
+
+<section class="pres" id="prestations"><div class="wrap">
+  <div class="top"><div><span class="kick rv" style="color:var(--sage)">Prestations</span><h2 class="rv">Du premier coup de bêche au dernier coup de sécateur</h2></div><p class="rv">Une équipe pour la création, la même pour l'entretien : votre jardin est suivi par des gens qui le connaissent.</p></div>
+  <div class="list">
+    <article class="item rv"><img src="img/pay-maison.jpg" alt="Maison contemporaine et pelouse" loading="lazy"><div><h3>Création</h3><p>Plans, terrassement, allées, éclairage et plantations.</p></div></article>
+    <article class="item rv" style="--d:.1s"><img src="img/pay-pousses.jpg" alt="Jeunes plants en pots" loading="lazy"><div><h3>Plantations</h3><p>Massifs, haies et arbres choisis pour votre sol et votre climat.</p></div></article>
+    <article class="item rv" style="--d:.2s"><img src="img/pay-gazon.jpg" alt="Gazon dense et vert" loading="lazy"><div><h3>Gazon</h3><p>Semis, gazon en rouleau et arrosage automatique.</p></div></article>
+  </div>
+</div></section>
+
+<section id="saisons"><div class="wrap">
+  <div class="head"><span class="kick rv">Entretien à l'année</span><h2 class="rv">Un passage à chaque saison</h2></div>
+  <div class="seasons">
+    <div class="season rv"><small>Printemps</small><h3>Le réveil</h3><p>Tonte, désherbage, paillage et nouvelles plantations.</p></div>
+    <div class="season rv" style="--d:.1s"><small>Été</small><h3>L'arrosage</h3><p>Réglage de l'arrosage, tailles douces et suivi des massifs.</p></div>
+    <div class="season rv" style="--d:.2s"><small>Automne</small><h3>Le ramassage</h3><p>Feuilles, taille des haies et plantation des arbres.</p></div>
+    <div class="season rv" style="--d:.3s"><small>Hiver</small><h3>La préparation</h3><p>Taille des fruitiers, protection du froid et du vent.</p></div>
+  </div>
+</div></section>
+
+<section id="jardins" style="padding-top:0"><div class="wrap">
+  <div class="head"><span class="kick rv">Jardins</span><h2 class="rv">Quelques ambiances</h2></div>
+  <div class="gal">
+    <figure class="g1 zoom rv"><img src="img/pay-allee.jpg" alt="Allée fleurie" loading="lazy"></figure>
+    <figure class="g2 zoom rv" style="--d:.1s"><img src="img/pay-maison.jpg" alt="Jardin de maison contemporaine" loading="lazy"></figure>
+    <figure class="g3 zoom rv" style="--d:.15s"><img src="img/pay-pelouse.jpg" alt="Grande pelouse devant une maison" loading="lazy"></figure>
+    <figure class="g4 zoom rv" style="--d:.2s"><img src="img/pay-terre.jpg" alt="Terreau et pelle de jardin" loading="lazy"></figure>
+    <figure class="g5 zoom rv" style="--d:.25s"><img src="img/pay-gazon.jpg" alt="Gazon" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <span class="kick rv">Contact</span>
+    <h2 class="rv">Venons voir votre jardin.</h2>
+    <p class="rv" style="--d:.1s">La première visite est offerte. On repart avec vos envies, vous recevez une proposition dessinée.</p>
+    <div class="towns rv" style="--d:.2s">Capbreton · Hossegor · Seignosse · Labenne · Ondres · Tarnos · Anglet · Biarritz</div>
+    <p class="rv" style="--d:.25s;margin-top:22px"><a href="tel:0536490378" style="font-weight:700;text-decoration:none;font-size:20px">05 36 49 03 78</a></p>
+  </div>
+  <form class="rv" style="--d:.1s" data-demo data-title="Merci&nbsp;!" data-text="On vous appelle pour fixer la visite." novalidate>
+    <label for="b">Votre besoin</label>
+    <select id="b"><option>Créer un jardin</option><option>Refaire une partie du jardin</option><option>Entretien à l'année</option><option>Taille de haies</option></select>
+    <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
+    <label for="v">Commune</label><input id="v" placeholder="Hossegor, Anglet…">
+    <label for="m">Votre jardin en quelques mots</label><textarea id="m" rows="3" placeholder="Surface, exposition, ce que vous aimeriez…"></textarea>
+    <button class="btn f" type="submit">Demander une visite</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span><b>Jardins Daguerre</b> · Paysagiste sur la côte landaise (entreprise fictive)</span><span>Photos : Unsplash · Site réalisé par <a href="https://triplerurban.fr" style="color:#fff">Studio Tripler Urban</a></span></div></footer>
+<script src="demo.js"></script>
+</body>
+</html>

@@ -257,12 +257,34 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 }
 @media(max-width:600px){.autogrid,.promises{grid-template-columns:1fr}.qs summary{font-size:18px}.cta form{padding:20px}.calc .big{font-size:52px}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 .w{opacity:1;transform:none;animation:none}.hero h1 .x{transform:rotate(-2deg)}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+.shot{display:block;width:100%;height:auto}
+.shots{display:block;position:relative;aspect-ratio:1280/800;overflow:hidden;background:#f5f1ea}
+.shots .shot{position:absolute;inset:0;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.03);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.shots .shot.on{opacity:1;transform:none}
+.ba .cus{background:#fff}.ba .cus .shot{height:100%;object-fit:cover;object-position:top center}
+.ba .lbl{top:auto;bottom:18px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.exs{display:grid;grid-template-columns:1fr 1fr;gap:40px 30px;margin-top:10px}
+.site{text-decoration:none;color:inherit;display:block}
+.site .browser{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.site:hover .browser{transform:translateY(-6px);box-shadow:0 40px 70px -25px rgba(43,35,32,.45),0 0 0 1px rgba(43,35,32,.06)}
+.site .scr{height:360px;overflow:hidden;background:#f5f1ea}
+.site .scr img{display:block;width:100%;height:auto;transition:transform 5s cubic-bezier(.45,0,.3,1)}
+.site:hover .scr img{transform:translateY(calc(-100% + 360px))}
+.exi{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:20px 4px 4px}
+.exi b{display:block;font-family:"Bricolage Grotesque";font-size:24px;letter-spacing:-.02em}
+.exi small{color:var(--brown);font-size:14.5px}
+.exi .visit{flex:none;font-weight:700;color:var(--terra-d);font-size:15px}
+.site .arr{display:inline-block;transition:transform .3s}.site:hover .arr{transform:translateX(4px)}
+.site>p{margin:4px 4px 0;color:var(--brown);font-size:15.5px}
+.exnote{margin-top:44px;text-align:center;font-size:14px;color:var(--brown)}
+@media(max-width:960px){.exs{grid-template-columns:1fr}.site .scr{height:300px}.site:hover .scr img{transform:translateY(calc(-100% + 300px))}}
 </style>
 </head>
 <body>
 <header id="hd"><div class="wrap">
   <a class="logo" href="#"><svg class="mark" width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="28" width="9" height="14" rx="4.5" fill="#e8a87c"/><rect x="19.5" y="18" width="9" height="24" rx="4.5" fill="#d9653b"/><rect x="33" y="6" width="9" height="36" rx="4.5" fill="#2b2320"/></svg><span><b>Tripler Urban</b><small>Studio</small></span></a>
-  <nav><a href="#services">Services</a><a href="#exemple">Exemple</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a><a class="btn" href="#contact">Devis gratuit</a></nav>
+  <nav><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a><a class="btn" href="#contact">Devis gratuit</a></nav>
 </div></header>
 
 <div class="top">
@@ -271,23 +293,19 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
     <span class="pill rv"><b>Disponible</b>On prend de nouveaux projets</span>
     <h1><span class="w" style="--i:0">Votre</span> <span class="w" style="--i:1">métier</span> <span class="w" style="--i:2">mérite</span> <span class="w" style="--i:3">un</span> <span class="w t" style="--i:4">vrai</span> <span class="w x" style="--i:5">site.</span></h1>
     <p class="sub rv" style="--d:.5s">Des sites qui vous ressemblent, pour les artisans et les indépendants. Et des petits outils pour passer moins de temps sur la paperasse.</p>
-    <div class="ctas rv" style="--d:.6s"><a class="btn" href="#contact">Parler de mon projet <span class="arr">→</span></a><a class="btn ghost" href="#exemple">Voir un exemple</a></div>
+    <div class="ctas rv" style="--d:.6s"><a class="btn" href="#contact">Parler de mon projet <span class="arr">→</span></a><a class="btn ghost" href="#exemples">Voir des exemples</a></div>
     <div class="trades rv" style="--d:.7s" role="group" aria-label="Choisir un métier">
-      <span>Essayez avec votre métier :</span>
+      <span>Voir un exemple :</span>
       <button type="button" data-t="menuisier" aria-pressed="true">Menuisier</button>
       <button type="button" data-t="plombier" aria-pressed="false">Plombier</button>
-      <button type="button" data-t="electricien" aria-pressed="false">Électricien</button>
-      <button type="button" data-t="coiffure" aria-pressed="false">Coiffeuse</button>
-      <button type="button" data-t="boulangerie" aria-pressed="false">Boulangère</button>
       <button type="button" data-t="paysagiste" aria-pressed="false">Paysagiste</button>
+      <button type="button" data-t="boulangerie" aria-pressed="false">Boulangère</button>
     </div>
     <div class="stage rv" style="--d:.8s" id="stage">
-      <div class="browser side s1" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="mock" style="--c:#1f3a5f;--a:#7fb3d5;--l:#e8eef5"><div class="mnav"><b>Plomberie Roux</b><span><i></i><i></i></span><em>Appeler</em></div><div class="mhero"><div><small>Exemple</small><strong>Une fuite ? On arrive.</strong><p></p><p class="s"></p></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
-      <div class="browser" id="main"><div class="bar"><i></i><i></i><i></i><span class="swapurl">menuiserie-fabre.fr</span></div>
-        <div class="mock" id="mk"><div class="mnav"><b class="swap" id="mk-n">Menuiserie Fabre</b><span><i></i><i></i><i></i></span><em>Devis</em></div>
-        <div class="mhero"><div class="swap"><small>Exemple</small><strong id="mk-t">Du bois, du vrai sur-mesure.</strong><p></p><p class="s"></p><em id="mk-c">Demander un devis</em></div><div class="mimg"><svg id="mk-i" class="swap" viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></div></div>
-        <div class="mcards"><i></i><i></i><i></i></div></div></div>
-      <div class="browser side s2" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="mock" style="--c:#5b2c4f;--a:#e8a5b5;--l:#f7e9ee"><div class="mnav"><b>Salon Camille</b><span><i></i><i></i></span><em>Réserver</em></div><div class="mhero"><div><small>Exemple</small><strong>Prenez le temps.</strong><p></p><p class="s"></p></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
+      <div class="browser side s1" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><img class="shot" src="assets/ex/plomberie.jpg" alt="" width="1280" height="800"></div>
+      <div class="browser" id="main"><div class="bar"><i></i><i></i><i></i><span class="swapurl">atelier-lacoste.fr</span></div>
+        <a class="shots" id="mk" href="exemples/menuiserie.html" target="_blank" rel="noopener" aria-label="Ouvrir le site de démonstration"><img class="shot on" data-k="menuisier" src="assets/ex/menuiserie.jpg" alt="Site de démonstration d'une menuiserie" width="1280" height="800"><img class="shot" data-k="plombier" src="assets/ex/plomberie.jpg" alt="Site de démonstration d'un plombier" width="1280" height="800" loading="lazy"><img class="shot" data-k="paysagiste" src="assets/ex/paysagiste.jpg" alt="Site de démonstration d'un paysagiste" width="1280" height="800" loading="lazy"><img class="shot" data-k="boulangerie" src="assets/ex/boulangerie.jpg" alt="Site de démonstration d'une boulangerie" width="1280" height="800" loading="lazy"></a></div>
+      <div class="browser side s2" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><img class="shot" src="assets/ex/boulangerie.jpg" alt="" width="1280" height="800"></div>
     </div>
   </div></div>
 </div>
@@ -297,7 +315,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   <div class="title rv"><span class="kicker">Services</span><h2>Ce qu'on fait</h2></div>
   <div class="tiles">
     <article class="tile a rv"><span class="num">01</span>
-      <div class="browser" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>votre-nom.fr</span></div><div class="mock" style="--c:#2f3b46;--a:#e9b483;--l:#f3ece3"><div class="mnav"><b>Votre entreprise</b><span><i></i><i></i><i></i></span><em>Devis</em></div><div class="mhero"><div><small>Votre site</small><strong>Votre métier, en grand.</strong><p></p><p class="s"></p><em>Nous appeler</em></div><div class="mimg"></div></div><div class="mcards"><i></i><i></i><i></i></div></div></div>
+      <div class="browser" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>votre-nom.fr</span></div><img class="shot" src="assets/ex/paysagiste.jpg" alt="" width="1280" height="800" loading="lazy"></div>
       <div><h3>Site vitrine</h3><p>Un site clair qui montre votre travail et donne envie de vous appeler. Aussi agréable sur téléphone que sur ordinateur.</p>
       <div class="chips"><span>Maquettes au choix</span><span>Téléphone</span><span>Visible sur Google</span></div></div>
     </article>
@@ -308,18 +326,31 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   </div>
 </div></section>
 
-<section class="demo" id="exemple"><div class="wrap grid">
-  <div class="rv">
-    <span class="kicker">Exemple</span>
-    <h2>À quoi ressemble un site fait ici</h2>
-    <p>Pour vous montrer concrètement, on a monté un site complet pour une entreprise de charpente et menuiserie imaginaire.</p>
-    <ul><li>Le numéro de téléphone visible partout</li><li>Les réalisations mises en avant</li><li>Les communes où l'entreprise intervient</li><li>Un formulaire de devis simple</li></ul>
-    <a class="btn" href="exemple-batiment.html" target="_blank" rel="noopener">Ouvrir le site d'exemple <span class="arr">→</span></a>
+<section class="demo" id="exemples"><div class="wrap">
+  <div class="title rv"><span class="kicker">Exemples</span><h2>Des sites complets, à visiter</h2><p>Quatre sites de démonstration, un par métier, chacun avec son style, ses textes et ses photos. Ouvrez-les, cliquez partout, essayez-les sur votre téléphone.</p></div>
+  <div class="exs">
+    <a class="site rv" style="--d:0.00s" href="exemples/menuiserie.html" target="_blank" rel="noopener">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>atelier-lacoste.fr</span></div><div class="scr"><img src="assets/ex/menuiserie-long.jpg" alt="Aperçu du site Atelier Lacoste" width="800" height="2000" loading="lazy"></div></div>
+      <div class="exi"><div><b>Atelier Lacoste</b><small>Menuiserie sur mesure · Dax</small></div><span class="visit">Visiter <span class="arr">→</span></span></div>
+      <p>Chaleureux : le bois, l'atelier et une typographie élégante.</p>
+    </a>
+    <a class="site rv" style="--d:0.08s" href="exemples/plomberie.html" target="_blank" rel="noopener">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>lafon-plomberie.fr</span></div><div class="scr"><img src="assets/ex/plomberie-long.jpg" alt="Aperçu du site Lafon Plomberie" width="800" height="2000" loading="lazy"></div></div>
+      <div class="exi"><div><b>Lafon Plomberie</b><small>Plombier, salles de bain · <span style="white-space:nowrap">Mont-de-Marsan</span></small></div><span class="visit">Visiter <span class="arr">→</span></span></div>
+      <p>Net et rassurant, avec le téléphone toujours visible.</p>
+    </a>
+    <a class="site rv" style="--d:0.16s" href="exemples/paysagiste.html" target="_blank" rel="noopener">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>jardins-daguerre.fr</span></div><div class="scr"><img src="assets/ex/paysagiste-long.jpg" alt="Aperçu du site Jardins Daguerre" width="800" height="2000" loading="lazy"></div></div>
+      <div class="exi"><div><b>Jardins Daguerre</b><small>Paysagiste · Côte landaise</small></div><span class="visit">Visiter <span class="arr">→</span></span></div>
+      <p>Grandes photos, ambiance nature et entretien saison par saison.</p>
+    </a>
+    <a class="site rv" style="--d:0.24s" href="exemples/boulangerie.html" target="_blank" rel="noopener">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>maison-brun.fr</span></div><div class="scr"><img src="assets/ex/boulangerie-long.jpg" alt="Aperçu du site Maison Brun" width="800" height="2000" loading="lazy"></div></div>
+      <div class="exi"><div><b>Maison Brun</b><small>Boulangerie · Hossegor</small></div><span class="visit">Visiter <span class="arr">→</span></span></div>
+      <p>Horaires du jour, produits à filtrer et commandes pour les fêtes.</p>
+    </a>
   </div>
-  <div class="frame rv" style="--d:.15s">
-    <span class="stamp">Entreprise fictive</span>
-    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>bois-et-toit.fr</span></div><div class="view" id="view"><iframe src="exemple-batiment.html" title="Aperçu du site d'exemple" tabindex="-1"></iframe></div></div>
-  </div>
+  <p class="exnote rv">Entreprises fictives, créées par le studio pour montrer le rendu. Photos libres de droits (Unsplash).</p>
 </div></section>
 
 <section id="avant-apres"><div class="wrap">
@@ -327,7 +358,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   <div class="ba rv" id="ba">
     <span class="lbl l">Modèle tout fait</span><span class="lbl r">Sur mesure</span>
     <div class="pane gen" aria-hidden="true"><div class="gn"><b>LOGO</b><span>Accueil · Services · Contact</span></div><div class="gh"><div><strong>Bienvenue sur notre site</strong><span>Entreprise de qualité à votre service depuis des années</span></div></div><div class="gc"><div></div><div></div><div></div></div></div>
-    <div class="pane cus after" aria-hidden="true"><div class="cn"><b>Bois &amp; Toit</b><em>05 00 00 00 00</em></div><div class="ch"><div><small>Charpente · Menuiserie</small><strong>Votre charpente, refaite pour 50 ans.</strong><p>Devis gratuit sous une semaine, déplacement offert dans un rayon de 30 km.</p><span class="call">Demander un devis</span></div><div class="pic"><svg viewBox="0 0 64 48" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26 32 6l28 20"/><path d="M10 22v20h44V22"/><path d="M32 6v36M18 16l14 10 14-10M10 34h44"/></svg></div></div><div class="cc"><div>Charpente</div><div>Escaliers</div><div>Terrasses</div></div></div>
+    <div class="pane cus after" aria-hidden="true"><img class="shot" src="assets/ex/menuiserie.jpg" alt="" width="1280" height="800" loading="lazy"></div>
     <div class="handle"></div>
     <input type="range" min="0" max="100" value="50" aria-label="Comparer le modèle tout fait et le site sur mesure">
   </div>
@@ -409,7 +440,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 
 <footer><div class="wrap">
   <div class="fcol"><a class="logo" href="#"><img src="assets/marque.svg" alt=""><span><b>Tripler Urban</b><small>Studio</small></span></a><p>Sites web et automatisations pour les artisans et les indépendants.</p></div>
-  <div class="fcol"><b>Le studio</b><a href="#services">Services</a><a href="#exemple">Exemple</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a></div>
+  <div class="fcol"><b>Le studio</b><a href="#services">Services</a><a href="#exemples">Exemples</a><a href="#automatisations">Automatisations</a><a href="#questions">Questions</a></div>
   <div class="fcol"><b>Contact</b><a href="#contact">Demander un devis</a></div>
 </div><div class="wrap fbottom"><span>© Studio Tripler Urban</span><span>SIRET à venir</span></div></footer>
 
@@ -420,36 +451,19 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const hd=document.getElementById('hd');const onS=()=>hd.classList.toggle('solid',scrollY>20);addEventListener('scroll',onS,{passive:true});onS();
 
-const icons={
- menuisier:'<path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6M5 13h14"/>',
- plombier:'<path d="M4 7h7a3 3 0 0 1 3 3v2h3"/><path d="M17 9v6"/><path d="M8 7V4h3v3"/><path d="M9 15c-1.2 1.6-2 2.8-2 4a2 2 0 0 0 4 0c0-1.2-.8-2.4-2-4z"/>',
- electricien:'<path d="M13 2 5 14h6l-1 8 8-12h-6z"/>',
- coiffure:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>',
- boulangerie:'<path d="M4 14c0-5 4-8 8-8s8 3 8 8c0 2-1.5 3-3 3H7c-1.5 0-3-1-3-3z"/><path d="M9 9l1.5 4M13 8.5l1 4.5M16.5 10l-.5 3"/>',
- paysagiste:'<path d="M12 21V11"/><path d="M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/><path d="M5 21h14"/>'};
-const T={
- menuisier:['Menuiserie Fabre','Du bois, du vrai sur-mesure.','Demander un devis','menuiserie-fabre.fr','#3b2f25','#d9a066','#f3e8da'],
- plombier:['Plomberie Roux','Une fuite ? On arrive.','Appeler maintenant','plomberie-roux.fr','#1f3a5f','#7fb3d5','#e8eef5'],
- electricien:['Élec Garnier','Votre installation, aux normes.','Demander un devis','elec-garnier.fr','#23263a','#f2c14e','#f1efe6'],
- coiffure:['Salon Camille','Prenez le temps.','Réserver en ligne','salon-camille.fr','#5b2c4f','#e8a5b5','#f7e9ee'],
- boulangerie:["Le Fournil d'Anna",'Le pain du quartier, chaque matin.','Voir les horaires','fournil-anna.fr','#5a3a28','#e2b46d','#f4e9dc'],
- paysagiste:['Jardins Moreau','Des jardins qui durent.','Demander une visite','jardins-moreau.fr','#2f4a32','#a9c48a','#e6eddf']};
+const T={menuisier:['atelier-lacoste.fr','menuiserie'],plombier:['lafon-plomberie.fr','plomberie'],paysagiste:['jardins-daguerre.fr','paysagiste'],boulangerie:['maison-brun.fr','boulangerie']};
 const keys=Object.keys(T),mk=document.getElementById('mk'),url=document.querySelector('.swapurl');
 let auto=!reduce,ti=0;
-const setT=(k,anim=true)=>{const d=T[k];ti=keys.indexOf(k);
-  const apply=()=>{document.getElementById('mk-n').textContent=d[0];document.getElementById('mk-t').textContent=d[1];document.getElementById('mk-c').textContent=d[2];url.textContent=d[3];
-    mk.style.setProperty('--c',d[4]);mk.style.setProperty('--a',d[5]);mk.style.setProperty('--l',d[6]);document.getElementById('mk-i').innerHTML=icons[k];mk.classList.remove('fade');};
-  if(anim&&!reduce){mk.classList.add('fade');setTimeout(apply,220);}else apply();
+const setT=k=>{ti=keys.indexOf(k);url.textContent=T[k][0];mk.href='exemples/'+T[k][1]+'.html';
+  mk.querySelectorAll('.shot').forEach(i=>i.classList.toggle('on',i.dataset.k===k));
+  const sh=n=>'assets/ex/'+T[keys[(ti+n+keys.length)%keys.length]][1]+'.jpg';document.querySelector('.s1 .shot').src=sh(-1);document.querySelector('.s2 .shot').src=sh(1);
   document.querySelectorAll('.trades button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===k)));};
 document.querySelectorAll('.trades button').forEach(b=>b.addEventListener('click',()=>{auto=false;setT(b.dataset.t);}));
-setT('menuisier',false);
+setT('menuisier');
 setInterval(()=>{if(!auto||document.hidden)return;setT(keys[(ti+1)%keys.length]);},3800);
 const stage=document.getElementById('stage'),main=document.getElementById('main');
 if(!reduce&&matchMedia('(hover:hover)').matches){stage.addEventListener('mousemove',e=>{const r=stage.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;main.style.transform=`rotateY(${x*8}deg) rotateX(${-y*6}deg)`;});stage.addEventListener('mouseleave',()=>main.style.transform='');}
 
-const view=document.getElementById('view'),ifr=view.querySelector('iframe');
-const fit=()=>{ifr.style.transform=`scale(${view.clientWidth/1280})`;};addEventListener('resize',fit);fit();
-let sy=0;if(!reduce){setInterval(()=>{if(document.hidden)return;sy=(sy+1)%4;ifr.style.transition='top 1.6s cubic-bezier(.6,0,.2,1)';ifr.style.top=(-sy*520*view.clientWidth/1280)+'px';},3400);}
 
 const ba=document.getElementById('ba'),rng=ba.querySelector('input');
 const setP=v=>ba.style.setProperty('--p',v+'%');let touched=false;
