@@ -250,7 +250,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
   .auto{margin:0 8px;border-radius:32px}
   .autogrid,.promises{grid-template-columns:1fr 1fr}
   .track{grid-template-columns:1fr}.track::before{display:none}
-  .ba .lbl{top:auto;bottom:14px;font-size:11px}.ba{aspect-ratio:3/4}.cus .ch{grid-template-columns:1fr}.cus .ch .pic{min-height:110px}.cus .ch strong{font-size:26px}.gen .gc,.cus .cc{grid-template-columns:1fr 1fr}.gen .gh strong{font-size:22px}
+  .ba .lbl{top:auto;bottom:14px;font-size:11px}.cus .ch{grid-template-columns:1fr}.cus .ch .pic{min-height:110px}.cus .ch strong{font-size:26px}.gen .gc,.cus .cc{grid-template-columns:1fr 1fr}.gen .gh strong{font-size:22px}
   .cta .box{grid-template-columns:1fr;gap:30px;padding:50px 24px;border-radius:32px}.cta h2{font-size:48px}
   footer .wrap{grid-template-columns:1fr 1fr}footer .fcol:first-child{grid-column:1/-1}
   footer .fbottom{flex-direction:column;gap:4px}
@@ -262,7 +262,15 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 .shots{display:block;position:relative;aspect-ratio:1280/800;overflow:hidden;background:#f5f1ea}
 .shots .shot{position:absolute;inset:0;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.03);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .shots .shot.on{opacity:1;transform:none}
-.ba .cus{background:#fff}.ba .cus .shot{height:100%;object-fit:cover;object-position:top center}
+.ba{aspect-ratio:16/10}.ba .pane .shot{width:100%;height:100%;object-fit:cover;object-position:top center}
+.ba .mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 14px "Bricolage Grotesque",sans-serif;font-style:normal;color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.75),0 6px 14px rgba(0,0,0,.3);z-index:3;animation:mkp 2.4s ease-in-out infinite}
+.ba .pane.gen{z-index:1}.ba .pane.after{z-index:2}.ba .gen .mk{background:#c0392b}.ba .cus .mk{background:#2f8f5b}
+@keyframes mkp{50%{box-shadow:0 0 0 9px rgba(255,255,255,.35),0 6px 14px rgba(0,0,0,.3)}}
+.ba-notes ol{list-style:none;display:grid;gap:9px;margin-top:8px}.ba-notes li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--brown);font-size:15.5px;line-height:1.45}
+.ba-notes li span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 12.5px "Bricolage Grotesque",sans-serif;margin-top:1px}
+.ba-notes div:first-child li span{background:#c0392b}.ba-notes div:last-child li span{background:#2f8f5b}
+@media(max-width:760px){.ba .mk{width:20px;height:20px;font-size:11px;box-shadow:0 0 0 2px rgba(255,255,255,.8)}.ba .handle::after{width:38px;height:38px}.ba .lbl{font-size:10px;padding:4px 8px;bottom:8px;letter-spacing:.08em}.ba .lbl.l{left:8px}.ba .lbl.r{right:8px}}
+@media(prefers-reduced-motion:reduce){.ba .mk{animation:none}}
 .ba .lbl{top:auto;bottom:18px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
 .exs{display:grid;grid-template-columns:1fr 1fr;gap:40px 30px;margin-top:10px}
 .site{text-decoration:none;color:inherit;display:block}
@@ -290,7 +298,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <div class="top">
   <span class="blob b1"></span><span class="blob b2"></span>
   <div class="hero"><div class="wrap">
-    <span class="pill rv"><b>Disponible</b>On prend de nouveaux projets</span>
+    <span class="pill rv"><b>Disponible</b>Je prends de nouveaux projets</span>
     <h1><span class="w" style="--i:0">Votre</span> <span class="w" style="--i:1">métier</span> <span class="w" style="--i:2">mérite</span> <span class="w" style="--i:3">un</span> <span class="w t" style="--i:4">vrai</span> <span class="w x" style="--i:5">site.</span></h1>
     <p class="sub rv" style="--d:.5s">Des sites qui vous ressemblent, pour les artisans et les indépendants. Et des petits outils pour passer moins de temps sur la paperasse.</p>
     <div class="ctas rv" style="--d:.6s"><a class="btn" href="#contact">Parler de mon projet <span class="arr">→</span></a><a class="btn ghost" href="#exemples">Voir des exemples</a></div>
@@ -312,14 +320,14 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <div class="band" aria-hidden="true"><div><span>Menuisiers</span><span>Plombiers</span><span>Coiffeuses</span><span>Électriciens</span><span>Boulangers</span><span>Paysagistes</span><span>Maçons</span><span>Esthéticiennes</span><span>Couvreurs</span><span>Garagistes</span><span>Menuisiers</span><span>Plombiers</span><span>Coiffeuses</span><span>Électriciens</span><span>Boulangers</span><span>Paysagistes</span><span>Maçons</span><span>Esthéticiennes</span><span>Couvreurs</span><span>Garagistes</span></div></div>
 
 <section id="services"><div class="wrap">
-  <div class="title rv"><span class="kicker">Services</span><h2>Ce qu'on fait</h2></div>
+  <div class="title rv"><span class="kicker">Services</span><h2>Ce que je fais</h2></div>
   <div class="tiles">
     <article class="tile a rv"><span class="num">01</span>
       <div class="browser" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>votre-nom.fr</span></div><img class="shot" src="assets/ex/paysagiste.jpg" alt="" width="1280" height="800" loading="lazy"></div>
       <div><h3>Site vitrine</h3><p>Un site clair qui montre votre travail et donne envie de vous appeler. Aussi agréable sur téléphone que sur ordinateur.</p>
       <div class="chips"><span>Maquettes au choix</span><span>Téléphone</span><span>Visible sur Google</span></div></div>
     </article>
-    <article class="tile b rv" style="--d:.1s"><span class="num">02</span><h3>Refonte</h3><p>Votre site a quelques années, ou il ne vous ressemble plus ? On garde ce qui marche et on refait le reste.</p>
+    <article class="tile b rv" style="--d:.1s"><span class="num">02</span><h3>Refonte</h3><p>Votre site a quelques années, ou il ne vous ressemble plus ? Je garde ce qui marche et je refais le reste.</p>
       <div class="chips"><span>Bilan de l'existant</span><span>Même adresse</span><span>Vos photos</span></div></article>
     <article class="tile c rv" style="--d:.2s"><span class="num">03</span><h3>Automatisations</h3><p>Relancer un devis, sortir une facture, rappeler un rendez-vous. Ces petites tâches peuvent tourner sans vous.</p>
       <div class="chips"><span>Devis</span><span>Factures</span><span>Rendez-vous</span></div></article>
@@ -350,26 +358,26 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
       <p>Les heures de fournée, l'ardoise des prix et l'ouverture en temps réel.</p>
     </a>
   </div>
-  <p class="exnote rv">Entreprises fictives, créées par le studio pour montrer le rendu. Photos libres de droits (Unsplash).</p>
+  <p class="exnote rv">Entreprises fictives, que j'ai créées pour montrer le rendu. Photos libres de droits (Unsplash).</p>
 </div></section>
 
 <section id="avant-apres"><div class="wrap">
-  <div class="title rv"><span class="kicker">Avant / après</span><h2>Faites glisser pour voir la différence</h2><p>À gauche, un modèle tout fait comme on en voit partout. À droite, le même contenu, pensé pour le métier.</p></div>
+  <div class="title rv"><span class="kicker">Avant / après</span><h2>Faites glisser pour voir la différence</h2><p>La même menuiserie, deux sites. À gauche, un modèle tout fait comme on en voit partout. À droite, un site pensé pour son métier.</p></div>
   <div class="ba rv" id="ba">
     <span class="lbl l">Modèle tout fait</span><span class="lbl r">Sur mesure</span>
-    <div class="pane gen" aria-hidden="true"><div class="gn"><b>LOGO</b><span>Accueil · Services · Contact</span></div><div class="gh"><div><strong>Bienvenue sur notre site</strong><span>Entreprise de qualité à votre service depuis des années</span></div></div><div class="gc"><div></div><div></div><div></div></div></div>
-    <div class="pane cus after" aria-hidden="true"><img class="shot" src="assets/ex/menuiserie.jpg" alt="" width="1280" height="800" loading="lazy"></div>
+    <div class="pane gen" aria-hidden="true"><img class="shot" src="assets/ex/modele.jpg" alt="" width="1280" height="800" loading="lazy"><i class="mk" style="left:72%;top:24%">1</i><i class="mk" style="left:41%;top:7.8%">2</i><i class="mk" style="left:14%;top:44%">3</i><i class="mk" style="left:69%;top:95.5%">4</i></div>
+    <div class="pane cus after" aria-hidden="true"><img class="shot" src="assets/ex/menuiserie.jpg" alt="" width="1280" height="800" loading="lazy"><i class="mk" style="left:52%;top:47%">1</i><i class="mk" style="left:36.5%;top:93%">2</i><i class="mk" style="left:79%;top:19.8%">3</i><i class="mk" style="left:96%;top:10%">4</i></div>
     <div class="handle"></div>
     <input type="range" min="0" max="100" value="50" aria-label="Comparer le modèle tout fait et le site sur mesure">
   </div>
   <div class="ba-notes">
-    <div class="rv"><b>Le modèle tout fait</b><p>Des phrases qui pourraient être sur n'importe quel site, une photo de banque d'images et un numéro qu'on cherche.</p></div>
-    <div class="rv" style="--d:.1s"><b>Le site sur mesure</b><p>Ce que vous faites, où vous intervenez, comment vous joindre. Le client comprend en cinq secondes.</p></div>
+    <div class="rv"><b>Le modèle tout fait</b><ol><li><span>1</span>« Bienvenue sur notre site » : la phrase ne dit ni le métier, ni la ville.</li><li><span>2</span>Six rubriques, mais aucun numéro de téléphone.</li><li><span>3</span>Une photo d'outils de banque d'images, aucun chantier réel.</li><li><span>4</span>La bannière de cookies cache le bas de la page.</li></ol></div>
+    <div class="rv" style="--d:.1s"><b>Le site sur mesure</b><ol><li><span>1</span>Le métier, la ville et l'ancienneté, lus en cinq secondes.</li><li><span>2</span>Le numéro visible tout de suite, sans chercher.</li><li><span>3</span>Une vraie réalisation, avec le lieu du chantier.</li><li><span>4</span>Un seul bouton clair : demander un devis.</li></ol></div>
   </div>
 </div></section>
 
 <section class="auto" id="automatisations"><div class="wrap">
-  <div class="title rv"><span class="kicker">Automatisations administratives</span><h2>Moins de paperasse le soir</h2><p>On part de ce que vous utilisez déjà (Gmail, Excel, votre logiciel de facturation) et on y branche ce qu'il faut.</p></div>
+  <div class="title rv"><span class="kicker">Automatisations administratives</span><h2>Moins de paperasse le soir</h2><p>Je pars de ce que vous utilisez déjà (Gmail, Excel, votre logiciel de facturation) et j'y branche ce qu'il faut.</p></div>
   <div class="autogrid">
     <article class="rv"><div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><h3>Les demandes rangées</h3><p>Chaque message reçu par le site arrive dans un tableau : nom, ville, type de travaux. Plus rien ne se perd.</p><div class="ex"><span>Formulaire</span><i></i><span class="to">Tableau</span></div></article>
     <article class="rv" style="--d:.08s"><div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></div><h3>Les devis relancés</h3><p>Un devis reste sans réponse ? Un petit mail de relance part tout seul quelques jours plus tard.</p><div class="ex"><span>Devis</span><i></i><span class="to">Relance</span></div></article>
@@ -382,7 +390,7 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
       <label for="hrs"><span id="hv">4</span> h par semaine</label>
       <input type="range" id="hrs" min="1" max="15" value="4">
       <div class="big"><span id="yr">184</span><small>heures par an</small></div>
-      <p class="eq">Sur 46 semaines travaillées, soit environ <b id="wk">5 semaines</b> à 35 h. Si on en automatise la moitié, vous récupérez <b id="half">92 h</b>.</p>
+      <p class="eq">Sur 46 semaines travaillées, soit environ <b id="wk">5 semaines</b> à 35 h. Si j'en automatise la moitié, vous récupérez <b id="half">92 h</b>.</p>
     </div>
   </div>
 </div></section>
@@ -390,17 +398,17 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <section class="method" id="methode"><div class="wrap">
   <div class="title rv"><span class="kicker">Comment ça se passe</span><h2>En trois étapes</h2></div>
   <div class="track rv" id="track">
-    <div><span class="n">1</span><h3>On discute</h3><p>Un appel ou un petit questionnaire en ligne, à remplir quand vous avez cinq minutes.</p></div>
-    <div><span class="n">2</span><h3>Vous choisissez</h3><p>On vous montre plusieurs maquettes avec vos photos. Vous gardez celle qui vous plaît, ou on en mélange deux.</p></div>
-    <div><span class="n">3</span><h3>C'est en ligne</h3><p>Le site est publié sur votre propre adresse. Et si vous avez une question après, on reste joignable.</p></div>
+    <div><span class="n">1</span><h3>On en discute</h3><p>Un appel ou un petit questionnaire en ligne, à remplir quand vous avez cinq minutes.</p></div>
+    <div><span class="n">2</span><h3>Vous choisissez</h3><p>Je vous montre plusieurs maquettes avec vos photos. Vous gardez celle qui vous plaît, ou j'en mélange deux.</p></div>
+    <div><span class="n">3</span><h3>C'est en ligne</h3><p>Le site est publié sur votre propre adresse. Et si vous avez une question après, je reste joignable.</p></div>
   </div>
 </div></section>
 
 <section class="promise"><div class="wrap">
-  <div class="title rv"><span class="kicker">Nos règles</span><h2>Ce qui ne change pas</h2></div>
+  <div class="title rv"><span class="kicker">Mes règles</span><h2>Ce qui ne change pas</h2></div>
   <div class="promises">
-    <div class="rv"><b>Toujours la même personne</b><p>Du premier message à la mise en ligne, vous parlez à quelqu'un qui connaît votre dossier.</p></div>
-    <div class="rv" style="--d:.08s"><b>On parle normalement</b><p>Pas de mots techniques pour impressionner. Si quelque chose n'est pas clair, on réexplique.</p></div>
+    <div class="rv"><b>Toujours la même personne</b><p>Du premier message à la mise en ligne, c'est moi qui vous réponds. Je connais votre dossier.</p></div>
+    <div class="rv" style="--d:.08s"><b>Je parle normalement</b><p>Pas de mots techniques pour impressionner. Si quelque chose n'est pas clair, je réexplique.</p></div>
     <div class="rv" style="--d:.16s"><b>Vous voyez avant</b><p>Les maquettes sont prêtes avant que vous vous engagiez sur quoi que ce soit.</p></div>
     <div class="rv" style="--d:.24s"><b>Tout est à votre nom</b><p>L'adresse du site et son contenu vous appartiennent. Si un jour vous partez, vous partez avec.</p></div>
   </div>
@@ -409,18 +417,18 @@ footer .fbottom{display:flex;justify-content:space-between;margin-top:30px;paddi
 <section class="faq" id="questions"><div class="wrap">
   <div class="title rv"><span class="kicker">Questions</span><h2>Questions fréquentes</h2></div>
   <div class="qs rv">
-    <details open><summary>Je n'y connais rien en informatique, c'est un problème ?</summary><p>Pas du tout. Vous nous parlez de votre métier, on s'occupe du reste. Vous aurez juste quelques questions à remplir et des maquettes à regarder.</p></details>
-    <details><summary>J'ai déjà un site. On repart de zéro ?</summary><p>Pas forcément. On regarde ce qui existe : l'adresse, les textes, les photos. On garde ce qui est bon et on refait le reste.</p></details>
-    <details><summary>Combien ça coûte ?</summary><p>Ça dépend du projet, donc on fait un devis détaillé. Il est gratuit et ne vous engage à rien.</p></details>
-    <details><summary>Les automatisations, ça marche avec mes logiciels ?</summary><p>Dans la plupart des cas, oui. On commence par regarder ce que vous utilisez déjà, et on vous dit franchement ce qui est faisable.</p></details>
-    <details><summary>Et si je veux changer quelque chose après ?</summary><p>Vous nous écrivez. Une photo à ajouter, un horaire à changer : ce sont des petites choses qu'on fait rapidement.</p></details>
+    <details open><summary>Je n'y connais rien en informatique, c'est un problème ?</summary><p>Pas du tout. Vous me parlez de votre métier, je m'occupe du reste. Vous aurez juste quelques questions à remplir et des maquettes à regarder.</p></details>
+    <details><summary>J'ai déjà un site. On repart de zéro ?</summary><p>Pas forcément. Je regarde ce qui existe : l'adresse, les textes, les photos. Je garde ce qui est bon et je refais le reste.</p></details>
+    <details><summary>Combien ça coûte ?</summary><p>Ça dépend du projet, donc je fais un devis détaillé. Il est gratuit et ne vous engage à rien.</p></details>
+    <details><summary>Les automatisations, ça marche avec mes logiciels ?</summary><p>Dans la plupart des cas, oui. Je commence par regarder ce que vous utilisez déjà, et je vous dis franchement ce qui est faisable.</p></details>
+    <details><summary>Et si je veux changer quelque chose après ?</summary><p>Vous m'écrivez. Une photo à ajouter, un horaire à changer : ce sont des petites choses que je fais rapidement.</p></details>
   </div>
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap"><div class="box">
   <div class="cl rv">
     <h2>On en parle ?</h2>
-    <p>Quelques lignes suffisent. On vous répond rapidement, et le devis est gratuit.</p>
+    <p>Quelques lignes suffisent. Je vous réponds rapidement, et le devis est gratuit.</p>
   </div>
   <form id="f" class="rv" style="--d:.1s" novalidate>
     <input id="c-nom" name="nom" placeholder="Votre nom" autocomplete="name" aria-label="Votre nom">
@@ -489,7 +497,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();
   const besoins=[...f.querySelectorAll('.need input:checked')].map(i=>i.value);
   btn.disabled=true;sent.className='';sent.textContent='Envoi en cours…';
   try{const r=await fetch(API+'/api/demande',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom:v('c-nom'),activite:v('c-metier'),contact:v('c-contact'),besoins,message:v('c-msg'),site:v('c-site'),source:location.hostname||'maquette'})});
-    if(!r.ok)throw 0;f.reset();sent.className='ok';sent.textContent='Merci, votre demande est bien arrivée. On vous recontacte rapidement.';}
+    if(!r.ok)throw 0;f.reset();sent.className='ok';sent.textContent='Merci, votre demande est bien arrivée. Je vous recontacte rapidement.';}
   catch(_){sent.className='';sent.textContent='L\'envoi n\'a pas marché. Réessayez dans un instant.';}
   btn.disabled=false;});
 })();
